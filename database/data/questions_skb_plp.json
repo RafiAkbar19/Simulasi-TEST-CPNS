@@ -1,0 +1,1997 @@
+[
+    {
+        "code": "SKB-001",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "Regulasi Jabatan Fungsional PLP",
+        "difficulty": "medium",
+        "question_text": "Berdasarkan PermenPANRB Nomor 7 Tahun 2019 tentang Jabatan Fungsional Pranata Laboratorium Pendidikan (PLP), tugas utama jabatan fungsional PLP adalah...",
+        "options": {
+            "A": "Mengajar mata kuliah teori dan membimbing skripsi atau tugas akhir mahasiswa secara mandiri.",
+            "B": "Melaksanakan kegiatan pengelolaan laboratorium yang meliputi perencanaan, pengoperasian peralatan dan bahan, pemeliharaan\/perawatan, pengevaluasian sistem kerja, serta pengembangan kegiatan laboratorium.",
+            "C": "Mengelola seluruh anggaran belanja modal fakultas dan menandatangani kontrak pengadaan barang\/jasa sebagai Pejabat Pembuat Komitmen.",
+            "D": "Menyusun kurikulum nasional pendidikan tinggi vokasi bersama senat akademik perguruan tinggi.",
+            "E": "Melakukan pengawasan kepegawaian dan penjatuhan sanksi disiplin terhadap dosen dan tenaga kependidikan."
+        },
+        "answer_key": "B",
+        "option_scores": null,
+        "rationale": "Sesuai PermenPANRB No. 7 Tahun 2019, tugas jabatan fungsional PLP adalah melaksanakan pengelolaan laboratorium yang mencakup lima unsur kegiatan utama: perencanaan, pengoperasian peralatan dan bahan, pemeliharaan\/perawatan peralatan dan bahan, pengevaluasian sistem kerja laboratorium, serta pengembangan kegiatan laboratorium.",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-002",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "Regulasi Jabatan Fungsional PLP",
+        "difficulty": "medium",
+        "question_text": "Dalam kategori keahlian Jabatan Fungsional PLP menurut PermenPANRB Nomor 7 Tahun 2019, jenjang jabatan paling awal bagi lulusan Sarjana\/Sarjana Terapan (S1\/D-IV) adalah...",
+        "options": {
+            "A": "PLP Pelaksana Pemula",
+            "B": "PLP Terampil",
+            "C": "PLP Ahli Pertama",
+            "D": "PLP Penyelia",
+            "E": "PLP Ahli Muda"
+        },
+        "answer_key": "C",
+        "option_scores": null,
+        "rationale": "Jabatan Fungsional PLP terdiri atas dua kategori: Keterampilan (Terampil, Mahir, Penyelia) dan Keahlian (Ahli Pertama, Ahli Muda, Ahli Madya, Ahli Utama). Jenjang awal kategori keahlian adalah PLP Ahli Pertama.",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-003",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "Regulasi Jabatan Fungsional PLP",
+        "difficulty": "hots",
+        "question_text": "Menurut klasifikasi peralatan laboratorium dalam pedoman PLP, peralatan yang cara pengoperasian dan perawatannya sulit, memiliki risiko penggunaan tinggi, akurasi\/kecermatan pengukuran tinggi, serta sistem kerjanya rumit dan memerlukan pelatihan khusus termasuk dalam...",
+        "options": {
+            "A": "Peralatan Kategori 1",
+            "B": "Peralatan Kategori 2",
+            "C": "Peralatan Kategori 3",
+            "D": "Peralatan Habis Pakai",
+            "E": "Peralatan Pendukung Administrasi"
+        },
+        "answer_key": "C",
+        "option_scores": null,
+        "rationale": "PermenPANRB No. 7 Tahun 2019 membagi peralatan lab menjadi 3 kategori: Kategori 1 (mudah, risiko rendah, akurasi rendah, sistem sederhana), Kategori 2 (sedang), dan Kategori 3 (sulit, risiko tinggi, akurasi tinggi, sistem kerja rumit yang mensyaratkan pelatihan khusus\/sertifikasi operator).",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-004",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "Regulasi Jabatan Fungsional PLP",
+        "difficulty": "hots",
+        "question_text": "Dalam konteks laboratorium Teknik Informatika\/Komputer di politeknik, manakah perangkat berikut yang paling tepat diklasifikasikan sebagai Peralatan Kategori 1?",
+        "options": {
+            "A": "Server komputasi paralel multi-GPU beserta sistem pendingin presisi ruang datacenter.",
+            "B": "Optical Time-Domain Reflectometer (OTDR) dan fusion splicer presisi tinggi.",
+            "C": "Tang crimping RJ45, LAN cable tester sederhana, dan PC workstation standar pengguna.",
+            "D": "Core router enterprise berkapasitas tinggi dengan modul BGP dan firewall terintegrasi.",
+            "E": "Spektrometer optik dan osiloskop digital berkecepatan tinggi multi-kanal."
+        },
+        "answer_key": "C",
+        "option_scores": null,
+        "rationale": "Peralatan Kategori 1 bercirikan pengoperasian dan perawatan mudah, risiko rendah, dan tidak memerlukan pelatihan khusus kompleks (tang crimping, cable tester dasar, PC client standar). Server cluster\/OTDR\/router core\/osiloskop presisi masuk Kategori 2 atau Kategori 3.",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-005",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "Regulasi Jabatan Fungsional PLP",
+        "difficulty": "medium",
+        "question_text": "Berdasarkan ketentuan penggolongan bahan laboratorium oleh PLP, 'Bahan Khusus' didefinisikan sebagai bahan yang...",
+        "options": {
+            "A": "Hanya digunakan oleh dosen bergelar doktor dalam riset hibah internasional.",
+            "B": "Penanganannya memerlukan perlakuan dan persyaratan khusus karena sifat fisik, kimia, biologis, atau risiko keselamatannya.",
+            "C": "Berharga di atas seratus juta rupiah per unit meskipun tidak memiliki risiko keselamatan.",
+            "D": "Dibeli langsung tanpa melalui dokumen pengadaan barang dan jasa pemerintah.",
+            "E": "Tidak dapat habis terpakai selama lima tahun masa pemakaian."
+        },
+        "answer_key": "B",
+        "option_scores": null,
+        "rationale": "Dalam regulasi PLP, bahan laboratorium dikelompokkan menjadi Bahan Umum (penanganan tidak memerlukan perlakuan khusus) dan Bahan Khusus (penanganan membutuhkan perlakuan serta persyaratan keselamatan\/penyimpanan khusus, seperti bahan B3, mudah terbakar, korosif, atau sensitif).",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-006",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "Regulasi Jabatan Fungsional PLP",
+        "difficulty": "hots",
+        "question_text": "Dalam kegiatan praktikum perakitan perangkat keras dan penyolderan modul IoT di laboratorium komputer, manakah pasangan yang termasuk Bahan Khusus dan Bahan Umum secara berturut-turut?",
+        "options": {
+            "A": "Kabel UTP Cat6 dan konektor RJ45.",
+            "B": "Cairan pembersih isopropyl alcohol 99% mudah terbakar \/ fluks korosif dan kabel jumper duPont standar.",
+            "C": "Kertas HVS A4 dan tinta spidol papan tulis.",
+            "D": "Resistor karbon 1\/4 watt dan papan breadboard.",
+            "E": "Mouse optik USB dan alas mouse (mousepad)."
+        },
+        "answer_key": "B",
+        "option_scores": null,
+        "rationale": "Isopropyl alcohol (mudah terbakar\/flammable) dan fluks solder (iritan\/korosif, menghasilkan asap beracun saat dipanaskan) memerlukan penyimpanan\/penanganan K3 khusus (Bahan Khusus), sedangkan kabel jumper standar tidak membutuhkan perlakuan khusus (Bahan Umum).",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-007",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "Regulasi Jabatan Fungsional PLP",
+        "difficulty": "hots",
+        "question_text": "Sesuai pembagian kewenangan butir kegiatan PLP dalam PermenPANRB No. 7 Tahun 2019, perbedaan karakter tugas antara PLP Ahli Pertama dengan PLP jenjang Keterampilan terutama terletak pada...",
+        "options": {
+            "A": "PLP Ahli Pertama hanya bertugas menjaga kebersihan ruangan dan mengunci pintu laboratorium.",
+            "B": "PLP Ahli Pertama berfokus pada pekerjaan analitis, konseptual, penyusunan SOP\/program\/metode, evaluasi sistem kerja, serta penanganan peralatan\/bahan dengan tingkat kompleksitas lebih tinggi.",
+            "C": "PLP Ahli Pertama tidak diperbolehkan menyentuh peralatan laboratorium secara langsung.",
+            "D": "PLP Keterampilan memiliki kewenangan menyetujui akreditasi laboratorium tanpa verifikasi atasan.",
+            "E": "PLP Ahli Pertama bertugas menggantikan peran dekan atau direktur dalam sidang senat."
+        },
+        "answer_key": "B",
+        "option_scores": null,
+        "rationale": "Jabatan fungsional kategori Keahlian (termasuk Ahli Pertama) menekankan penguasaan konsep teoretis, perancangan sistem\/SOP, analisis evaluasi sistem kerja, pengembangan metode, serta pengelolaan alat\/bahan kategori lanjut dibandingkan kategori Keterampilan yang bersifat pelaksana teknis operasional.",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-008",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "Regulasi Jabatan Fungsional PLP",
+        "difficulty": "medium",
+        "question_text": "Salah satu butir kegiatan PLP Ahli Pertama pada unsur perencanaan adalah menyusun Instruksi Kerja (IK) pengoperasian peralatan Kategori 2. Fungsi utama dokumen IK dibandingkan SOP (Prosedur Operasi Standar) adalah...",
+        "options": {
+            "A": "IK mengatur kebijakan anggaran tahunan kementerian, sedangkan SOP mengatur struktur organisasi kampus.",
+            "B": "IK menyajikan langkah teknis operasional yang sangat spesifik dan rinci untuk mengoperasikan suatu alat\/tugas tertentu, sedangkan SOP mengatur alur proses kerja lintas tahapan atau pihak.",
+            "C": "IK bersifat tidak mengikat dan hanya disimpan sebagai arsip pribadi teknisi.",
+            "D": "SOP selalu lebih singkat dari satu paragraf, sedangkan IK berisi undang-undang kepegawaian.",
+            "E": "IK hanya berlaku bagi peralatan Kategori 1 yang tidak memerlukan listrik."
+        },
+        "answer_key": "B",
+        "option_scores": null,
+        "rationale": "Dalam hirarki dokumen sistem manajemen mutu laboratorium, SOP menjelaskan alur proses, penanggung jawab, dan keterkaitan tahapan secara makro, sedangkan Instruksi Kerja (Work Instruction) menjelaskan tata cara langkah demi langkah secara detail untuk mengoperasikan alat atau metode tertentu.",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-009",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "Regulasi Jabatan Fungsional PLP",
+        "difficulty": "medium",
+        "question_text": "Berdasarkan PermenPANRB Nomor 1 Tahun 2023 tentang Jabatan Fungsional, mekanisme perolehan dan penetapan Angka Kredit bagi PLP Ahli Pertama kini terintegrasi melalui...",
+        "options": {
+            "A": "Penilaian DUPAK manual berbasis berkas fisik per butir kegiatan tanpa memperhatikan SKP.",
+            "B": "Konversi predikat hasil evaluasi kinerja tahunan (SKP) pegawai ke dalam angka kredit sesuai koefisien jenjang jabatan.",
+            "C": "Pengajuan otomatis kenaikan pangkat setiap 1 tahun tanpa evaluasi kinerja.",
+            "D": "Ujian tertulis nasional setiap semester oleh Badan Kepegawaian Negara.",
+            "E": "Rekomendasi tertulis mahasiswa peserta praktikum."
+        },
+        "answer_key": "B",
+        "option_scores": null,
+        "rationale": "PermenPANRB No. 1 Tahun 2023 menyederhanakan tata kelola jabatan fungsional sehingga angka kredit diperoleh melalui konversi predikat kinerja tahunan\/periodik pada SKP (Sangat Baik 150%, Baik 100%, dst. dikalikan koefisien angka kredit jenjang).",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-010",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "Regulasi Jabatan Fungsional PLP",
+        "difficulty": "hots",
+        "question_text": "Menurut PermenPANRB No. 7 Tahun 2019, salah satu kompetensi teknis yang harus dimiliki PLP Ahli Pertama adalah memverifikasi hasil pengukuran\/kalibrasi peralatan. Tujuan utama verifikasi antara (intermediate check) sebelum praktikum adalah...",
+        "options": {
+            "A": "Mengganti kebutuhan sertifikat kalibrasi eksternal dari lembaga terakreditasi selamanya.",
+            "B": "Memastikan alat tetap berada dalam batas toleransi akurasi dan berfungsi layak pakai selama rentang waktu di antara dua jadwal kalibrasi berkala.",
+            "C": "Mengubah skala pembacaan alat secara paksa agar sesuai dengan nilai teoretis buku teks.",
+            "D": "Menghapus seluruh riwayat penyimpangan alat dari kartu pemeliharaan.",
+            "E": "Mengurangi masa garansi perangkat dari distributor resmi."
+        },
+        "answer_key": "B",
+        "option_scores": null,
+        "rationale": "Verifikasi antara (intermediate check) dilakukan secara internal di sela jadwal kalibrasi resmi untuk mendeteksi dini pergeseran (drift) atau kerusakan sehingga keandalan hasil praktikum\/pengujian tetap terjamin.",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-011",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "Regulasi Jabatan Fungsional PLP",
+        "difficulty": "medium",
+        "question_text": "Dalam struktur tugas pengelolaan laboratorium oleh PLP, kegiatan 'pengevaluasian sistem kerja laboratorium' mencakup aktivitas berikut, KECUALI...",
+        "options": {
+            "A": "Mengevaluasi kesesuaian SOP penggunaan peralatan dan keselamatan kerja dengan kondisi operasional aktual.",
+            "B": "Menganalisis tingkat utilisasi, efektivitas, dan kendala pemanfaatan peralatan serta bahan laboratorium.",
+            "C": "Menyusun rekomendasi perbaikan tata kelola layanan dan kinerja peralatan laboratorium.",
+            "D": "Menetapkan vonis hukum pidana bagi mahasiswa yang merusak kabel jaringan laboratorium.",
+            "E": "Mengkaji hasil pemantauan pemeliharaan berkala untuk menilai kelayakan pakai alat."
+        },
+        "answer_key": "D",
+        "option_scores": null,
+        "rationale": "Evaluasi sistem kerja lab mencakup penilaian SOP, kinerja peralatan, utilisasi fasilitas, dan rekomendasi perbaikan mutu. Penetapan vonis pidana adalah wewenang peradilan, bukan tugas PLP.",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-012",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "Regulasi Jabatan Fungsional PLP",
+        "difficulty": "hots",
+        "question_text": "Seorang dosen peneliti meminta PLP Ahli Pertama membantu pengujian metode praktikum baru menggunakan perangkat keras IoT dan cloud telemetry yang belum pernah dipakai sebelumnya di politeknik. Aktivitas PLP merancang dan menguji coba skema praktikum baru tersebut termasuk dalam unsur...",
+        "options": {
+            "A": "Pengembangan kegiatan laboratorium",
+            "B": "Pemeliharaan korektif peralatan",
+            "C": "Administrasi keuangan rutin",
+            "D": "Penghapusan barang milik negara",
+            "E": "Pengamanan fisik gedung"
+        },
+        "answer_key": "A",
+        "option_scores": null,
+        "rationale": "Pengembangan metode praktikum, pengembangan sistem pengelolaan, pembuatan inovasi alat bantu\/trainer, serta penyusunan karya ilmiah terkait laboratorium termasuk unsur Pengembangan Kegiatan Laboratorium dalam PermenPANRB No. 7 Tahun 2019.",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-013",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "Regulasi Jabatan Fungsional PLP",
+        "difficulty": "medium",
+        "question_text": "Dalam pengoperasian peralatan Kategori 3 oleh mahasiswa atau peneliti eksternal, peran wajib PLP Ahli Pertama sesuai prinsip tata kelola laboratorium adalah...",
+        "options": {
+            "A": "Membiarkan mahasiswa mengoperasikan sendiri asalkan sudah menandatangani surat pernyataan bebas tuntutan.",
+            "B": "Memberikan penjelasan\/supervisi ketat atau mendampingi pengoperasian secara langsung sesuai kualifikasi kompetensi agar keselamatan operator dan keamanan alat terjamin.",
+            "C": "Melarang seluruh kegiatan penelitian yang menggunakan peralatan Kategori 3.",
+            "D": "Menyerahkan kunci ruang peralatan Kategori 3 kepada ketua kelas praktikum.",
+            "E": "Meminta biaya sewa tambahan pribadi sebagai jaminan kerusakan."
+        },
+        "answer_key": "B",
+        "option_scores": null,
+        "rationale": "Peralatan Kategori 3 berisiko tinggi dan rumit sehingga wajib diawasi\/didampingi atau dioperasikan oleh personel kompeten\/PLP sesuai SOP keselamatan dan integritas peralatan.",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-014",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "Regulasi Jabatan Fungsional PLP",
+        "difficulty": "medium",
+        "question_text": "Dalam hierarki jenjang Jabatan Fungsional PLP kategori Keahlian, urutan yang benar dari jenjang terendah hingga tertinggi adalah...",
+        "options": {
+            "A": "Ahli Muda – Ahli Pertama – Ahli Madya – Ahli Utama",
+            "B": "Ahli Pertama – Ahli Muda – Ahli Madya – Ahli Utama",
+            "C": "Terampil – Mahir – Penyelia – Ahli Pertama",
+            "D": "Ahli Pertama – Penyelia – Ahli Madya – Ahli Utama",
+            "E": "Ahli Pertama – Ahli Madya – Ahli Muda – Ahli Utama"
+        },
+        "answer_key": "B",
+        "option_scores": null,
+        "rationale": "Sesuai UU ASN dan PermenPANRB No. 7 Tahun 2019, jenjang jabatan fungsional kategori Keahlian berurutan dari terendah ke tertinggi: Ahli Pertama, Ahli Muda, Ahli Madya, dan Ahli Utama.",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-015",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "Regulasi Jabatan Fungsional PLP",
+        "difficulty": "hots",
+        "question_text": "Jika seorang PLP Ahli Pertama diberikan tugas memimpin penyusunan panduan praktikum terintegrasi lintas mata kuliah oleh kepala laboratorium, hubungan koordinasi fungsional yang paling tepat antara PLP dan dosen pengampu mata kuliah adalah...",
+        "options": {
+            "A": "PLP menentukan sendiri capaian pembelajaran lulusan (CPL) tanpa berkonsultasi dengan dosen pengampu.",
+            "B": "Dosen menetapkan substansi capaian pembelajaran dan skenario akademik, sementara PLP berkolaborasi menyiapkan kesiapan teknis alat\/bahan, validasi kelayakan praktik, SOP K3, dan panduan operasional instrumen.",
+            "C": "Dosen menyiapkan seluruh perangkat jaringan dan instalasi server, sedangkan PLP cukup mengabsen mahasiswa.",
+            "D": "PLP mengambil alih sepenuhnya pemberian nilai akhir mata kuliah mahasiswa.",
+            "E": "Masing-masing bekerja tanpa saling bertukar Rencana Pembelajaran Semester (RPS)."
+        },
+        "answer_key": "B",
+        "option_scores": null,
+        "rationale": "Sinergi dosen dan PLP di perguruan tinggi membagi peran secara proporsional: dosen bertanggung jawab atas capaian akademik\/RPS dan evaluasi pembelajaran, sedangkan PLP bertanggung jawab atas rekayasa kesiapan teknis lab, alat\/bahan, K3, dan kelayakan metode praktik.",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-016",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "Regulasi Jabatan Fungsional PLP",
+        "difficulty": "medium",
+        "question_text": "Dokumen resmi yang wajib disediakan di laboratorium untuk menginformasikan potensi bahaya bahan kimia\/khusus (seperti cairan pembersih kontak, baterai litium, atau pasta solder), cara penanganan darurat, dan APD yang diperlukan disebut...",
+        "options": {
+            "A": "Rencana Anggaran Biaya (RAB)",
+            "B": "Lembar Data Keselamatan Bahan (LDKB \/ Material Safety Data Sheet - MSDS \/ SDS)",
+            "C": "Berita Acara Serah Terima (BAST)",
+            "D": "Kartu Rencana Studi (KRS)",
+            "E": "Daftar Hadir Praktikum"
+        },
+        "answer_key": "B",
+        "option_scores": null,
+        "rationale": "Safety Data Sheet (SDS) \/ Lembar Data Keselamatan Bahan (LDKB) merupakan dokumen standar GHS yang memuat sifat bahaya, penanganan aman, penyimpanan, APD, hingga prosedur P3K dan pemadaman kebakaran untuk bahan berbahaya\/khusus.",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-017",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "Regulasi Jabatan Fungsional PLP",
+        "difficulty": "medium",
+        "question_text": "Dalam pengelolaan laboratorium pendidikan tinggi, logbook (buku\/catatan catatan penggunaan) peralatan laboratorium berfungsi utama sebagai...",
+        "options": {
+            "A": "Dokumen rahasia yang tidak boleh diperiksa saat audit mutu internal.",
+            "B": "Rekam jejak penggunaan alat, identitas pengguna, durasi operasi, serta deteksi dini kelainan atau kerusakan peralatan untuk mendukung akuntabilitas dan jadwal perawatan.",
+            "C": "Alat pengganti sertifikat kalibrasi eksternal.",
+            "D": "Dokumen kelulusan yudisium mahasiswa.",
+            "E": "Bukti pembayaran uang praktikum mahasiswa kepada teknisi."
+        },
+        "answer_key": "B",
+        "option_scores": null,
+        "rationale": "Logbook alat mencatat riwayat pemakaian (siapa, kapan, kondisi sebelum dan sesudah) yang vital untuk penelusuran insiden kerusakan, penghitungan jam operasi (runtime) bagi preventive maintenance, dan bukti audit SPMI\/ISO 17025.",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-018",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "Regulasi Jabatan Fungsional PLP",
+        "difficulty": "hots",
+        "question_text": "Berdasarkan PermenPANRB No. 7 Tahun 2019, kegiatan 'melakukan sub-kegiatan kalibrasi\/tera atau verifikasi keandalan peralatan Kategori 2' dilaksanakan agar...",
+        "options": {
+            "A": "Hasil pengukuran praktikum dan riset memiliki ketertelusuran (traceability) dan penyimpangan alat diketahui sebelum digunakan.",
+            "B": "Peralatan yang sudah rusak berat tetap dipaksakan beroperasi dalam ujian kompetensi.",
+            "C": "Label merek pabrik pada casing alat dapat diganti dengan label kampus.",
+            "D": "Alat dapat dipindahtangankan ke pihak luar tanpa berita acara.",
+            "E": "Biaya listrik laboratorium dapat ditekan hingga nol rupiah."
+        },
+        "answer_key": "A",
+        "option_scores": null,
+        "rationale": "Verifikasi keandalan dan kalibrasi menjamin akurasi, presisi, serta ketertelusuran hasil pengukuran terhadap standar nasional\/internasional sehingga data riset dan praktikum valid.",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-019",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "Regulasi Jabatan Fungsional PLP",
+        "difficulty": "medium",
+        "question_text": "Instansi pembina Jabatan Fungsional Pranata Laboratorium Pendidikan (PLP) secara nasional adalah kementerian yang menyelenggarakan urusan pemerintahan di bidang...",
+        "options": {
+            "A": "Keuangan dan Perbendaharaan Negara",
+            "B": "Pendidikan Tinggi, Sains, dan Teknologi (sebelumnya Kemendikbudristek\/Kemenristekdikti)",
+            "C": "Ketenagakerjaan dan Transmigrasi",
+            "D": "Perindustrian dan Perdagangan",
+            "E": "Dalam Negeri"
+        },
+        "answer_key": "B",
+        "option_scores": null,
+        "rationale": "Sesuai PermenPANRB No. 7 Tahun 2019, instansi pembina Jabatan Fungsional PLP adalah kementerian yang menyelenggarakan urusan pemerintahan di bidang pendidikan tinggi (kini Kemendiktisaintek setelah penataan kementerian kabinet).",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-020",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "Regulasi Jabatan Fungsional PLP",
+        "difficulty": "hots",
+        "question_text": "Dalam sistem penyusunan Standar Kompetensi Jabatan ASN, tiga komponen kompetensi utama yang wajib dipenuhi oleh calon maupun pejabat fungsional PLP Ahli Pertama meliputi...",
+        "options": {
+            "A": "Kompetensi Teknis, Kompetensi Manajerial, dan Kompetensi Sosial Kultural.",
+            "B": "Kompetensi Akademik, Kompetensi Politik, dan Kompetensi Bisnis.",
+            "C": "Kompetensi Finansial, Kompetensi Hukum Pidana, dan Kompetensi Militer.",
+            "D": "Kompetensi Administratif, Kompetensi Seni, dan Kompetensi Olahraga.",
+            "E": "Kompetensi Struktural, Kompetensi Legislatif, dan Kompetensi Diplomatik."
+        },
+        "answer_key": "A",
+        "option_scores": null,
+        "rationale": "Sesuai UU No. 20 Tahun 2023 tentang ASN dan PermenPANRB No. 38 Tahun 2017, standar kompetensi jabatan ASN terdiri atas Kompetensi Teknis, Kompetensi Manajerial, dan Kompetensi Sosial Kultural.",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-021",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "Perencanaan Kegiatan Laboratorium",
+        "difficulty": "medium",
+        "question_text": "Langkah paling awal dan fundamental sebelum menyusun Rencana Kebutuhan Alat dan Bahan (RKAB) laboratorium untuk satu tahun akademik berikutnya adalah...",
+        "options": {
+            "A": "Membeli peralatan terbaru yang sedang tren di media sosial meskipun tidak ada di kurikulum.",
+            "B": "Melakukan inventarisasi kondisi stok\/aset eksisting, meninjau RPS\/kurikulum seluruh mata kuliah praktikum, dan menghitung proyeksi jumlah rombongan belajar.",
+            "C": "Menghabiskan sisa anggaran tahun berjalan untuk membeli kabel cadangan sebanyak mungkin.",
+            "D": "Menyalin persis daftar pengadaan tahun lalu tanpa mengevaluasi tingkat kerusakan alat.",
+            "E": "Menunggu semester berjalan dimulai baru mengajukan kebutuhan mendadak."
+        },
+        "answer_key": "B",
+        "option_scores": null,
+        "rationale": "Perencanaan berbasis kebutuhan (needs-based planning) harus berpijak pada kondisi riil aset (inventarisasi\/kelayakan alat), tuntutan RPS kurikulum praktikum, dan proyeksi beban pengguna (jumlah mahasiswa\/kelas).",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-022",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "Perencanaan Kegiatan Laboratorium",
+        "difficulty": "hots",
+        "question_text": "Dalam menyusun Kerangka Acuan Kerja (KAK) dan Spesifikasi Teknis pengadaan 30 unit PC laboratorium komputer untuk mata kuliah Pemrograman Berbasis AI dan Pengolahan Citra di Politeknik Negeri Samarinda, prinsip pengadaan barang\/jasa pemerintah yang wajib dipatuhi adalah...",
+        "options": {
+            "A": "Menyebutkan secara eksplisit satu merek dagang tertentu beserta nomor seri katalog vendor langganan agar kualitas terjamin.",
+            "B": "Merumuskan spesifikasi teknis berbasis kebutuhan performa fungsional (CPU, RAM, GPU, storage, garansi purnajual, serta TKDN) tanpa mengarah pada merek tertentu secara tidak adil.",
+            "C": "Memilih spesifikasi termurah di pasaran tanpa mempertimbangkan kebutuhan perangkat lunak praktikum.",
+            "D": "Memecah pengadaan menjadi 30 paket pembelian tunai terpisah agar tidak melalui e-purchasing\/e-katalog.",
+            "E": "Menyertakan persyaratan perangkat lunak bajakan untuk menekan nilai HPS."
+        },
+        "answer_key": "B",
+        "option_scores": null,
+        "rationale": "Sesuai Perpres No. 16 Tahun 2018 jo. Perpres No. 12 Tahun 2021 tentang Pengadaan Barang\/Jasa Pemerintah, penyusunan spesifikasi teknis dilarang mengarah pada merek\/produk tertentu (kecuali ketentuan khusus suku cadang\/e-katalog yang sah), harus memenuhi kebutuhan kinerja fungsional, dan mengutamakan TKDN\/PDN.",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-023",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "Perencanaan Kegiatan Laboratorium",
+        "difficulty": "hots",
+        "question_text": "Sebuah laboratorium jaringan memiliki 20 unit router mikrotik dengan jadwal praktikum reguler 10 rombongan belajar per minggu (@3 jam). Apabila kapasitas jam buka layanan efektif laboratorium adalah 40 jam\/minggu, berapakah tingkat utilisasi ruangan untuk praktikum reguler dan apa implikasi perencanaannya?",
+        "options": {
+            "A": "Utilisasi 50%, masih tersisa 20 jam\/minggu untuk jadwal penelitian, pemeliharaan rutin, dan proyek akhir mahasiswa.",
+            "B": "Utilisasi 75%, masih tersisa 10 jam\/minggu sehingga perlu pengaturan jadwal pemeliharaan dan sesi riset\/tugas akhir yang ketat.",
+            "C": "Utilisasi 100%, ruangan penuh total dan tidak mungkin menerima mahasiswa tugas akhir.",
+            "D": "Utilisasi 25%, ruangan terlalu sepi dan harus dialihfungsikan menjadi gudang arsip.",
+            "E": "Utilisasi 85%, wajib langsung membangun gedung laboratorium baru minggu depan."
+        },
+        "answer_key": "B",
+        "option_scores": null,
+        "rationale": "Total jam praktikum reguler = 10 × 3 jam = 30 jam\/minggu. Dibanding kapasitas 40 jam\/minggu, tingkat utilisasi = 30\/40 = 75%. Sisa 10 jam\/minggu harus direncanakan cermat untuk jadwal maintenance preventif, kalibrasi, serta akses riset\/tugas akhir.",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-024",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "Perencanaan Kegiatan Laboratorium",
+        "difficulty": "medium",
+        "question_text": "Dalam menyusun SOP penggunaan laboratorium komputer terpadu, elemen minimum yang harus tercantum agar dokumen SOP memenuhi standar tata kelola mutu adalah...",
+        "options": {
+            "A": "Hanya daftar sanksi denda uang tunai dan tanda tangan mahasiswa.",
+            "B": "Identitas dokumen\/nomor revisi, tujuan, ruang lingkup, referensi, definisi\/persyaratan K3, alur prosedur berurutan dengan pelaksana yang jelas, indikator keberhasilan\/rekaman mutu, serta pengesahan pimpinan.",
+            "C": "Riwayat hidup seluruh teknisi dan daftar harga jual kembali komputer.",
+            "D": "Kumpulan tangkapan layar kode program praktikum dari semester awal hingga akhir.",
+            "E": "Daftar merek vendor penyedia listrik dan internet kampus."
+        },
+        "answer_key": "B",
+        "option_scores": null,
+        "rationale": "Sesuai pedoman penyusunan SOP Administrasi Pemerintahan (PermenPANRB No. 35 Tahun 2012) dan standar mutu ISO, SOP harus memiliki identitas dokumen terkendali, dasar hukum\/referensi, pelaksana, mutu baku (kelengkapan, waktu, output), diagram alir\/prosedur terstruktur, dan pengesahan.",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-025",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "Perencanaan Kegiatan Laboratorium",
+        "difficulty": "hots",
+        "question_text": "Saat merencanakan penyusunan anggaran pengadaan bahan habis pakai praktikum kabel jaringan, dalam 1 kelas berisi 24 mahasiswa dibagi menjadi 8 kelompok. Setiap kelompok membutuhkan 2 buah kabel straight sepanjang 1,5 meter (masing-masing memakai 2 konektor RJ45), ditambah cadangan gagal crimping sebesar 25%. Berapa minimal konektor RJ45 yang harus direncanakan untuk 1 kelas?",
+        "options": {
+            "A": "32 buah",
+            "B": "36 buah",
+            "C": "40 buah",
+            "D": "48 buah",
+            "E": "64 buah"
+        },
+        "answer_key": "C",
+        "option_scores": null,
+        "rationale": "8 kelompok × 2 kabel = 16 kabel. Setiap kabel membutuhkan 2 konektor RJ45 -> 16 × 2 = 32 konektor pokok. Ditambah cadangan 25% × 32 = 8 konektor. Total minimal = 32 + 8 = 40 buah konektor RJ45.",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-026",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "Perencanaan Kegiatan Laboratorium",
+        "difficulty": "medium",
+        "question_text": "Tujuan utama dilakukannya uji coba pendahuluan (try-out\/trial) modul praktikum dan perangkat lunak oleh PLP bersama dosen sebelum perkuliahan semester dimulai adalah...",
+        "options": {
+            "A": "Menghabiskan kuota internet kampus sebelum akhir bulan.",
+            "B": "Memastikan kompatibilitas versi perangkat lunak, ketepatan konfigurasi jaringan\/sistem, kecukupan waktu eksekusi, serta validitas hasil praktikum sebelum digunakan mahasiswa.",
+            "C": "Membuat laporan fiktif bahwa praktikum telah selesai dilaksanakan.",
+            "D": "Menilai kecerdasan asisten laboratorium sebelum diberikan honorarium.",
+            "E": "Menggantikan seluruh sesi tatap muka dosen di laboratorium."
+        },
+        "answer_key": "B",
+        "option_scores": null,
+        "rationale": "Try-out modul sebelum semester berjalan memverifikasi kesiapan hardware\/software, mencegah kegagalan teknis saat kelas berlangsung (seperti dependency error atau versi library tidak cocok), dan mengukur durasi realistis langkah kerja.",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-027",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "Perencanaan Kegiatan Laboratorium",
+        "difficulty": "hots",
+        "question_text": "Dalam perencanaan manajemen risiko laboratorium komputer dan elektronika, metode analisis bahaya sistematis untuk mengidentifikasi potensi bahaya pada setiap langkah pekerjaan praktikum beserta tindakan pengendaliannya disebut...",
+        "options": {
+            "A": "Job Safety Analysis (JSA) \/ Analisis Keselamatan Kerja",
+            "B": "Balance Scorecard (BSC)",
+            "C": "Entity Relationship Diagram (ERD)",
+            "D": "Critical Path Method (CPM)",
+            "E": "Service Level Agreement (SLA)"
+        },
+        "answer_key": "A",
+        "option_scores": null,
+        "rationale": "Job Safety Analysis (JSA) atau HIRADC (Hazard Identification, Risk Assessment, and Determining Control) menguraikan tiap tahapan aktivitas kerja lab, potensi bahaya (sengatan listrik, korsleting, ergonomi, uap solder), serta kontrol mitigasinya.",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-028",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "Perencanaan Kegiatan Laboratorium",
+        "difficulty": "medium",
+        "question_text": "Ketika menyusun jadwal pemeliharaan preventif (preventive maintenance) perangkat laboratorium komputer pada kalender akademik politeknik, waktu paling ideal untuk pemeliharaan menyeluruh (deep maintenance, pembaruan image OS, dan pembersihan fisik) adalah...",
+        "options": {
+            "A": "Tepat di tengah minggu Ujian Tengah Semester (UTS).",
+            "B": "Pada masa jeda antarsemester (libur akademik) setelah ujian berakhir dan sebelum perkuliahan semester baru dimulai.",
+            "C": "Pada jam sibuk praktikum berlangsung tanpa pemberitahuan sebelumnya.",
+            "D": "Hanya dilakukan ketika komputer sudah mati total dan tidak bisa menyala.",
+            "E": "Setiap lima tahun sekali menjelang penghapusan aset."
+        },
+        "answer_key": "B",
+        "option_scores": null,
+        "rationale": "Pemeliharaan menyeluruh pada masa jeda antarsemester memastikan tidak mengganggu jadwal perkuliahan\/ujian sekaligus menjamin seluruh komputer berada dalam kondisi prima saat hari pertama semester baru.",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-029",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "Perencanaan Kegiatan Laboratorium",
+        "difficulty": "hots",
+        "question_text": "Dalam merencanakan tata letak (layout) ruang laboratorium komputer untuk 36 mahasiswa dengan standar ergonomi dan evakuasi darurat K3 yang baik, hal yang wajib diprioritaskan adalah...",
+        "options": {
+            "A": "Merapatkan seluruh meja tanpa lorong tengah agar muat 60 unit PC dalam ruangan sempit.",
+            "B": "Mengatur jalur sirkulasi bebas hambatan menuju pintu keluar darurat, manajemen jalur kabel listrik dan jaringan yang terisolasi aman (cable tray\/raised floor), pencahayaan bebas silau, serta jarak pandang dan tempat duduk ergonomis.",
+            "C": "Menempatkan panel listrik utama dan rak server tepat di belakang kursi mahasiswa tanpa sekat pengaman.",
+            "D": "Mengunci pintu keluar kedua secara permanen dengan rantai agar mahasiswa tidak keluar-masuk sembarangan.",
+            "E": "Memasang karpet berbulu tebal di bawah seluruh meja kerja perakitan motherboard tanpa proteksi anti-statis."
+        },
+        "answer_key": "B",
+        "option_scores": null,
+        "rationale": "Tata letak laboratorium K3 harus menjamin jalur evakuasi tidak terhalang, kabel daya\/data terlindungi dari bahaya tersandung\/korsleting, pencahayaan & ventilasi memadai, dan ergonomi terjaga. Mengunci pintu darurat atau memakai karpet pemicu ESD sangat berbahaya.",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-030",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "Perencanaan Kegiatan Laboratorium",
+        "difficulty": "medium",
+        "question_text": "Dalam penyusunan Harga Perkiraan Sendiri (HPS) atau referensi anggaran rencana pengadaan perangkat TI laboratorium, sumber data yang paling akuntabel untuk dijadikan dasar estimasi adalah...",
+        "options": {
+            "A": "Tebakan perkiraan harga dari ingatan lima tahun sebelumnya.",
+            "B": "Survei harga pasar dari e-katalog pemerintah, minimal dua\/tiga pembanding vendor resmi, kontrak sejenis sebelumnya, serta perhitungan biaya kirim\/pajak\/instalasi yang wajar.",
+            "C": "Harga tertinggi dari satu toko daring tidak resmi agar anggaran terserap maksimal.",
+            "D": "Harga produk rekondisi\/bekas tanpa garansi resmi.",
+            "E": "Menentukan angka bulat secara acak agar mudah dihitung."
+        },
+        "answer_key": "B",
+        "option_scores": null,
+        "rationale": "Perhitungan estimasi harga pengadaan pemerintah harus dapat dipertanggungjawabkan (akuntabel), berbasis informasi pasar terkini (e-katalog LKPP, survei multi-vendor, histori kontrak), dan wajar termasuk komponen pajak serta instalasi.",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-031",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "Perencanaan Kegiatan Laboratorium",
+        "difficulty": "hots",
+        "question_text": "Sebuah laboratorium multimedia & pengembangan gim memiliki anggaran pemeliharaan terbatas, sementara kebutuhan lisensi perangkat lunak komersial sangat mahal. Dalam perencanaan kebutuhan perangkat lunak semester berikutnya, rekomendasi paling strategis dari PLP Ahli Pertama kepada ketua jurusan adalah...",
+        "options": {
+            "A": "Menggunakan perangkat lunak bajakan (crack) dengan mematikan koneksi internet ruang lab.",
+            "B": "Mengevaluasi kebutuhan kompetensi RPS untuk mengombinasikan lisensi akademik resmi (education license) dengan perangkat lunak sumber terbuka (open-source) standar industri seperti Blender, Godot, atau Linux\/Python sesuai capaian pembelajaran.",
+            "C": "Menghapus seluruh mata kuliah praktikum multimedia dari kurikulum.",
+            "D": "Meminta mahasiswa membeli sendiri lisensi komersial seharga jutaan rupiah.",
+            "E": "Menggunakan versi uji coba (trial) 7 hari lalu melakukan instalasi ulang komputer setiap minggu."
+        },
+        "answer_key": "B",
+        "option_scores": null,
+        "rationale": "Pemanfaatan lisensi edukasi resmi (seperti program kampus) dan solusi open-source berkualitas industri memenuhi aspek legalitas HKI, efisiensi anggaran negara, dan tetap menjaga relevansi kompetensi vokasi.",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-032",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "Perencanaan Kegiatan Laboratorium",
+        "difficulty": "medium",
+        "question_text": "Salah satu dokumen penting dalam perencanaan kegiatan laboratorium tiap semester adalah Matriks Jadwal dan Kebutuhan Sumber Daya. Informasi apa yang paling krusial disinkronkan antara PLP dan Bagian Akademik Jurusan?",
+        "options": {
+            "A": "Nama mata kuliah, kapasitas jumlah mahasiswa per sesi, spesifikasi perangkat keras\/lunak yang dibutuhkan, kebutuhan asisten, dan bentrok antar-kelas.",
+            "B": "Nilai IPK pribadi masing-masing mahasiswa semester lalu.",
+            "C": "Riwayat gaji seluruh dosen pengampu mata kuliah.",
+            "D": "Daftar menu kantin sekitar gedung laboratorium.",
+            "E": "Nomor pelat kendaraan pribadi seluruh mahasiswa."
+        },
+        "answer_key": "A",
+        "option_scores": null,
+        "rationale": "Sinkronisasi akademik memastikan rasio meja\/PC mencukupi kapasitas rombongan belajar, profil image software sesuai jadwal ruang, serta tidak terjadi tabrakan ruang\/peralatan.",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-033",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "Perencanaan Kegiatan Laboratorium",
+        "difficulty": "hots",
+        "question_text": "Dalam merencanakan kapasitas daya listrik dan cadangan UPS untuk 1 ruang laboratorium berisi 35 PC workstation (konsumsi rata-rata 250 Watt\/unit, power factor 0,8) ditambah proyektor dan switch sebesar 750 Watt, berapakah perkiraan total beban nyata (Watt) dan kapasitas minimal VA yang harus disiapkan agar beban operasi aman tidak melebihi 80% kapasitas?",
+        "options": {
+            "A": "Beban 5.000 Watt; kapasitas minimal 6.250 VA.",
+            "B": "Beban 9.500 Watt; kapasitas daya semu sekitar 11.875 VA sehingga disarankan cadangan minimal ~15 kVA (agar beban ≤ 80%).",
+            "C": "Beban 3.500 Watt; cukup menggunakan 1 buah UPS rumahan 1.200 VA.",
+            "D": "Beban 20.000 Watt; wajib memakai gardu induk 100 kVA.",
+            "E": "Beban 9.500 Watt; cukup menggunakan MCB 10 Ampere (2.200 Watt)."
+        },
+        "answer_key": "B",
+        "option_scores": null,
+        "rationale": "Total beban nyata = (35 × 250 W) + 750 W = 8.750 + 750 = 9.500 Watt. Dengan PF 0,8, daya semu S = 9.500 \/ 0,8 = 11.875 VA. Agar beban aman ≤ 80% kapasitas (margin headroom 20%), dibutuhkan kapasitas ≥ 11.875 \/ 0,8 = 14.843 VA (~15 kVA).",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-034",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "Perencanaan Kegiatan Laboratorium",
+        "difficulty": "medium",
+        "question_text": "Manakah urutan tahapan siklus manajemen pengelolaan laboratorium yang tepat dalam sistem penjaminan mutu PDCA (Plan-Do-Check-Act) bagi PLP?",
+        "options": {
+            "A": "Pengoperasian -> Penghapusan -> Perencanaan -> Evaluasi.",
+            "B": "Perencanaan program & kebutuhan -> Pengoperasian & pemeliharaan sesuai SOP -> Pengevaluasian sistem kerja & audit -> Tindak lanjut perbaikan & pengembangan kegiatan.",
+            "C": "Pengadaan -> Penggunaan tanpa SOP -> Perbaikan saat rusak berat -> Pelaporan.",
+            "D": "Evaluasi akhir tahun -> Pembuatan jadwal -> Pembuangan barang -> Perencanaan.",
+            "E": "Pengembangan kegiatan -> Penghentian layanan -> Pembelian ulang -> Audit."
+        },
+        "answer_key": "B",
+        "option_scores": null,
+        "rationale": "Siklus PDCA selaras langsung dengan lima unsur tugas PLP: Plan (Perencanaan), Do (Pengoperasian & Pemeliharaan), Check (Pengevaluasian sistem kerja), dan Act (Tindak lanjut perbaikan dan Pengembangan kegiatan lab).",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-035",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "Perencanaan Kegiatan Laboratorium",
+        "difficulty": "hots",
+        "question_text": "Dalam merencanakan layanan laboratorium riset kolaboratif bagi dosen dan mitra industri (Teaching Factory\/PNBP) di politeknik, komponen biaya operasional yang perlu diperhitungkan secara transparan dalam usulan tarif layanan unit meliputi...",
+        "options": {
+            "A": "Hanya biaya makan siang teknisi tanpa memperhitungkan depresiasi dan bahan habis pakai.",
+            "B": "Biaya bahan habis pakai, pemakaian daya listrik, biaya pemeliharaan\/kalibrasi proporsional, jasa pendampingan\/operasional sesuai ketentuan tarif PNBP\/BLU institusi.",
+            "C": "Tarif kesepakatan lisan yang dibayarkan ke rekening pribadi kepala laboratorium.",
+            "D": "Menggratiskan seluruh layanan komersial pihak swasta tanpa perjanjian kerja sama.",
+            "E": "Menetapkan harga sepuluh kali lipat dari harga laboratorium terakreditasi tanpa dasar perhitungan."
+        },
+        "answer_key": "B",
+        "option_scores": null,
+        "rationale": "Penghitungan unit cost layanan laboratorium (PNBP\/BLU) wajib berbasis biaya riil bahan, energi, pemeliharaan\/penyusutan alat, dan komponen jasa resmi yang disahkan melalui regulasi tarif institusi (bukan rekening pribadi).",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-036",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "Perencanaan Kegiatan Laboratorium",
+        "difficulty": "medium",
+        "question_text": "Pada penyusunan dokumen Rencana Operasional Tahunan Laboratorium, indikator kinerja utama (IKU) yang paling relevan untuk mengukur keberhasilan layanan laboratorium adalah...",
+        "options": {
+            "A": "Tingkat ketersediaan\/kesiapan alat layak pakai (uptime\/readiness), rasio keterlaksanaan jadwal praktikum tepat waktu, nihil insiden kecelakaan kerja (zero accident), dan indeks kepuasan pengguna.",
+            "B": "Jumlah rapat tanpa notulen yang dihadiri oleh kepala laboratorium.",
+            "C": "Banyaknya mahasiswa yang dilarang masuk ruangan setiap bulan.",
+            "D": "Total ukuran file dokumen PDF yang diarsipkan tanpa diperiksa.",
+            "E": "Tingginya biaya perbaikan darurat akibat alat sering rusak."
+        },
+        "answer_key": "A",
+        "option_scores": null,
+        "rationale": "IKU laboratorium berfokus pada keandalan kesiapan sarana (uptime), ketepatan layanan praktikum\/riset, keselamatan kerja (zero accident), dan kepuasan sivitas akademika.",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-037",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "Perencanaan Kegiatan Laboratorium",
+        "difficulty": "medium",
+        "question_text": "Dalam pengadaan perangkat jaringan laboratorium seperti switch manageable, mengapa PLP perlu merencanakan masa garansi dan dukungan teknis (warranty & SLA purnajual) dalam dokumen spesifikasi teknis?",
+        "options": {
+            "A": "Agar vendor wajib menyediakan unit pengganti atau perbaikan resmi bila terjadi cacat pabrik dalam masa operasional awal tanpa membebani anggaran pemeliharaan baru.",
+            "B": "Supaya perangkat dapat langsung dijual kembali setelah masa garansi habis.",
+            "C": "Untuk menghindari kewajiban pencatatan barang milik negara.",
+            "D": "Agar teknisi tidak perlu mempelajari cara konfigurasi perangkat.",
+            "E": "Karena garansi menggantikan fungsi sistem pencadangan konfigurasi (backup)."
+        },
+        "answer_key": "A",
+        "option_scores": null,
+        "rationale": "Jaminan garansi resmi dan SLA purnajual melindungi investasi aset negara dari cacat produksi maupun kegagalan komponen dini serta menjamin ketersediaan pembaruan firmware keamanan.",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-038",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "Perencanaan Kegiatan Laboratorium",
+        "difficulty": "hots",
+        "question_text": "Saat merencanakan migrasi laboratorium komputer konvensional ke arsitektur virtualisasi desktop\/lab berbasis server terpusat (Proxmox\/VDI), pertimbangan teknis paling kritis pada tahap perencanaan kapasitas adalah...",
+        "options": {
+            "A": "Warna casing monitor mahasiswa harus seragam.",
+            "B": "Kapasitas IOPS penyimpanan (NVMe\/SSD RAID), alokasi RAM\/vCPU per VM simultan, serta bandwidth jaringan inti (minimal 10 Gbps uplink) agar tidak terjadi bottleneck saat 30+ mahasiswa mengakses VM bersamaan.",
+            "C": "Penggunaan kabel UTP Cat5 (100 Mbps) pada seluruh jalur uplink server.",
+            "D": "Menghapus seluruh sistem pendingin ruang server karena beban pindah ke server.",
+            "E": "Menyimpan seluruh file VM pada satu buah harddisk mekanik eksternal USB 2.0."
+        },
+        "answer_key": "B",
+        "option_scores": null,
+        "rationale": "Virtualisasi terpusat (banyak VM\/container berjalan simultan) sangat sensitif terhadap bottleneck I\/O storage (IOPS), kecukupan RAM\/CPU host, dan throughput jaringan uplink antara host server dan client.",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-039",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "Pengoperasian Peralatan & Bahan Lab TI",
+        "difficulty": "medium",
+        "question_text": "Dalam pengelolaan jaringan laboratorium komputer menggunakan IPv4 subnetting, diketahui alamat jaringan 192.168.10.0\/26. Berapakah jumlah alamat IP host valid yang dapat dialokasikan untuk PC mahasiswa pada subnet tersebut?",
+        "options": {
+            "A": "30 host",
+            "B": "62 host",
+            "C": "64 host",
+            "D": "126 host",
+            "E": "254 host"
+        },
+        "answer_key": "B",
+        "option_scores": null,
+        "rationale": "Prefix \/26 menyisakan 32 - 26 = 6 bit untuk bagian host. Jumlah total alamat = 2^6 = 64. Dikurangi 1 alamat network (.0) dan 1 alamat broadcast (.63), jumlah host valid = 64 - 2 = 62 host (.1 sampai .62).",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-040",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "Pengoperasian Peralatan & Bahan Lab TI",
+        "difficulty": "hots",
+        "question_text": "Sebuah laboratorium memiliki tiga segmen pengguna yang terhubung ke satu switch managed: Ruang Dosen (VLAN 10), Lab Praktikum Mahasiswa (VLAN 20), dan Jaringan Manajemen Server\/Switch (VLAN 99). Agar koneksi antar-VLAN dapat melintasi satu kabel uplink dari switch menuju router dengan standar IEEE 802.1Q, port uplink pada switch harus dikonfigurasi dalam mode...",
+        "options": {
+            "A": "Access port khusus VLAN 1",
+            "B": "Trunk port yang mengizinkan tagged traffic untuk VLAN 10, 20, dan 99",
+            "C": "Half-duplex port tanpa MAC learning",
+            "D": "Port mirroring (SPAN) satu arah",
+            "E": "Loopback interface"
+        },
+        "answer_key": "B",
+        "option_scores": null,
+        "rationale": "Mode Trunk menggunakan enkapsulasi tag IEEE 802.1Q untuk membawa lalu lintas beberapa VLAN berbeda secara simultan melalui satu tautan fisik (Router-on-a-Stick atau inter-switch link).",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-041",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "Pengoperasian Peralatan & Bahan Lab TI",
+        "difficulty": "medium",
+        "question_text": "Pada pengoperasian server berbasis Linux di laboratorium, seorang mahasiswa tidak sengaja membuat berkas konfigurasi sensitif dapat dibaca dan diubah oleh seluruh pengguna lokal (`-rwxrwxrwx`). Perintah yang tepat untuk membatasi hak akses berkas `secret.env` agar hanya pemilik (owner) yang bisa membaca dan menulis, sedangkan grup dan pengguna lain tidak memiliki akses sama sekali adalah...",
+        "options": {
+            "A": "chmod 777 secret.env",
+            "B": "chmod 600 secret.env",
+            "C": "chmod 644 secret.env",
+            "D": "chmod 755 secret.env",
+            "E": "chown 000 secret.env"
+        },
+        "answer_key": "B",
+        "option_scores": null,
+        "rationale": "Dalam oktal permission Linux: read=4, write=2, execute=1. `chmod 600` memberikan hak baca+tulis (4+2=6) hanya kepada pemilik, serta 0 (tanpa akses) bagi grup dan others. Ini standar keamanan wajib untuk file kredensial maupun private key SSH.",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-042",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "Pengoperasian Peralatan & Bahan Lab TI",
+        "difficulty": "hots",
+        "question_text": "Ketika menjalankan praktikum pemrograman jaringan pada server Linux laboratorium, mahasiswa mengeluhkan layanan web pada port 8080 di server lokal tidak bisa diakses dari PC klien padahal proses service sedang aktif berjalan. Langkah diagnosa terurut (bottom-up\/sistematis) yang paling tepat dilakukan PLP adalah...",
+        "options": {
+            "A": "Langsung memformat harddisk server dan menginstal ulang sistem operasi.",
+            "B": "Memeriksa apakah service melakukan binding pada 0.0.0.0:8080 atau hanya 127.0.0.1:8080 (via `ss -tulnp`), mengecek aturan firewall lokal (`ufw`\/`iptables`), serta menguji konektivitas rute jaringan\/port dari klien.",
+            "C": "Mengganti seluruh kabel UTP di gedung tanpa mengecek konfigurasi server.",
+            "D": "Mematikan seluruh fitur keamanan kernel Linux secara permanen tanpa mencari penyebab.",
+            "E": "Meminta mahasiswa mengerjakan kode di kertas karena server pasti rusak perangkat kerasnya."
+        },
+        "answer_key": "B",
+        "option_scores": null,
+        "rationale": "Penyebab paling umum layanan aktif namun tidak terjangkau dari klien adalah binding ke localhost (`127.0.0.1`) alih-alih `0.0.0.0`, atau pemblokiran oleh host firewall (`ufw`\/`firewalld`\/`iptables`). Pemeriksaan berurutan dengan `ss -tulnp` dan firewall log jauh lebih cepat dan presisi.",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-043",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "Pengoperasian Peralatan & Bahan Lab TI",
+        "difficulty": "medium",
+        "question_text": "Dalam pengoperasian storage server laboratorium yang membutuhkan keseimbangan antara performa tinggi, toleransi kegagalan hingga 1 disk rusak, dan efisiensi kapasitas minimal 4 buah disk identik, konfigurasi RAID yang paling sesuai adalah...",
+        "options": {
+            "A": "RAID 0 (Striping tanpa paritas)",
+            "B": "RAID 5 atau RAID 10 (sesuai prioritas kapasitas vs performa write acak)",
+            "C": "JBOD (Just a Bunch of Disks)",
+            "D": "Single Disk tanpa cadangan",
+            "E": "RAID 0 dengan dua disk eksternal"
+        },
+        "answer_key": "B",
+        "option_scores": null,
+        "rationale": "RAID 0 tidak memiliki redundansi sama sekali (1 disk mati = seluruh data hilang). Dengan minimal 4 disk, RAID 5 memberi efisiensi kapasitas (N-1) dengan toleransi 1 disk rusak, sedangkan RAID 10 memberi performa tulis acak sangat tinggi dengan redundansi mirroring+striping.",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-044",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "Pengoperasian Peralatan & Bahan Lab TI",
+        "difficulty": "hots",
+        "question_text": "Saat praktikum instalasi perangkat keras komputer dan modul mikrokontroler, mahasiswa diwajibkan mengenakan gelang anti-statis (ESD wrist strap) yang terhubung ke titik grounding dan bekerja di atas ESD mat. Mengapa perlindungan ESD sangat krusial pada komponen seperti RAM, prosesor, dan IC CMOS?",
+        "options": {
+            "A": "Agar komponen tidak berkarat akibat kelembaban udara dingin AC ruangan.",
+            "B": "Karena pelepasan muatan elektrostatik dari tubuh manusia (yang dapat mencapai ribuan volt tanpa terasa) mampu merusak struktur gerbang oksida tipis semikonduktor secara instan maupun laten (degradasi dini).",
+            "C": "Untuk mempercepat clock speed prosesor saat pengujian BIOS.",
+            "D": "Supaya mahasiswa tidak tersengat arus AC 220 Volt dari stopkontak dinding secara langsung.",
+            "E": "Karena gelang ESD berfungsi sebagai pengganti baterai CMOS pada motherboard."
+        },
+        "answer_key": "B",
+        "option_scores": null,
+        "rationale": "Tubuh manusia dapat mengakumulasi muatan statis >3.000V (baru terasa di ~3.000V), padahal komponen CMOS\/IC modern dapat rusak pada puluhan hingga ratusan volt. Kerusakan laten akibat ESD sering tidak langsung mematikan alat, namun menurunkan keandalan komponen di kemudian hari. (Catatan: ESD wrist strap memiliki resistor pengaman 1 MOhm untuk melindungi pemakai).",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-045",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "Pengoperasian Peralatan & Bahan Lab TI",
+        "difficulty": "medium",
+        "question_text": "Dalam pengoperasian multimeter digital untuk mengukur besar arus listrik DC (dalam miliampere) yang mengalir pada rangkaian mikrokontroler IoT, cara penyambungan probe multimeter yang benar adalah...",
+        "options": {
+            "A": "Dipasang paralel langsung dengan kutub positif dan negatif baterai catu daya.",
+            "B": "Dipasang seri dengan memutus jalur rangkaian sehingga seluruh arus beban melewati port mA dan COM multimeter.",
+            "C": "Dipasang dalam keadaan catu daya dimatikan menggunakan mode resistansi (Ohm).",
+            "D": "Probe merah ditancapkan ke lubang V\/Ω sambil memutar selektor ke Ampere.",
+            "E": "Ditempelkan pada bagian luar isolasi kabel plastik tanpa menyentuh konduktor."
+        },
+        "answer_key": "B",
+        "option_scores": null,
+        "rationale": "Amperemeter memiliki resistansi internal sangat kecil sehingga wajib dirangkai SERI dengan beban (probe merah pada terminal A\/mA sesuai rentang arus). Memasangnya secara paralel pada sumber tegangan menyebabkan hubungan singkat (short circuit) yang dapat memutus sekering multimeter atau merusak rangkaian.",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-046",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "Pengoperasian Peralatan & Bahan Lab TI",
+        "difficulty": "medium",
+        "question_text": "Saat mengonfigurasi kabel UTP Cat6 metode straight-through sesuai standar internasional TIA\/EIA-568B untuk menghubungkan PC mahasiswa ke port switch jaringan, urutan warna pin 1 sampai pin 8 yang benar adalah...",
+        "options": {
+            "A": "Putih Hijau, Hijau, Putih Oranye, Biru, Putih Biru, Oranye, Putih Cokelat, Cokelat",
+            "B": "Putih Oranye, Oranye, Putih Hijau, Biru, Putih Biru, Hijau, Putih Cokelat, Cokelat",
+            "C": "Putih Oranye, Oranye, Putih Biru, Biru, Putih Hijau, Hijau, Putih Cokelat, Cokelat",
+            "D": "Putih Cokelat, Cokelat, Putih Hijau, Biru, Putih Biru, Hijau, Putih Oranye, Oranye",
+            "E": "Oranye, Putih Oranye, Hijau, Putih Hijau, Biru, Putih Biru, Cokelat, Putih Cokelat"
+        },
+        "answer_key": "B",
+        "option_scores": null,
+        "rationale": "Urutan T568B adalah: 1-Putih Oranye, 2-Oranye, 3-Putih Hijau, 4-Biru, 5-Putih Biru, 6-Hijau, 7-Putih Cokelat, 8-Cokelat. (Sedangkan Opsi A adalah standar T568A). Pengelompokan pasangan twisted (1-2, 3-6, 4-5, 7-8) penting untuk mencegah crosstalk.",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-047",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "Pengoperasian Peralatan & Bahan Lab TI",
+        "difficulty": "hots",
+        "question_text": "Dalam pengoperasian kontainerisasi aplikasi menggunakan Docker pada laboratorium DevOps, mahasiswa perlu memetakan port 80 di dalam container Nginx agar dapat diakses melalui port 8080 pada host PC tanpa bentrok dengan layanan lain. Opsi flag perintah `docker run` yang benar adalah...",
+        "options": {
+            "A": "-p 80:8080",
+            "B": "-p 8080:80",
+            "C": "-v 8080:80",
+            "D": "--expose 8080:80",
+            "E": "-e PORT=8080:80"
+        },
+        "answer_key": "B",
+        "option_scores": null,
+        "rationale": "Sintaks port publishing di Docker adalah `-p <HOST_PORT>:<CONTAINER_PORT>`. Oleh karena itu `-p 8080:80` meneruskan trafik port 8080 di host menuju port 80 di dalam container. (`-v` adalah untuk volume mapping).",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-048",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "Pengoperasian Peralatan & Bahan Lab TI",
+        "difficulty": "medium",
+        "question_text": "Dalam arsitektur jaringan fiber optik kampus yang menghubungkan gedung pusat data ke laboratorium jurusan sejauh 450 meter dengan kecepatan 10 Gbps, jenis kabel fiber optik dan konektor yang paling umum dan tepat digunakan adalah...",
+        "options": {
+            "A": "Kabel koaksial RG-58 dengan konektor BNC.",
+            "B": "Fiber optik Single-Mode (OS2, core 9\/125 µm) atau Multi-Mode OM3\/OM4 dengan modul transceiver SFP+ dan patchcord LC.",
+            "C": "Kabel UTP Cat5 sepanjang 450 meter tanpa repeater.",
+            "D": "Kabel telepon RJ11 2-pair.",
+            "E": "Kabel daya listrik NYM 3×2.5 mm."
+        },
+        "answer_key": "B",
+        "option_scores": null,
+        "rationale": "Kabel UTP maksimal 100 meter. Untuk backbone antargedung sejauh 450 meter pada 10 Gbps, digunakan fiber optik (Single-mode OS2 mendukung hingga puluhan km, atau OM4 hingga ~400–550m tergantung optik, paling aman OS2 dengan SFP+ 10G-LR dan konektor LC).",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-049",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "Pengoperasian Peralatan & Bahan Lab TI",
+        "difficulty": "hots",
+        "question_text": "Pada praktikum basis data relasional, saat mahasiswa menjalankan query transaksi transfer saldo secara bersamaan pada server database lab, terjadi kondisi dua sesi saling menunggu penguncian baris (row lock) secara melingkar sehingga proses berhenti. Fenomena tersebut dikenal sebagai...",
+        "options": {
+            "A": "SQL Injection",
+            "B": "Deadlock",
+            "C": "Normalization",
+            "D": "Index Fragmentation",
+            "E": "Buffer Overflow"
+        },
+        "answer_key": "B",
+        "option_scores": null,
+        "rationale": "Deadlock terjadi ketika dua atau lebih transaksi saling mengunci resource yang dibutuhkan transaksi lainnya secara siklis, sehingga tidak ada yang dapat melanjutkan sampai DBMS mendeteksi siklus dan melakukan rollback salah satu transaksi.",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-050",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "Pengoperasian Peralatan & Bahan Lab TI",
+        "difficulty": "medium",
+        "question_text": "Dalam pengoperasian layanan DNS dan DHCP di jaringan laboratorium komputer, fungsi utama DHCP Relay Agent pada router antar-VLAN adalah...",
+        "options": {
+            "A": "Mengenkripsi seluruh lalu lintas web HTTPS menjadi HTTP biasa.",
+            "B": "Meneruskan paket broadcast DHCP Discover dari klien di suatu subnet\/VLAN menuju DHCP Server yang berada di subnet\/VLAN berbeda.",
+            "C": "Menghapus seluruh alamat MAC address pada tabel ARP switch.",
+            "D": "Menggantikan peran DNS server dalam menerjemahkan nama domain.",
+            "E": "Membatasi kecepatan unduh setiap komputer menjadi 1 Mbps."
+        },
+        "answer_key": "B",
+        "option_scores": null,
+        "rationale": "Secara default router tidak meneruskan paket broadcast (seperti DHCP Discover) antar-subnet. DHCP Relay Agent (mis. `ip helper-address`) mengonversi dan meneruskan permintaan DHCP tersebut secara unicast ke DHCP Server terpusat di VLAN lain.",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-051",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "Pengoperasian Peralatan & Bahan Lab TI",
+        "difficulty": "hots",
+        "question_text": "Saat menguji modul sensor suhu dan kelembaban digital (misal BME280) yang berkomunikasi melalui antarmuka I2C pada mikrokontroler ESP32 di lab IoT, dua jalur kabel data wajib yang digunakan selain VCC dan GND adalah...",
+        "options": {
+            "A": "TX dan RX",
+            "B": "SDA (Serial Data) dan SCL (Serial Clock)",
+            "C": "MOSI, MISO, SCK, dan SS",
+            "D": "D+ dan D-",
+            "E": "Trigger dan Echo"
+        },
+        "answer_key": "B",
+        "option_scores": null,
+        "rationale": "Protokol bus I2C (Inter-Integrated Circuit) menggunakan 2 jalur sinyal utama: SDA (data dua arah) dan SCL (sinyal clock dari master). TX\/RX milik UART, sedangkan MOSI\/MISO\/SCK\/SS milik SPI.",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-052",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "Pengoperasian Peralatan & Bahan Lab TI",
+        "difficulty": "medium",
+        "question_text": "Pada pengoperasian server SSH Linux di laboratorium agar aman dari serangan brute-force kata sandi saat dipakai praktikum jarak jauh, praktik terbaik konfigurasi `\/etc\/ssh\/sshd_config` adalah...",
+        "options": {
+            "A": "Mengaktifkan `PermitRootLogin yes` dan `PasswordAuthentication yes` tanpa firewall.",
+            "B": "Menggunakan autentikasi kunci publik (SSH Key), menonaktifkan login langsung root (`PermitRootLogin no`), dan membatasi akses IP\/percobaan dengan Fail2ban atau firewall.",
+            "C": "Menggunakan protokol Telnet agar koneksi lebih ringan.",
+            "D": "Memberikan kata sandi kosong bagi seluruh akun praktikan.",
+            "E": "Membuka seluruh port TCP 1–65535 ke internet publik."
+        },
+        "answer_key": "B",
+        "option_scores": null,
+        "rationale": "Autentikasi berbasis kunci asimetris (SSH public key), penonaktifan login root langsung, dan pembatasan laju percobaan gagal (Fail2ban\/firewall) merupakan standar pengerasan (hardening) server SSH.",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-053",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "Pengoperasian Peralatan & Bahan Lab TI",
+        "difficulty": "hots",
+        "question_text": "Seorang mahasiswa menghubungkan dua port berbeda pada switch unmanaged yang sama menggunakan satu kabel patch cord UTP (switching loop) saat praktikum jaringan. Akibat langsung yang paling mungkin terjadi di jaringan ruang lab tersebut adalah...",
+        "options": {
+            "A": "Kecepatan transfer data meningkat dua kali lipat secara otomatis.",
+            "B": "Terjadi Broadcast Storm dan ketidakstabilan tabel MAC address yang melumpuhkan seluruh jaringan segmen tersebut jika tidak ada proteksi STP\/RSTP atau loop guard.",
+            "C": "Alamat IP publik kampus otomatis berubah menjadi IPv6.",
+            "D": "Switch berubah fungsi menjadi router BGP secara otomatis.",
+            "E": "Kapasitas harddisk PC klien bertambah."
+        },
+        "answer_key": "B",
+        "option_scores": null,
+        "rationale": "Switch unmanaged tidak menjalankan Spanning Tree Protocol (STP\/RSTP). Loop fisik layer-2 menyebabkan frame broadcast berputar tanpa henti (karena frame Ethernet tidak memiliki TTL seperti IP), menghabiskan bandwidth dan CPU seluruh perangkat di broadcast domain tersebut.",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-054",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "Pengoperasian Peralatan & Bahan Lab TI",
+        "difficulty": "medium",
+        "question_text": "Ketika mengoperasikan osiloskop digital pada praktikum elektronika\/sistem tertanam untuk mengukur sinyal PWM dari mikrokontroler dengan sumber catu daya yang terhubung ke laptop (grounding bersama), hal K3 dan keselamatan alat yang wajib diperhatikan adalah...",
+        "options": {
+            "A": "Menghubungkan klip ground probe osiloskop ke pin tegangan positif VCC agar sinyal lebih tinggi.",
+            "B": "Memastikan klip ground (referensi) probe osiloskop hanya terhubung ke titik Ground (0V) rangkaian dan tidak menjepit node bertegangan berbeda agar tidak terjadi short circuit melalui jalur ground bumi.",
+            "C": "Mengukur tegangan PLN 220V AC langsung tanpa probe isolasi diferensial.",
+            "D": "Memutus pin ground pada kabel daya AC osiloskop secara permanen.",
+            "E": "Menyalakan osiloskop di atas genangan air pendingin."
+        },
+        "answer_key": "B",
+        "option_scores": null,
+        "rationale": "Klip ground probe osiloskop benchtop biasanya terhubung langsung ke earth ground AC. Menjepitkan klip ground ke titik selain 0V\/ground rangkaian yang juga terhubung ke earth ground (mis. lewat USB PC) dapat memicu korsleting dan merusak board atau osiloskop.",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-055",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "Pengoperasian Peralatan & Bahan Lab TI",
+        "difficulty": "medium",
+        "question_text": "Dalam pengelolaan sistem operasi workstation laboratorium berbasis Windows\/Linux secara massal, teknologi jaringan yang memungkinkan pengisian ulang citra sistem operasi (OS image) ke puluhan PC secara bersamaan melalui antarmuka kartu jaringan tanpa mencolokkan USB flashdisk ke tiap PC adalah...",
+        "options": {
+            "A": "PXE (Preboot Execution Environment) Network Booting",
+            "B": "Bluetooth File Transfer",
+            "C": "SMTP Relay",
+            "D": "Serial RS-232 Console",
+            "E": "Infrared Data Association (IrDA)"
+        },
+        "answer_key": "A",
+        "option_scores": null,
+        "rationale": "PXE boot memungkinkan komputer klien melakukan booting langsung melalui antarmuka jaringan (NIC) menggunakan DHCP + TFTP\/HTTP untuk menjalankan cloning image (seperti Clonezilla Server \/ FOG Project) secara serentak.",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-056",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "Pengoperasian Peralatan & Bahan Lab TI",
+        "difficulty": "hots",
+        "question_text": "Dalam praktikum IoT menggunakan protokol MQTT untuk mengirim data telemetri sensor dari 30 perangkat klien ke broker di server laboratorium, komponen yang berperan mendistribusikan pesan berdasarkan topik (topic) kepada klien penerima adalah...",
+        "options": {
+            "A": "MQTT Broker",
+            "B": "DHCP Relay",
+            "C": "ARP Table",
+            "D": "BIOS Bootloader",
+            "E": "SMTP Daemon"
+        },
+        "answer_key": "A",
+        "option_scores": null,
+        "rationale": "MQTT bekerja dengan pola publish-subscribe. Publisher mengirim pesan ke topik tertentu pada MQTT Broker (mis. Mosquitto\/EMQX), lalu Broker meneruskan pesan tersebut ke seluruh Subscriber yang berlangganan topik terkait.",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-057",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "Pengoperasian Peralatan & Bahan Lab TI",
+        "difficulty": "medium",
+        "question_text": "Pada konfigurasi firewall Linux atau router jaringan laboratorium untuk memisahkan lalu lintas praktikum mahasiswa agar tidak dapat mengakses antarmuka manajemen server produksi kampus, prinsip keamanan jaringan yang diterapkan adalah...",
+        "options": {
+            "A": "Network Segmentation & Least Privilege Access Control",
+            "B": "Open Relay Forwarding",
+            "C": "Promiscuous Mode Unrestricted",
+            "D": "Port Knocking Disabled",
+            "E": "Plaintext Telnet Tunneling"
+        },
+        "answer_key": "A",
+        "option_scores": null,
+        "rationale": "Segmentasi jaringan (melalui VLAN\/subnet terpisah) yang dipadukan dengan aturan firewall\/ACL berbasis prinsip hak akses minimum (least privilege) membatasi permukaan serangan dan mencegah mahasiswa mengakses jaringan inti\/manajemen.",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-058",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "Pengoperasian Peralatan & Bahan Lab TI",
+        "difficulty": "hots",
+        "question_text": "Dalam pengoperasian sistem virtualisasi Proxmox VE atau KVM di server lab, apabila Anda ingin membuat salinan titik waktu (point-in-time state) VM praktikum sebelum mahasiswa melakukan eksperimen berisiko tinggi agar sistem bisa dikembalikan dalam hitungan detik bila gagal, fitur yang digunakan adalah...",
+        "options": {
+            "A": "VM Snapshot",
+            "B": "Low-level Disk Format",
+            "C": "BIOS Flash Update",
+            "D": "MAC Address Spoofing",
+            "E": "Swap Partition Wipe"
+        },
+        "answer_key": "A",
+        "option_scores": null,
+        "rationale": "VM Snapshot merekam kondisi disk (dan opsional RAM) mesin virtual pada titik waktu tertentu sehingga dapat di-rollback instan bila konfigurasi praktikum mahasiswa mengalami kerusakan. (Catatan: snapshot bukan pengganti backup jangka panjang ke media terpisah).",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-059",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "Pengoperasian Peralatan & Bahan Lab TI",
+        "difficulty": "medium",
+        "question_text": "Saat menyiapkan praktikum keamanan jaringan menggunakan Wireshark untuk menangkap paket di suatu port switch tertentu tanpa mengganggu trafik pengguna lain, fitur switch managed yang perlu diaktifkan PLP adalah...",
+        "options": {
+            "A": "Port Mirroring \/ SPAN (Switched Port Analyzer)",
+            "B": "Port Security Shutdown",
+            "C": "Jumbo Frame Disable",
+            "D": "BPDU Guard Blocking",
+            "E": "DHCP Snooping Drop"
+        },
+        "answer_key": "A",
+        "option_scores": null,
+        "rationale": "Switch secara normal hanya mengirim unicast frame ke port tujuan. Untuk menyalin trafik dari satu port\/VLAN ke port analisis yang terhubung ke PC Wireshark secara aman, digunakan fitur Port Mirroring (SPAN).",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-060",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "Pengoperasian Peralatan & Bahan Lab TI",
+        "difficulty": "medium",
+        "question_text": "Dalam manajemen versi kode program di laboratorium rekayasa perangkat lunak menggunakan Git, perintah yang tepat untuk membuat cabang baru bernama `fitur-sensor` sekaligus berpindah ke cabang tersebut tanpa mengubah cabang `main` adalah...",
+        "options": {
+            "A": "git push --force origin main",
+            "B": "git checkout -b fitur-sensor (atau git switch -c fitur-sensor)",
+            "C": "git reset --hard HEAD~1",
+            "D": "git rm -rf fitur-sensor",
+            "E": "git init --bare fitur-sensor"
+        },
+        "answer_key": "B",
+        "option_scores": null,
+        "rationale": "`git checkout -b <nama>` atau `git switch -c <nama>` membuat branch baru dari posisi HEAD saat ini dan langsung berpindah ke branch baru tersebut.",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-061",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "Pengoperasian Peralatan & Bahan Lab TI",
+        "difficulty": "hots",
+        "question_text": "Pada sistem penyimpanan server berbasis Linux yang menggunakan layanan web dan database lab, partisi `\/var\/log` penuh 100% sehingga database gagal menulis transaksi baru. Perintah diagnostik cepat untuk mengecek penggunaan ruang disk per mount point dan ukuran direktori log adalah...",
+        "options": {
+            "A": "df -h dan du -sh \/var\/log\/*",
+            "B": "lsmod dan dmesg -c",
+            "C": "ping -c 4 localhost",
+            "D": "cat \/etc\/passwd",
+            "E": "mkfs.ext4 \/dev\/sda1"
+        },
+        "answer_key": "A",
+        "option_scores": null,
+        "rationale": "`df -h` (disk free human-readable) menampilkan utilisasi ruang disk setiap filesystem\/mount point, sedangkan `du -sh \/var\/log\/*` menghitung ukuran masing-masing berkas\/subdirektori di `\/var\/log` untuk menemukan log penyebab penuhnya disk. (`mkfs.ext4` justru memformat partisi!).",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-062",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "Pengoperasian Peralatan & Bahan Lab TI",
+        "difficulty": "medium",
+        "question_text": "Saat menyiapkan praktikum komputasi awan dan web service di laboratorium, metode paling aman dan standar untuk mengizinkan aplikasi web berkomunikasi melalui HTTPS di jaringan lokal atau domain kampus adalah...",
+        "options": {
+            "A": "Mengirim kata sandi pengguna dalam bentuk teks polos melalui HTTP port 80.",
+            "B": "Memasang sertifikat TLS\/SSL (misalnya Let's Encrypt atau CA internal kampus yang terpercaya) pada reverse proxy Nginx\/Apache.",
+            "C": "Menonaktifkan validasi sertifikat di seluruh browser mahasiswa secara permanen.",
+            "D": "Menyimpan kunci privat sertifikat di repositori Git publik.",
+            "E": "Mengganti port 443 menjadi port 21 FTP."
+        },
+        "answer_key": "B",
+        "option_scores": null,
+        "rationale": "HTTPS mengenkripsi komunikasi menggunakan TLS\/SSL pada port 443 melalui reverse proxy dengan sertifikat valid (ACME\/Let's Encrypt atau internal PKI CA terpercaya) serta menjaga kerahasiaan private key.",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-063",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "Pemeliharaan, Perawatan, & Kalibrasi",
+        "difficulty": "medium",
+        "question_text": "Perbedaan mendasar antara pemeliharaan preventif (preventive maintenance) dan pemeliharaan korektif (corrective maintenance) pada peralatan laboratorium komputer adalah...",
+        "options": {
+            "A": "Pemeliharaan preventif dilakukan secara terjadwal sebelum terjadi kerusakan untuk mencegah gangguan, sedangkan pemeliharaan korektif dilakukan setelah alat mengalami gejala kegagalan atau kerusakan.",
+            "B": "Pemeliharaan preventif hanya untuk perangkat lunak, sedangkan korektif hanya untuk gedung.",
+            "C": "Pemeliharaan preventif dilakukan setelah alat rusak total, sedangkan korektif sebelum digunakan.",
+            "D": "Pemeliharaan korektif tidak memerlukan pencatatan riwayat perbaikan.",
+            "E": "Keduanya berarti penghapusan barang milik negara dari daftar inventaris."
+        },
+        "answer_key": "A",
+        "option_scores": null,
+        "rationale": "Preventive maintenance (pembersihan debu, pengecekan pasta termal, uji baterai UPS, update patch) bersifat proaktif terjadwal, sedangkan corrective maintenance bersifat reaktif memperbaiki kegagalan agar alat kembali ke kondisi operasi normal.",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-064",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "Pemeliharaan, Perawatan, & Kalibrasi",
+        "difficulty": "hots",
+        "question_text": "Pemantauan suhu CPU\/GPU server, parameter S.M.A.R.T. pada SSD\/HDD (seperti Wear Leveling Count dan Reallocated Sectors), serta kesehatan baterai UPS secara kontinu untuk memperkirakan potensi kegagalan komponen sebelum benar-benar rusak termasuk pendekatan...",
+        "options": {
+            "A": "Predictive Maintenance (Pemeliharaan Prediktif \/ Condition-Based)",
+            "B": "Run-to-Failure Maintenance",
+            "C": "Emergency Salvage",
+            "D": "Manual Overclocking",
+            "E": "Static Inventory Audit"
+        },
+        "answer_key": "A",
+        "option_scores": null,
+        "rationale": "Predictive\/Condition-based maintenance memanfaatkan telemetri kondisi aktual (S.M.A.R.T., sensor suhu, log error ECC RAM, tegangan sel UPS) untuk menjadwalkan penggantian tepat sebelum kerusakan fatal terjadi.",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-065",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "Pemeliharaan, Perawatan, & Kalibrasi",
+        "difficulty": "medium",
+        "question_text": "Sesuai standar praktik baik tata kelola ruang server \/ data center laboratorium (referensi ASHRAE TC 9.9), rentang suhu udara masuk (supply air) dan kelembaban relatif (RH) yang direkomendasikan untuk menjaga keandalan server adalah...",
+        "options": {
+            "A": "Suhu 5°C–10°C dan kelembaban 90%–95%",
+            "B": "Suhu 18°C–27°C dan kelembaban relatif sekitar 40%–60% (tanpa kondensasi)",
+            "C": "Suhu 35°C–42°C dan kelembaban 10%–15%",
+            "D": "Suhu 0°C–5°C dan kelembaban 85%",
+            "E": "Suhu bebas di atas 32°C asalkan ada kipas angin meja"
+        },
+        "answer_key": "B",
+        "option_scores": null,
+        "rationale": "Rekomendasi ASHRAE untuk ruang server adalah suhu 18°C–27°C dan RH ~40%–60% (titik embun aman). Kelembaban terlalu rendah (<20-30%) meningkatkan risiko ESD, sedangkan terlalu tinggi (>70-80%) memicu korosi dan kondensasi.",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-066",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "Pemeliharaan, Perawatan, & Kalibrasi",
+        "difficulty": "hots",
+        "question_text": "Dalam pengamanan daya listrik ruang server laboratorium yang memuat beberapa rack server dan switch inti, tipe UPS (Uninterruptible Power Supply) yang memberikan isolasi daya paling bersih dengan waktu pindah (transfer time) 0 milidetik karena beban selalu disuplai melalui inverter adalah...",
+        "options": {
+            "A": "Offline \/ Standby UPS",
+            "B": "Line-Interactive UPS",
+            "C": "Online Double-Conversion UPS",
+            "D": "Surge Protector Strip biasa",
+            "E": "Step-down Transformer manual"
+        },
+        "answer_key": "C",
+        "option_scores": null,
+        "rationale": "Online Double-Conversion UPS mengubah listrik AC -> DC (rectifier\/charger) -> AC murni (inverter) secara terus-menerus sehingga transfer time saat listrik PLN padam adalah 0 ms dan server terlindungi dari fluktuasi frekuensi maupun harmonisa tegangan.",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-067",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "Pemeliharaan, Perawatan, & Kalibrasi",
+        "difficulty": "medium",
+        "question_text": "Dalam konteks metrologi dan kalibrasi peralatan ukur laboratorium (seperti multimeter presisi, osiloskop, atau termohigrometer ruang server), istilah yang menyatakan kedekatan hasil pengukuran terhadap nilai sebenarnya yang terstandar disebut...",
+        "options": {
+            "A": "Akurasi (Accuracy)",
+            "B": "Presisi (Precision \/ Repeatability)",
+            "C": "Resolusi (Resolution)",
+            "D": "Histeresis",
+            "E": "Redundansi"
+        },
+        "answer_key": "A",
+        "option_scores": null,
+        "rationale": "Akurasi adalah kedekatan hasil ukur dengan nilai acuan sebenarnya (true value). Presisi adalah kedekatan\/konsistensi antarpengukuran berulang satu sama lain, sedangkan resolusi adalah perubahan terkecil yang dapat ditampilkan alat.",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-068",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "Pemeliharaan, Perawatan, & Kalibrasi",
+        "difficulty": "hots",
+        "question_text": "Pada sebuah sertifikat kalibrasi termohigrometer ruang server tertulis hasil pembacaan alat 24,5°C saat standar acuan menunjukkan 24,0°C dengan ketidakpastian bentangan ±0,2°C (k=2). Nilai koreksi yang harus ditambahkan pada pembacaan alat tersebut adalah...",
+        "options": {
+            "A": "+0,5°C",
+            "B": "-0,5°C",
+            "C": "+0,2°C",
+            "D": "-0,2°C",
+            "E": "0,0°C"
+        },
+        "answer_key": "B",
+        "option_scores": null,
+        "rationale": "Dalam metrologi: Kesalahan penunjukan (error) = Penunjukan alat - Nilai standar = 24,5 - 24,0 = +0,5°C. Koreksi = -Error = Nilai standar - Penunjukan alat = 24,0 - 24,5 = -0,5°C.",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-069",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "Pemeliharaan, Perawatan, & Kalibrasi",
+        "difficulty": "medium",
+        "question_text": "Ketika menjalankan strategi pencadangan data (backup) server laboratorium dan repositori akademik sesuai praktik terbaik industri 'Aturan 3-2-1', makna dari aturan 3-2-1 tersebut adalah...",
+        "options": {
+            "A": "3 salinan data, disimpan pada 2 jenis media berbeda, dengan minimal 1 salinan berada di lokasi terpisah (offsite).",
+            "B": "3 teknisi memegang 2 kata sandi untuk 1 server utama.",
+            "C": "Backup dilakukan jam 3 pagi selama 2 menit untuk 1 bulan sekali.",
+            "D": "3 harddisk digabung menjadi 2 partisi dalam 1 komputer yang sama.",
+            "E": "Menghapus 3 file lama setiap 2 hari pada 1 folder arsip."
+        },
+        "answer_key": "A",
+        "option_scores": null,
+        "rationale": "Aturan 3-2-1 backup: simpan minimal 3 salinan data (1 produksi + 2 cadangan), pada 2 tipe media penyimpanan berbeda (mis. disk NAS + LTO\/cloud\/disk eksternal terisolasi), dengan minimal 1 salinan offsite (atau immutable\/air-gapped) untuk mengantisipasi bencana fisik maupun ransomware.",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-070",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "Pemeliharaan, Perawatan, & Kalibrasi",
+        "difficulty": "medium",
+        "question_text": "Mengapa pengujian pemulihan cadangan (restore test) secara berkala sama pentingnya dengan proses backup itu sendiri?",
+        "options": {
+            "A": "Untuk mempercepat habisnya kapasitas baterai CMOS.",
+            "B": "Untuk memverifikasi integritas file backup dan memastikan sistem benar-benar dapat dipulihkan dalam target Recovery Time Objective (RTO) saat terjadi insiden nyata.",
+            "C": "Agar harddisk bekerja lebih panas setiap minggu.",
+            "D": "Supaya file backup terhapus otomatis setelah berhasil dibuat.",
+            "E": "Untuk menggantikan fungsi antivirus pada PC klien."
+        },
+        "answer_key": "B",
+        "option_scores": null,
+        "rationale": "Backup yang tidak pernah diuji pemulihannya berisiko rusak (corrupt) atau gagal dipulihkan saat krisis. Restore test memastikan kelayakan arsip cadangan dan mengukur waktu pemulihan (RTO) serta batas kehilangan data (RPO).",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-071",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "Pemeliharaan, Perawatan, & Kalibrasi",
+        "difficulty": "hots",
+        "question_text": "Beberapa PC workstation laboratorium mengalami mati mendadak saat menjalankan kompilasi atau rendering grafis berat, meskipun listrik PLN stabil. Ketika dicek, suhu prosesor cepat melonjak di atas 95°C dalam hitungan detik. Tindakan pemeliharaan yang paling tepat dan berurutan adalah...",
+        "options": {
+            "A": "Langsung mengganti monitor dan keyboard dengan unit baru.",
+            "B": "Memeriksa kebersihan heatsink\/kipas pendingin dari debu penyumbat, memastikan putaran fan normal, membersihkan pasta termal lama yang mengering dengan isopropyl alcohol, lalu mengoleskan ulang thermal paste berkualitas baik.",
+            "C": "Menghapus sistem operasi Linux dan menggantinya dengan sistem operasi lain.",
+            "D": "Melepas heatsink prosesor agar udara AC langsung mengenai permukaan CPU.",
+            "E": "Menyemprotkan air dingin ke dalam casing PC saat menyala."
+        },
+        "answer_key": "B",
+        "option_scores": null,
+        "rationale": "Thermal throttling atau thermal shutdown saat beban tinggi umumnya disebabkan penumpukan debu di sirip heatsink\/fan atau thermal paste yang mengering sehingga transfer panas CPU ke heatsink terhambat.",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-072",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "Pemeliharaan, Perawatan, & Kalibrasi",
+        "difficulty": "medium",
+        "question_text": "Dalam pengelolaan sistem pentanahan (grounding) untuk instalasi kelistrikan laboratorium komputer dan ruang server sesuai Persyaratan Umum Instalasi Listrik (PUIL), nilai resistansi pembumian yang disyaratkan agar aman dari kebocoran arus dan gangguan sinyal elektronik umumnya adalah...",
+        "options": {
+            "A": "Lebih besar dari 50 Ohm",
+            "B": "Maksimal 5 Ohm (dan untuk peralatan TI\/datacenter sensitif idealnya ≤ 1–2 Ohm)",
+            "C": "Tepat 220 Ohm",
+            "D": "Tak terhingga (rangkaian terbuka)",
+            "E": "Antara 100 hingga 500 Ohm"
+        },
+        "answer_key": "B",
+        "option_scores": null,
+        "rationale": "Sesuai PUIL, resistansi pembumian instalasi listrik umum harus ≤ 5 Ohm, sementara untuk ruang server dan peralatan elektronik presisi sering ditargetkan lebih rendah (≤ 1–2 Ohm) guna menjamin proteksi ELCB\/RCCB bekerja cepat dan mencegah ground loop.",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-073",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "K3 Laboratorium & Pengelolaan BMN",
+        "difficulty": "hots",
+        "question_text": "Terjadi percikan api dan kepulan asap dari panel UPS dan rak switch listrik yang masih bertegangan di dalam ruang server laboratorium. Jenis Alat Pemadam Api Ringan (APAR) yang WAJIB digunakan oleh PLP atau tim tanggap darurat untuk memadamkan kebakaran listrik (Kelas C) tanpa merusak komponen elektronik dan tanpa risiko sengatan listrik adalah...",
+        "options": {
+            "A": "APAR Air bertekanan (Water)",
+            "B": "APAR Busa (Foam AFFF)",
+            "C": "APAR Karbon Dioksida (CO2) atau Clean Agent (mis. FM-200 \/ Halotron \/ Novec)",
+            "D": "Selimut basah yang dicelupkan air keran",
+            "E": "APAR Kimia Cair Khusus Minyak Masak (Kelas K)"
+        },
+        "answer_key": "C",
+        "option_scores": null,
+        "rationale": "Kebakaran peralatan listrik bertegangan (Kelas C) dilarang keras dipadamkan dengan air atau busa karena bersifat konduktor listrik! APAR CO2 atau Clean Agent bersifat non-konduktif dan tidak meninggalkan residu serbuk korosif pada papan sirkuit elektronik.",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-074",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "K3 Laboratorium & Pengelolaan BMN",
+        "difficulty": "medium",
+        "question_text": "Dalam teknik penggunaan APAR yang benar saat terjadi kebakaran awal di laboratorium, akronim standar prosedur operasional yang harus diikuti adalah PASS, yang berarti...",
+        "options": {
+            "A": "Pull (tarik pin pengaman), Aim (arahkan nosel ke pangkal api), Squeeze (tekan tuas), Sweep (sapukan ke kiri-kanan secara merata).",
+            "B": "Push (dorong tabung ke api), Ask (tanya rekan), Stand (berdiri di depan asap), Stop (hentikan listrik).",
+            "C": "Pull (tarik kabel), Aim (arahkan ke atas langit-langit), Spray (semprot terus-menerus), Save (simpan sisa isi).",
+            "D": "Pack (kemasi alat), Alert (bunyikan alarm), Sit (duduk tenang), Search (cari sumber listrik).",
+            "E": "Open (buka jendela lebar), Aim (arahkan ke puncak nyala api), Shake (kocok tabung), Shut (tutup pintu)."
+        },
+        "answer_key": "A",
+        "option_scores": null,
+        "rationale": "Prosedur baku pengoperasian APAR adalah PASS: Pull the pin, Aim at the base of the fire (pangkal api, bukan ujung lidah api), Squeeze the handle, Sweep from side to side dengan posisi membelakangi arah angin\/pintu keluar.",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-075",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "K3 Laboratorium & Pengelolaan BMN",
+        "difficulty": "hots",
+        "question_text": "Saat seorang mahasiswa sedang merangkai catu daya di laboratorium elektronika\/komputer, tiba-tiba ia tersengat listrik dari kabel terkelupas dan masih menempel pada sumber tegangan. Tindakan pertolongan pertama K3 yang PALING BENAR dilakukan pertama kali oleh petugas laboratorium adalah...",
+        "options": {
+            "A": "Langsung menarik tubuh korban dengan tangan kosong sekuat tenaga.",
+            "B": "Menyiramkan air dingin ke lantai sekitar korban.",
+            "C": "Segera memutus sumber aliran listrik (matikan MCB\/saklar utama atau cabut steker) atau jika tidak memungkinkan, jauhkan konduktor menggunakan benda isolator kering (kayu\/plastik kering) sebelum menyentuh korban.",
+            "D": "Memfoto kejadian terlebih dahulu untuk laporan berita acara.",
+            "E": "Memberi korban minum air manis sebelum sumber listrik dimatikan."
+        },
+        "answer_key": "C",
+        "option_scores": null,
+        "rationale": "Menarik korban dengan tangan kosong atau menyiram air saat arus masih mengalir membuat penolong ikut tersengat listrik. Langkah pertama K3 adalah mengamankan penolong dengan memutus sumber listrik (LOTO\/MCB) atau memisahkan penghantar memakai isolator kering, lalu memeriksa kesadaran\/napas korban dan memanggil bantuan medis.",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-076",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "K3 Laboratorium & Pengelolaan BMN",
+        "difficulty": "medium",
+        "question_text": "Prosedur keselamatan kerja berupa penguncian dan pelabelan sumber energi listrik\/mesin agar tidak dihidupkan secara tidak sengaja oleh orang lain saat teknisi sedang memperbaiki panel server atau instalasi daya dikenal dengan istilah...",
+        "options": {
+            "A": "Lockout \/ Tagout (LOTO)",
+            "B": "Plug and Play (PnP)",
+            "C": "Single Sign-On (SSO)",
+            "D": "Load Balancing",
+            "E": "Overclocking"
+        },
+        "answer_key": "A",
+        "option_scores": null,
+        "rationale": "LOTO (Lockout\/Tagout) adalah prosedur K3 mengisolasi sumber energi berbahaya, mengunci pemutus daya (lockout), dan memasang kartu peringatan identitas pekerja (tagout) selama perbaikan berlangsung.",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-077",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "K3 Laboratorium & Pengelolaan BMN",
+        "difficulty": "medium",
+        "question_text": "Dalam pengelolaan limbah bahan berbahaya dan beracun (B3) elektronik (e-waste) di laboratorium TI—seperti baterai UPS VRLA bekas, baterai CMOS, lampu neon\/TL rusak, serta PCB dan timah solder bekas—prosedur yang sesuai peraturan lingkungan hidup (PP No. 22 Tahun 2021) adalah...",
+        "options": {
+            "A": "Membuang langsung ke tempat sampah umum kampus bersama sisa makanan.",
+            "B": "Membakar baterai UPS dan PCB bekas di halaman belakang kampus.",
+            "C": "Mengumpulkan secara terpilah di wadah\/TPS Limbah B3 berlabel dengan penampungan aman serta menyerahkannya melalui unit pengelola kampus kepada pengolah\/pengumpul limbah B3 berizin.",
+            "D": "Mengubur komponen PCB rusak di dalam tanah area taman politeknik.",
+            "E": "Menjual baterai bekas ke mahasiswa untuk dipakai mainan tanpa pelabelan."
+        },
+        "answer_key": "C",
+        "option_scores": null,
+        "rationale": "E-waste dan baterai bekas mengandung logam berat berbahaya (timbal, merkuri, kadmium, asam sulfat\/litium) yang dikategorikan limbah B3, wajib dipilah, disimpan di TPS B3 sementara (dengan batas masa simpan sesuai aturan), dan dikelola pihak berizin.",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-078",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "K3 Laboratorium & Pengelolaan BMN",
+        "difficulty": "medium",
+        "question_text": "Pada tata kelola Barang Milik Negara (BMN) di perguruan tinggi negeri seperti Politeknik Negeri Samarinda, daftar yang memuat rincian nama barang, kode barang, NUP (Nomor Urut Pendaftaran), kondisi, dan lokasi spesifik di suatu ruang laboratorium serta wajib ditempel di dinding ruangan disebut...",
+        "options": {
+            "A": "Daftar Barang Ruangan (DBR)",
+            "B": "Daftar Isian Pelaksanaan Anggaran (DIPA)",
+            "C": "Surat Perintah Membayar (SPM)",
+            "D": "Kartu Rencana Studi (KRS)",
+            "E": "Berita Acara Pemeriksaan Polisi"
+        },
+        "answer_key": "A",
+        "option_scores": null,
+        "rationale": "Dalam penatausahaan BMN (aplikasi SIMAK-BMN \/ SAKTI), Daftar Barang Ruangan (DBR) mencatat seluruh BMN yang berada dalam suatu ruangan tertentu beserta penanggung jawab ruangan agar mudah diaudit fisik.",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-079",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "K3 Laboratorium & Pengelolaan BMN",
+        "difficulty": "hots",
+        "question_text": "Di gudang laboratorium terdapat 15 unit PC generasi lama keluaran 12 tahun lalu yang sudah rusak berat (motherboard terbakar\/tidak ekonomis diperbaiki) dan menumpuk memakan tempat. Langkah tata kelola BMN yang SAH sebelum membuang atau melelang perangkat tersebut adalah...",
+        "options": {
+            "A": "Langsung membuang PC ke tempat pembuangan sampah akhir kota agar gudang rapi.",
+            "B": "Menghibahkan secara lisan kepada tukang loak dan memasukkan uangnya ke kas unit lab.",
+            "C": "Melakukan pendataan kondisi rusak berat, mengajukan usulan penghapusan BMN kepada Kuasa Pengguna Barang\/Bagian BMN melalui pemeriksaan tim verifikasi, menghapus data sensitif media penyimpanan (sanitasi data), hingga terbit SK Penghapusan dan pelaksanaan lelang\/pemusnahan resmi.",
+            "D": "Membongkar seluruh PC menjadi suku cadang lalu membuang label kode BMN-nya.",
+            "E": "Menyimpan perangkat tersebut di koridor luar gedung selama hujan dan panas."
+        },
+        "answer_key": "C",
+        "option_scores": null,
+        "rationale": "Aset negara (BMN) tidak boleh dibuang, dijual, atau dihibahkan sepihak tanpa SK Penghapusan resmi sesuai PP No. 27 Tahun 2014 jo. PP No. 28 Tahun 2020 dan PMK tentang Penghapusan BMN. Untuk perangkat TI, sanitasi\/penghancuran data media penyimpanan juga wajib sebelum pelepasan aset.",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-080",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "K3 Laboratorium & Pengelolaan BMN",
+        "difficulty": "medium",
+        "question_text": "Dalam penerapan ergonomi kerja di laboratorium komputer untuk mencegah gangguan muskuloskeletal (seperti nyeri leher dan sindrom lorong karpal \/ CTS) selama praktikum berjam-jam, pengaturan posisi monitor dan meja yang ideal adalah...",
+        "options": {
+            "A": "Bagian atas layar monitor sejajar atau sedikit di bawah garis pandang mata (±15°–20° ke bawah) dengan jarak sekitar 50–70 cm, siku membentuk sudut ~90°–110°, dan telapak kaki menapak rata.",
+            "B": "Layar monitor diletakkan 20 cm di atas kepala agar pengguna selalu mendongak.",
+            "C": "Posisi duduk membungkuk di kursi tanpa sandaran dengan pergelangan tangan menekuk tajam ke atas.",
+            "D": "Cahaya jendela diarahkan langsung memantul pada permukaan layar monitor yang mengkilap.",
+            "E": "Menurunkan ketinggian kursi sehingga lutut lebih tinggi dari pinggang."
+        },
+        "answer_key": "A",
+        "option_scores": null,
+        "rationale": "Standar ergonomi VDU (Visual Display Unit) mengatur tepi atas monitor sejajar\/sedikit di bawah mata, jarak pandang sepanjang lengan (50–70 cm), sudut siku ~90°–100° netral, paha horizontal, serta pencahayaan bebas silau (anti-glare).",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-081",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "K3 Laboratorium & Pengelolaan BMN",
+        "difficulty": "medium",
+        "question_text": "Ketika proses penyolderan komponen elektronik dilakukan oleh mahasiswa di ruang laboratorium tertutup, bahaya kesehatan kerja utama yang timbul dan pengendalian teknis (engineering control) yang paling efektif adalah...",
+        "options": {
+            "A": "Bahaya radiasi nuklir; dikendalikan dengan kacamata hitam biasa.",
+            "B": "Terhirupnya asap fluks\/uap timah solder yang berisiko iritasi saluran napas; dikendalikan dengan penyediaan sistem lokal exhaust \/ fume extractor, ventilasi baik, penggunaan solder bebas timbal (lead-free), serta masker dan kacamata pelindung.",
+            "C": "Bahaya tenggelam; dikendalikan dengan pelampung.",
+            "D": "Bahaya kebisingan di atas 120 dB; dikendalikan dengan mematikan lampu ruangan.",
+            "E": "Bahaya infeksi bakteri; dikendalikan dengan pendingin ruangan bersuhu 10°C."
+        },
+        "answer_key": "B",
+        "option_scores": null,
+        "rationale": "Dalam hierarki pengendalian bahaya K3 (Eliminasi -> Substitusi -> Rekayasa Teknis -> Administrasi -> APD), penggunaan solder lead-free (substitusi), fume extractor\/exhaust lokal (rekayasa teknis), dan kacamata\/masker (APD) mengendalikan paparan asap fluks dan logam solder.",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-082",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "K3 Laboratorium & Pengelolaan BMN",
+        "difficulty": "hots",
+        "question_text": "Dalam sistem pelaporan BMN pemerintah pusat saat ini (termasuk pada satuan kerja di bawah Kemendiktisaintek), aplikasi terintegrasi yang digunakan untuk pencatatan aset tetap, persediaan habis pakai, hingga pelaporan keuangan secara tunggal adalah...",
+        "options": {
+            "A": "SAKTI (Sistem Aplikasi Keuangan Tingkat Instansi)",
+            "B": "PDDIKTI Feeder saja",
+            "C": "Moodle LMS",
+            "D": "Wireshark",
+            "E": "Cisco Packet Tracer"
+        },
+        "answer_key": "A",
+        "option_scores": null,
+        "rationale": "Kementerian Keuangan menerapkan aplikasi SAKTI (modul Aset Tetap, modul Persediaan, dll.) sebagai pengganti SIMAK-BMN dan Aplikasi Persediaan sebelumnya pada seluruh satker K\/L.",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-083",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "K3 Laboratorium & Pengelolaan BMN",
+        "difficulty": "medium",
+        "question_text": "Berdasarkan hierarki pengendalian bahaya K3 (Hierarchy of Controls) standar ISO 45001, urutan langkah pengendalian risiko dari yang PALING efektif hingga yang menjadi pertahanan terakhir adalah...",
+        "options": {
+            "A": "APD -> Administrasi -> Rekayasa Teknis -> Substitusi -> Eliminasi",
+            "B": "Eliminasi -> Substitusi -> Rekayasa Teknis (Engineering) -> Pengendalian Administratif -> Alat Pelindung Diri (APD)",
+            "C": "Pengendalian Administratif -> Eliminasi -> APD -> Substitusi -> Rekayasa Teknis",
+            "D": "APD -> Eliminasi -> Pengendalian Administratif -> Substitusi -> Rekayasa Teknis",
+            "E": "Rekayasa Teknis -> APD -> Administrasi -> Eliminasi -> Substitusi"
+        },
+        "answer_key": "B",
+        "option_scores": null,
+        "rationale": "Hierarki kontrol K3 dari paling efektif ke paling akhir: (1) Eliminasi sumber bahaya, (2) Substitusi dengan bahan\/proses lebih aman, (3) Rekayasa Teknis (exhaust, grounding, pelindung mesin), (4) Pengendalian Administratif (SOP, rambu, rotasi), dan (5) APD.",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-084",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "K3 Laboratorium & Pengelolaan BMN",
+        "difficulty": "medium",
+        "question_text": "Apabila terjadi insiden nyaris celaka (near miss) di laboratorium—misalnya kabel daya stopkontak lantai nyaris tersandung mahasiswa atau muncul bau kabel terbakar tanpa api—sikap manajemen K3 laboratorium yang tepat adalah...",
+        "options": {
+            "A": "Mengabaikannya karena belum menimbulkan korban cedera fisik.",
+            "B": "Mengamankan area segera, mencatat laporan near miss pada log insiden K3, melakukan investigasi akar penyebab, dan menerapkan perbaikan pencegahan agar tidak berkembang menjadi kecelakaan nyata.",
+            "C": "Menyembunyikan kejadian agar angka zero accident pada papan pengumuman tidak tercoreng.",
+            "D": "Memarahi mahasiswa tersebut dan menyuruhnya pulang.",
+            "E": "Menunggu hingga terjadi kecelakaan serius baru memperbaiki instalasi kabel."
+        },
+        "answer_key": "B",
+        "option_scores": null,
+        "rationale": "Dalam teori keselamatan kerja (Heinrich's Safety Triangle), ratusan near miss mendahului satu kecelakaan fatal. Pencatatan dan investigasi near miss adalah kunci pencegahan kecelakaan kerja yang efektif.",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-085",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "Pengevaluasian Sistem Kerja Lab",
+        "difficulty": "hots",
+        "question_text": "Dalam mengevaluasi keandalan perangkat server laboratorium selama satu tahun berjalan, diketahui server mengalami total waktu henti tak terencana (unplanned downtime) selama 8,76 jam dari total 8.760 jam dalam setahun. Berapakah tingkat ketersediaan (availability) server tersebut dan bagaimana interpretasinya?",
+        "options": {
+            "A": "99,0% — setara standar tier rendah dengan downtime sangat tinggi.",
+            "B": "99,9% ('three nines') — tergolong baik untuk lab pendidikan, namun perlu evaluasi akar gangguan jika berdampak pada ujian daring.",
+            "C": "99,999% ('five nines') — tidak ada gangguan berarti.",
+            "D": "90,0% — server rusak sebagian besar tahun.",
+            "E": "98,5% — melebihi batas SLA."
+        },
+        "answer_key": "B",
+        "option_scores": null,
+        "rationale": "Availability = (Total waktu - Downtime) \/ Total waktu = (8760 - 8,76) \/ 8760 = 8751,24 \/ 8760 = 0,999 = 99,9% ('three nines'). Analisis ini membantu PLP mengevaluasi apakah dibutuhkan redundansi UPS\/cluster pada jam ujian krusial.",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-086",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "Pengevaluasian Sistem Kerja Lab",
+        "difficulty": "medium",
+        "question_text": "Standar internasional yang menjadi acuan utama kompetensi laboratorium pengujian dan kalibrasi (termasuk aspek ketidakberpihakan, kerahasiaan, ketertelusuran metrologi, serta pengendalian rekaman teknis) adalah...",
+        "options": {
+            "A": "ISO\/IEC 17025",
+            "B": "ISO 14001 saja",
+            "C": "IEEE 802.11ax",
+            "D": "ISO 9000 Definisi",
+            "E": "RFC 1918"
+        },
+        "answer_key": "A",
+        "option_scores": null,
+        "rationale": "ISO\/IEC 17025 adalah standar internasional persyaratan umum kompetensi laboratorium pengujian dan kalibrasi (di Indonesia diakreditasi oleh KAN - Komite Akreditasi Nasional).",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-087",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "Pengevaluasian Sistem Kerja Lab",
+        "difficulty": "hots",
+        "question_text": "Saat melakukan evaluasi akhir semester terhadap hasil pengisian kuesioner kepuasan pengguna (dosen dan mahasiswa) dan catatan kerusakan alat di Lab Pemrograman, ditemukan keluhan utama bahwa waktu booting PC terlalu lambat (4 menit) sehingga menyita waktu praktikum. Metode evaluasi akar masalah (root cause analysis) yang paling tepat digunakan PLP adalah...",
+        "options": {
+            "A": "Membeli kursi baru agar mahasiswa tidak bosan menunggu booting.",
+            "B": "Menerapkan diagram sebab-akibat (Fishbone\/Ishikawa) atau 5-Whys untuk menelusuri faktor perangkat keras (HDD vs SSD), layanan startup OS berlebih, atau sinkronisasi profil jaringan, lalu menyusun rekomendasi perbaikan berbasis data.",
+            "C": "Mengurangi durasi praktikum dari 150 menit menjadi 60 menit.",
+            "D": "Menyalahkan mahasiswa karena menekan tombol power secara bersamaan.",
+            "E": "Mengabaikan hasil kuesioner karena rata-rata nilai kepuasan masih di atas 3,0."
+        },
+        "answer_key": "B",
+        "option_scores": null,
+        "rationale": "Evaluasi sistem kerja laboratorium oleh PLP Ahli Pertama menuntut analisis akar masalah (Root Cause Analysis seperti Fishbone\/5-Whys) dan pengujian berbasis data (mis. bottleneck I\/O HDD mekanik yang perlu migrasi SSD atau pembersihan startup script), bukan solusi kosmetik.",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-088",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "Pengevaluasian Sistem Kerja Lab",
+        "difficulty": "medium",
+        "question_text": "Dalam mekanisme Audit Mutu Internal (AMI) oleh Satuan\/Lembaga Penjaminan Mutu Perguruan Tinggi (SPMI), temuan 'Ketidaksesuaian Mayor' pada pengelolaan laboratorium dapat terjadi apabila...",
+        "options": {
+            "A": "Ada satu kalimat salah ketik (typo) minor pada judul poster tata tertib.",
+            "B": "Terjadi pelanggaran sistematis terhadap standar mutu\/K3 atau kegagalan berulang pelaksanaan SOP inti (misalnya alat uji utama tidak terkalibrasi, dokumen rekaman keselamatan\/inventaris fiktif, atau lab beroperasi tanpa pengawasan K3 dasar).",
+            "C": "Warna cat dinding laboratorium sedikit berbeda dengan gedung rektorat.",
+            "D": "Salah satu pegawai mengenakan kemeja berbeda warna di hari bebas.",
+            "E": "Sisa stok kertas catatan masih menumpuk di laci."
+        },
+        "answer_key": "B",
+        "option_scores": null,
+        "rationale": "Temuan Mayor dalam audit mutu terjadi bila ada ketidakhadiran\/kegagalan sistemik dalam pemenuhan persyaratan standar yang berdampak langsung pada validitas hasil, mutu layanan, atau keselamatan pengguna.",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-089",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "Pengevaluasian Sistem Kerja Lab",
+        "difficulty": "hots",
+        "question_text": "Untuk menilai kinerja pemeliharaan perangkat laboratorium secara kuantitatif, dua metrik keandalan teknis yang paling sering dihitung oleh pengelola infrastruktur TI adalah MTBF dan MTTR. Apa makna dari MTBF meningkat dan MTTR menurun?",
+        "options": {
+            "A": "Alat semakin sering rusak dan proses perbaikannya semakin lambat.",
+            "B": "Rata-rata jarak waktu antarkerusakan alat semakin panjang (lebih andal) dan rata-rata waktu perbaikan saat terjadi gangguan semakin cepat (respon pemulihan membaik).",
+            "C": "Anggaran pemeliharaan membengkak tanpa adanya perbaikan kualitas.",
+            "D": "Jumlah perangkat yang dihapuskan meningkat dua kali lipat.",
+            "E": "Konsumsi daya listrik meningkat setiap jam."
+        },
+        "answer_key": "B",
+        "option_scores": null,
+        "rationale": "MTBF (Mean Time Between Failures) mengukur keandalan rata-rata antar kegagalan (semakin tinggi semakin baik), sedangkan MTTR (Mean Time To Repair\/Recover) mengukur kecepatan pemulihan rata-rata (semakin rendah semakin baik).",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-090",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "Pengevaluasian Sistem Kerja Lab",
+        "difficulty": "medium",
+        "question_text": "Ketika mengevaluasi efektivitas SOP peminjaman alat laboratorium setelah enam bulan penerapan, indikator bahwa SOP tersebut perlu direvisi adalah...",
+        "options": {
+            "A": "Seluruh peminjam mematuhi alur tanpa hambatan dan tidak ada kehilangan alat.",
+            "B": "Terdapat tahapan birokrasi berulang yang menyebabkan antrean panjang, masih terjadi kebingungan formulir oleh pengguna, atau adanya alat\/teknologi baru yang belum tercakup di SOP lama.",
+            "C": "SOP telah ditandatangani oleh pimpinan unit.",
+            "D": "Setiap dosen mengetahui lokasi ruang laboratorium.",
+            "E": "Dokumen SOP tersimpan rapi dalam format PDF."
+        },
+        "answer_key": "B",
+        "option_scores": null,
+        "rationale": "Revisi SOP dipicu oleh temuan bottleneck efisiensi, ketidakjelasan instruksi bagi pengguna, ketidaksesuaian dengan kondisi lapangan terkini, atau perubahan regulasi\/peralatan baru.",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-091",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "Pengembangan Kegiatan Lab",
+        "difficulty": "hots",
+        "question_text": "Dalam rangka pengembangan kegiatan laboratorium di Politeknik Negeri Samarinda yang selaras dengan konsep Teaching Factory (TeFa) pendidikan vokasi, peran paling strategis yang dapat diinisiasi PLP Ahli Pertama bersama dosen adalah...",
+        "options": {
+            "A": "Menutup laboratorium dari kegiatan proyek industri agar perangkat tidak cepat aus.",
+            "B": "Merancang tata kelola laboratorium berstandar simulasi industri nyata (alur kerja produksi\/layanan TI, kontrol kualitas, manajemen tiket proyek, dan dokumentasi profesional) sehingga praktikum mahasiswa menghasilkan produk\/jasa terstandar.",
+            "C": "Mengganti seluruh modul praktik menjadi hafalan teori di kelas.",
+            "D": "Membuka jasa servis pribadi teknisi di ruang laboratorium di luar pembukuan kampus.",
+            "E": "Membatasi mahasiswa hanya mengerjakan tugas simulasi fiktif tanpa studi kasus nyata."
+        },
+        "answer_key": "B",
+        "option_scores": null,
+        "rationale": "Teaching Factory (TeFa) merupakan model pembelajaran vokasi berbasis produksi\/jasa yang mengacu pada standar dan prosedur industri nyata. PLP berperan menata sistem operasional, SOP kualitas, serta lingkungan praktik agar menyerupai atmosfer kerja industri profesional.",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-092",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "Pengembangan Kegiatan Lab",
+        "difficulty": "medium",
+        "question_text": "Salah satu bentuk inovasi pengembangan alat\/metode praktikum oleh PLP Ahli Pertama ketika perangkat trainer komersial sangat mahal adalah membuat modul trainer mikrokontroler & sensor IoT mandiri berbasis komponen modular. Sebelum trainer hasil inovasi tersebut resmi dipakai dalam praktikum massal, tahapan wajib yang harus dilakukan PLP adalah...",
+        "options": {
+            "A": "Langsung menggandakan 50 unit tanpa uji coba.",
+            "B": "Melakukan uji validasi fungsional, uji keandalan\/keselamatan listrik, verifikasi kesesuaian dengan capaian pembelajaran bersama dosen pengampu, serta menyusun modul\/IK pengoperasiannya.",
+            "C": "Menjual hak cipta modul secara pribadi ke vendor luar sebelum dilaporkan ke kampus.",
+            "D": "Menggunakannya hanya untuk pameran tanpa dokumentasi teknis.",
+            "E": "Menyimpan skematik rangkaian secara rahasia agar tidak dipelajari mahasiswa."
+        },
+        "answer_key": "B",
+        "option_scores": null,
+        "rationale": "Setiap inovasi alat\/metode laboratorium harus melalui validasi teknis, jaminan K3, verifikasi kesesuaian kurikulum oleh dosen pengampu, dan dilengkapi dokumentasi Instruksi Kerja sebelum diimplementasikan kepada mahasiswa.",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-093",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "Pengembangan Kegiatan Lab",
+        "difficulty": "hots",
+        "question_text": "Dalam pengembangan sistem laboratorium jarak jauh (Remote Lab \/ Virtual Lab) agar mahasiswa vokasi tetap dapat berlatih konfigurasi router jaringan dan server Linux dari luar kampus secara aman tanpa merusak jaringan inti, arsitektur terbaik yang dapat dikembangkan PLP adalah...",
+        "options": {
+            "A": "Memberikan alamat IP publik dan akses root langsung pada router utama kampus kepada setiap mahasiswa.",
+            "B": "Membangun server virtualisasi\/emulasi jaringan terisolasi (seperti EVE-NG \/ GNS3 \/ Containerlab atau Proxmox VLAN sandbox) di DMZ dengan akses terautentikasi melalui VPN\/bastion atau portal web.",
+            "C": "Menonaktifkan firewall kampus sepenuhnya saat jam praktikum daring.",
+            "D": "Meminta mahasiswa menginstal ulang laptop pribadi setiap hari dengan konfigurasi server produksi.",
+            "E": "Mengganti praktik jaringan dengan menonton video rekaman berdurasi 10 menit."
+        },
+        "answer_key": "B",
+        "option_scores": null,
+        "rationale": "Remote lab berbasis sandbox virtualisasi\/emulasi terisolasi (EVE-NG\/GNS3\/Containerlab\/Proxmox) di balik akses VPN\/bastion memberikan pengalaman konfigurasi perangkat nyata yang aman, terukur, dan terisolasi dari jaringan produksi kampus.",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-094",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "Pengembangan Kegiatan Lab",
+        "difficulty": "medium",
+        "question_text": "Dalam pengembangan profesionalisme, PLP Ahli Pertama didorong menyusun Karya Tulis Ilmiah (KTI) di bidang pengelolaan laboratorium. Topik KTI yang paling relevan dan bernilai bagi peningkatan tata kelola laboratorium komputer adalah...",
+        "options": {
+            "A": "Analisis perbandingan konsumsi listrik dan efisiensi pemulihan sistem antara metode image deployment PXE dan virtualisasi container pada laboratorium pemrograman.",
+            "B": "Resensi novel fiksi populer di kalangan mahasiswa.",
+            "C": "Catatan pribadi pengeluaran belanja rumah tangga pegawai.",
+            "D": "Opini politik praktis menjelang pemilihan kepala daerah.",
+            "E": "Daftar absensi harian pegawai laboratorium selama tiga bulan tanpa analisis."
+        },
+        "answer_key": "A",
+        "option_scores": null,
+        "rationale": "KTI PLP mengangkat kajian empiris, rekayasa sistem, efisiensi pemeliharaan, kalibrasi, keselamatan kerja, atau inovasi metode praktikum yang memberi kontribusi nyata bagi manajemen laboratorium pendidikan.",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-095",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "Pengembangan Kegiatan Lab",
+        "difficulty": "medium",
+        "question_text": "Untuk mengembangkan fungsi laboratorium tidak hanya sebagai tempat praktikum rutin, melainkan juga mendukung skema sertifikasi kompetensi mahasiswa melalui Lembaga Sertifikasi Profesi (LSP) P1 Politeknik, laboratorium dapat diusulkan dan disiapkan menjadi...",
+        "options": {
+            "A": "Tempat Uji Kompetensi (TUK) yang memenuhi standar skema KKNI\/SKKNI Badan Nasional Sertifikasi Profesi (BNSP).",
+            "B": "Tempat penyimpanan sementara barang bekas jurusannya.",
+            "C": "Ruang rapat eksklusif organisasi luar kampus.",
+            "D": "Pusat komersial penyewaan game center umum.",
+            "E": "Gudang arsip keuangan lama."
+        },
+        "answer_key": "A",
+        "option_scores": null,
+        "rationale": "Di pendidikan tinggi vokasi (politeknik), laboratorium berperan vital sebagai Tempat Uji Kompetensi (TUK) LSP P1 yang terverifikasi sesuai standar BNSP guna membekali lulusan dengan sertifikat kompetensi kerja diakui industri.",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-096",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "Tata Kelola Kemendiktisaintek & Vokasi",
+        "difficulty": "medium",
+        "question_text": "Sesuai Undang-Undang Nomor 12 Tahun 2012 tentang Pendidikan Tinggi, tiga pilar kewajiban perguruan tinggi yang dikenal sebagai Tridharma Perguruan Tinggi yang didukung langsung oleh layanan laboratorium adalah...",
+        "options": {
+            "A": "Pendidikan, Penelitian, dan Pengabdian kepada Masyarakat.",
+            "B": "Pengadaan, Pemeliharaan, dan Penghapusan Aset.",
+            "C": "Perencanaan, Penganggaran, dan Pemasaran Komersial.",
+            "D": "Eksekutif, Legislatif, dan Yudikatif Kampus.",
+            "E": "Praktikum, Magang, dan Wisuda."
+        },
+        "answer_key": "A",
+        "option_scores": null,
+        "rationale": "Pasal 1 angka 9 UU No. 12 Tahun 2012 menetapkan Tridharma Perguruan Tinggi terdiri atas Pendidikan, Penelitian, dan Pengabdian kepada Masyarakat. Laboratorium melayani ketiga pilar tersebut secara terpadu.",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-097",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "Tata Kelola Kemendiktisaintek & Vokasi",
+        "difficulty": "hots",
+        "question_text": "Politeknik Negeri Samarinda merupakan perguruan tinggi penyelenggara pendidikan vokasi. Karakteristik utama pendidikan vokasi sesuai UU Pendidikan Tinggi dan Permendikbudristek tentang Standar Nasional Pendidikan Tinggi (SN-Dikti) yang menentukan tingginya peran strategis PLP adalah...",
+        "options": {
+            "A": "Pendidikan vokasi berorientasi penuh pada penguasaan filsafat ilmu murni tanpa praktik.",
+            "B": "Pendidikan vokasi menyiapkan mahasiswa untuk pekerjaan dengan keahlian terapan tertentu sehingga porsi pembelajaran praktik\/laboratorium\/bengkel\/studio mendominasi kurikulum.",
+            "C": "Pendidikan vokasi hanya menyelenggarakan program doktoral akademik murni.",
+            "D": "Pendidikan vokasi melarang kerja sama praktikum dengan dunia usaha dan dunia industri (DUDI).",
+            "E": "Pendidikan vokasi tidak memerlukan uji kompetensi maupun akreditasi program studi."
+        },
+        "answer_key": "B",
+        "option_scores": null,
+        "rationale": "Pasal 16 UU No. 12 Tahun 2012 menegaskan pendidikan vokasi merupakan pendidikan tinggi program diploma (D1–D4\/Sarjana Terapan, hingga Magister\/Doktor Terapan) yang menyiapkan mahasiswa untuk keahlian terapan tertentu. Karena bobot praktik sangat dominan, peran PLP dalam menjamin kesiapan lab menjadi sangat vital.",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-098",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "Tata Kelola Kemendiktisaintek & Vokasi",
+        "difficulty": "medium",
+        "question_text": "Dalam struktur Organisasi dan Tata Kerja (OTK) Politeknik Negeri di lingkungan Kemendiktisaintek, unit penunjang akademik yang mengelola fasilitas laboratorium bersama secara terpusat lintas jurusan umumnya disebut...",
+        "options": {
+            "A": "Unit Penunjang Akademik (UPA) \/ Unit Pelaksana Teknis (UPT) Laboratorium Terpadu",
+            "B": "Senat Mahasiswa Eksekutif",
+            "C": "Komisi Pemilihan Umum Daerah",
+            "D": "Koperasi Simpan Pinjam Pegawai",
+            "E": "Dewan Pengawas Eksternal Swasta"
+        },
+        "answer_key": "A",
+        "option_scores": null,
+        "rationale": "Dalam OTK terbaru perguruan tinggi negeri di bawah kementerian pendidikan tinggi, unit penunjang layanan teknis seperti laboratorium terpadu, TIK, atau bahasa diorganisasikan sebagai Unit Penunjang Akademik (UPA) \/ UPT di bawah Direktur\/Wakil Direktur Akademik (di samping laboratorium program studi\/jurusan).",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-099",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "Tata Kelola Kemendiktisaintek & Vokasi",
+        "difficulty": "hots",
+        "question_text": "Dalam Permendikbudristek Nomor 53 Tahun 2023 tentang Penjaminan Mutu Pendidikan Tinggi (SN-Dikti), perhitungan beban belajar mahasiswa dalam 1 Satuan Kredit Semester (SKS) adalah setara dengan...",
+        "options": {
+            "A": "15 jam belajar per semester.",
+            "B": "45 jam belajar per semester (yang mencakup proses belajar terbimbing, penugasan terstruktur, dan mandiri, termasuk kegiatan praktikum laboratorium).",
+            "C": "100 jam tatap muka per minggu.",
+            "D": "200 menit per tahun akademik.",
+            "E": "10 jam belajar hanya di akhir semester."
+        },
+        "answer_key": "B",
+        "option_scores": null,
+        "rationale": "Permendikbudristek No. 53 Tahun 2023 menyederhanakan definisi 1 SKS menjadi setara 45 jam per semester untuk pemenuhan capaian pembelajaran, memberi fleksibilitas bentuk pembelajaran (kuliah, responsi, tutorial, seminar, praktikum, praktik studio\/bengkel\/lapangan).",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-100",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "Tata Kelola Kemendiktisaintek & Vokasi",
+        "difficulty": "medium",
+        "question_text": "Dalam asesmen akreditasi program studi bidang Teknik Informatika, Sistem Informasi, atau Teknik Komputer oleh Lembaga Akreditasi Mandiri Informatika dan Komputer (LAM INFOKOM), aspek sarana prasarana laboratorium yang menjadi sorotan utama asesor meliputi...",
+        "options": {
+            "A": "Kecukupan rasio jumlah komputer\/perangkat terhadap mahasiswa, relevansi spesifikasi perangkat keras & lunak legal terhadap kurikulum terkini, bukti pemeliharaan\/kalibrasi, serta penerapan SOP dan K3 laboratorium.",
+            "B": "Jumlah spanduk promosi yang dipasang di depan ruang laboratorium.",
+            "C": "Merek sepatu yang dikenakan teknisi saat asesmen berlangsung.",
+            "D": "Banyaknya jumlah komputer rusak yang masih menumpuk di ruang praktikum.",
+            "E": "Ketersediaan permainan video hiburan di komputer praktikum."
+        },
+        "answer_key": "A",
+        "option_scores": null,
+        "rationale": "Kriteria sarana prasarana akreditasi LAM INFOKOM\/BAN-PT menilai kecukupan kapasitas akses (rasio alat-mahasiswa), kemutakhiran dan legalitas lisensi perangkat, bukti rekam pemeliharaan berkala, serta kelengkapan SOP dan fasilitas K3.",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-101",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "Tata Kelola Kemendiktisaintek & Vokasi",
+        "difficulty": "hots",
+        "question_text": "Dalam kebijakan transformasi pendidikan tinggi Kemendiktisaintek menuju 'Kampus Berdampak' dan penguatan riset terapan vokasi, bagaimana kontribusi optimal seorang PLP Ahli Pertama agar hasil praktikum dan riset di laboratorium politeknik memberi dampak nyata bagi daerah Kalimantan Timur?",
+        "options": {
+            "A": "Menjaga laboratorium tetap tertutup hanya untuk praktikum dasar buku teks lama.",
+            "B": "Memfasilitasi dukungan teknis riset terapan dosen-mahasiswa, hilirisasi prototipe teknologi tepat guna (mis. IoT lingkungan, sistem informasi UMKM\/desa, atau automasi industri lokal), serta membuka pendampingan pelatihan keterampilan digital bagi masyarakat\/mitra.",
+            "C": "Meminta seluruh dosen melakukan riset hanya di perguruan tinggi luar negeri.",
+            "D": "Mengalihkan anggaran pemeliharaan laboratorium seluruhnya untuk acara seremonial.",
+            "E": "Menolak kerja sama pengabdian masyarakat karena dianggap di luar gedung kampus."
+        },
+        "answer_key": "B",
+        "option_scores": null,
+        "rationale": "Mandat Kemendiktisaintek menekankan dampak nyata sains, teknologi, dan pendidikan tinggi bagi masyarakat dan industri regional. Di Kalimantan Timur (termasuk penyangga IKN dan industri energi\/maritim\/UMKM), PLP menjadi tulang punggung kesiapan infrastruktur teknis riset terapan dan pengabdian berbasis teknologi.",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-102",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "Tata Kelola Kemendiktisaintek & Vokasi",
+        "difficulty": "medium",
+        "question_text": "Berdasarkan Undang-Undang Nomor 20 Tahun 2023 tentang Aparatur Sipil Negara (ASN), nilai dasar (Core Values) ASN yang menjadi pedoman perilaku setiap PLP dalam melayani mahasiswa, dosen, dan masyarakat adalah BerAKHLAK, yang merupakan akronim dari...",
+        "options": {
+            "A": "Berorientasi Pelayanan, Akuntabel, Kompeten, Harmonis, Loyal, Adaptif, Kolaboratif.",
+            "B": "Berintegritas, Aktif, Kreatif, Hemat, Lugas, Amanah, Konsisten.",
+            "C": "Berani, Adil, Kuat, Handal, Loyal, Arif, Komunikatif.",
+            "D": "Berwibawa, Aman, Kondusif, Harmonis, Lincah, Akurat, Kritis.",
+            "E": "Bertanggung jawab, Antusias, Koperatif, Hebat, Lugas, Adil, Kreatif."
+        },
+        "answer_key": "A",
+        "option_scores": null,
+        "rationale": "UU No. 20 Tahun 2023 mengkodifikasikan Core Values ASN 'BerAKHLAK': Berorientasi Pelayanan, Akuntabel, Kompeten, Harmonis, Loyal, Adaptif, dan Kolaboratif, dengan employer branding 'Bangga Melayani Bangsa'.",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-103",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "Tata Kelola Kemendiktisaintek & Vokasi",
+        "difficulty": "medium",
+        "question_text": "Dalam sistem penjaminan mutu pendidikan tinggi di Indonesia (SPMI dan SPME), perbedaan fungsi antara SPMI dan SPME adalah...",
+        "options": {
+            "A": "SPMI dilaksanakan secara otonom oleh perguruan tinggi itu sendiri untuk memastikan peningkatan mutu berkelanjutan, sedangkan SPME dilakukan melalui akreditasi oleh BAN-PT atau LAM eksternal.",
+            "B": "SPMI hanya berlaku di sekolah dasar, sedangkan SPME hanya di rumah sakit.",
+            "C": "SPMI dilakukan oleh mahasiswa baru, sedangkan SPME oleh vendor pengadaan barang.",
+            "D": "SPME menggantikan seluruh kewajiban evaluasi internal kampus.",
+            "E": "Keduanya adalah nama aplikasi absensi kehadiran pegawai negeri."
+        },
+        "answer_key": "A",
+        "option_scores": null,
+        "rationale": "Sesuai Permendikbudristek No. 53 Tahun 2023, Sistem Penjaminan Mutu Dikti terdiri atas SPMI (internal, otonom dengan siklus PPEPP: Penetapan, Pelaksanaan, Evaluasi, Pengendalian, Peningkatan) dan SPME (eksternal, melalui akreditasi BAN-PT\/LAM).",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-104",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "Tata Kelola Kemendiktisaintek & Vokasi",
+        "difficulty": "hots",
+        "question_text": "Dalam tata kelola laboratorium perguruan tinggi negeri berstatus Satker\/BLU, apabila pihak industri atau masyarakat umum memanfaatkan jasa pengujian laboratorium atau pelatihan bersertifikat berbayar di politeknik, penerimaan dana tersebut wajib disetorkan dan dikelola sebagai...",
+        "options": {
+            "A": "Dana kas taktis pribadi pengelola laboratorium tanpa kuitansi negara.",
+            "B": "Penerimaan Negara Bukan Pajak (PNBP) atau pendapatan layanan BLU melalui rekening resmi bendahara penerimaan institusi sesuai ketentuan tarif yang berlaku.",
+            "C": "Honorarium langsung tunai yang dibagi habis di meja laboratorium tanpa melalui kas negara.",
+            "D": "Sumbangan sukarela tanpa pencatatan akuntansi keuangan kampus.",
+            "E": "Saldo rekening pribadi ketua jurusan sementara waktu."
+        },
+        "answer_key": "B",
+        "option_scores": null,
+        "rationale": "Sesuai UU No. 9 Tahun 2018 tentang PNBP dan tata kelola keuangan negara, seluruh penerimaan dari layanan fasilitas\/aset negara wajib disetorkan ke kas negara\/rekening resmi PNBP\/BLU institusi berdasarkan tarif resmi (PP\/PMK\/SK Tarif BLU), bukan dikelola informal.",
+        "solving_steps": null
+    },
+    {
+        "code": "SKB-105",
+        "exam_type": "SKB",
+        "category": "SKB_PLP",
+        "subtopic": "Tata Kelola Kemendiktisaintek & Vokasi",
+        "difficulty": "hots",
+        "question_text": "Pada jenjang pendidikan tinggi vokasi di politeknik, lulusan program Diploma Empat (D-IV) menyandang gelar akademik vokasi yang setara dalam Kerangka Kualifikasi Nasional Indonesia (KKNI) dengan lulusan program Sarjana (S1), yaitu berada pada...",
+        "options": {
+            "A": "KKNI Jenjang 4",
+            "B": "KKNI Jenjang 5",
+            "C": "KKNI Jenjang 6 (Sarjana Terapan)",
+            "D": "KKNI Jenjang 7",
+            "E": "KKNI Jenjang 8"
+        },
+        "answer_key": "C",
+        "option_scores": null,
+        "rationale": "Berdasarkan Perpres No. 8 Tahun 2012 tentang KKNI dan UU No. 12 Tahun 2012: D1 = Jenjang 3, D2 = Jenjang 4, D3 = Jenjang 5, D4 (Sarjana Terapan) \/ S1 = Jenjang 6, Profesi = Jenjang 7, S2 \/ Magister Terapan = Jenjang 8, dan S3 \/ Doktor Terapan = Jenjang 9.",
+        "solving_steps": null
+    }
+]

@@ -1,0 +1,952 @@
+[
+  {
+    "code": "TKP-001",
+    "exam_type": "SKD",
+    "category": "TKP",
+    "subtopic": "Pelayanan Publik",
+    "difficulty": "hots",
+    "question_text": "Lima menit sebelum jam istirahat siang berakhir, seorang dosen pembimbing tugas akhir datang terburu-buru ke ruang administrasi laboratorium meminta akses instalasi perangkat lunak khusus pada 10 unit komputer karena kelas praktikum pengganti akan dimulai pukul 13.00 WITA. Saat itu Anda sedang bersiap menghadiri rapat koordinasi internal unit. Sikap Anda adalah...",
+    "options": {
+      "A": "Menolak melayani dengan alasan pengajuan peminjaman harus dilakukan minimal H-1 sesuai prosedur tertulis.",
+      "B": "Meminta dosen tersebut menunggu hingga rapat selesai dan berjanji segera menanganinya setelah rapat.",
+      "C": "Segera memeriksa ketersediaan installer, memfasilitasi persiapan awal atau menugaskan teknisi pendamping sesuai SOP sambil mengonfirmasi izin keterlambatan singkat kepada pimpinan rapat.",
+      "D": "Menyerahkan kata sandi administrator kepada mahasiswa asisten agar mereka memasangnya sendiri tanpa pengawasan.",
+      "E": "Menyampaikan keluhan kepada dosen tersebut karena mengajukan permintaan secara mendadak tanpa pemberitahuan."
+    },
+    "answer_key": null,
+    "option_scores": { "A": 3, "B": 4, "C": 5, "D": 1, "E": 2 },
+    "rationale": "Pelayanan publik menuntut sikap responsif, solutif, dan tetap akuntabel. Opsi C (skor 5) menyelesaikan kebutuhan mendesak pengguna layanan tanpa mengabaikan keamanan sistem maupun etika koordinasi rapat. Opsi B (4) tetap melayani namun kurang cepat; A (3) taat SOP tetapi kaku; E (2) tidak ramah layanan; D (1) melanggar keamanan akses sistem.",
+    "solving_steps": null
+  },
+  {
+    "code": "TKP-002",
+    "exam_type": "SKD",
+    "category": "TKP",
+    "subtopic": "Pelayanan Publik",
+    "difficulty": "medium",
+    "question_text": "Seorang mahasiswa semester akhir terlihat kebingungan membaca formulir pengajuan izin pemakaian ruang laboratorium di luar jam kuliah dan datang mendekati meja layanan Anda saat Anda sedang menyusun laporan stok bahan. Tindakan yang sebaiknya Anda lakukan adalah...",
+    "options": {
+      "A": "Menghentikan sejenak penyusunan laporan, menyapa mahasiswa dengan ramah, menjelaskan tata cara pengisian formulir hingga jelas, lalu melanjutkan pekerjaan.",
+      "B": "Menunjuk papan pengumuman di dinding agar mahasiswa membaca sendiri petunjuk yang tersedia.",
+      "C": "Meminta mahasiswa kembali satu jam lagi karena Anda sedang fokus menyelesaikan laporan.",
+      "D": "Memberikan formulir kosong tanpa penjelasan dan memintanya bertanya kepada teman yang sudah pernah mengajukan.",
+      "E": "Menjelaskan dengan singkat sambil tetap menatap layar komputer tanpa menanyakan apakah ia sudah paham."
+    },
+    "answer_key": null,
+    "option_scores": { "A": 5, "B": 3, "C": 2, "D": 1, "E": 4 },
+    "rationale": "Indikator Pelayanan Publik menekankan keramahan, kejelasan informasi, dan menempatkan kepentingan pemohon layanan sebagai prioritas tanpa bersikap acuh. Opsi A (5) mencerminkan sikap 5S dan memastikan pemahaman pemohon.",
+    "solving_steps": null
+  },
+  {
+    "code": "TKP-003",
+    "exam_type": "SKD",
+    "category": "TKP",
+    "subtopic": "Pelayanan Publik",
+    "difficulty": "hots",
+    "question_text": "Kelompok mahasiswa penyandang disabilitas netra akan mengikuti mata kuliah praktikum pemrograman dasar di laboratorium yang Anda kelola. Saat ini komputer laboratorium belum dilengkapi perangkat pembaca layar (screen reader) dan panduan kontras tinggi. Langkah paling tepat adalah...",
+    "options": {
+      "A": "Menyarankan program studi agar mahasiswa tersebut dibebaskan dari praktikum laboratorium.",
+      "B": "Meminta teman sekelasnya membacakan seluruh tampilan layar selama satu semester penuh.",
+      "C": "Menunggu pengadaan perangkat keras khusus tahun depan sebelum mengizinkan mahasiswa masuk laboratorium.",
+      "D": "Berkoordinasi dengan unit layanan disabilitas dan prodi untuk memasang perangkat lunak screen reader, menyesuaikan aksesibilitas meja kerja, serta menyiapkan panduan praktikum ramah disabilitas.",
+      "E": "Mengalihkan mahasiswa tersebut ke tugas teori tertulis agar tidak menyulitkan teknisi."
+    },
+    "answer_key": null,
+    "option_scores": { "A": 1, "B": 4, "C": 3, "D": 5, "E": 2 },
+    "rationale": "Pelayanan publik yang berkeadilan dan inklusif memastikan setiap warga negara memperoleh akses layanan setara. Opsi D (5) aktif mengadaptasi sarana dan berkolaborasi lintas unit secara solutif.",
+    "solving_steps": null
+  },
+  {
+    "code": "TKP-004",
+    "exam_type": "SKD",
+    "category": "TKP",
+    "subtopic": "Pelayanan Publik",
+    "difficulty": "medium",
+    "question_text": "Dalam kotak saran digital laboratorium, masuk beberapa keluhan anonim dari mahasiswa terkait lamanya waktu respons perbaikan PC yang bermasalah saat praktikum berlangsung. Respons Anda sebagai pengelola layanan adalah...",
+    "options": {
+      "A": "Mengabaikan keluhan anonim karena pengirim tidak berani mencantumkan identitas resmi.",
+      "B": "Menyampaikan klarifikasi bahwa jumlah teknisi terbatas sehingga mahasiswa harus maklum.",
+      "C": "Mencatat keluhan tersebut dalam arsip tahunan tanpa mengubah prosedur pelayanan saat ini.",
+      "D": "Menghapus kolom komentar agar tidak merusak citra unit laboratorium di hadapan pimpinan.",
+      "E": "Mengevaluasi waktu tanggap penanganan gangguan selama ini, menyusun sistem tiket gangguan cepat (helpdesk), dan menetapkan standar waktu respons yang transparan."
+    },
+    "answer_key": null,
+    "option_scores": { "A": 2, "B": 3, "C": 4, "D": 1, "E": 5 },
+    "rationale": "Umpan balik pengguna layanan adalah bahan perbaikan berkelanjutan (continuous improvement). Opsi E (5) berorientasi solusi sistemik, transparan, dan meningkatkan mutu layanan publik.",
+    "solving_steps": null
+  },
+  {
+    "code": "TKP-005",
+    "exam_type": "SKD",
+    "category": "TKP",
+    "subtopic": "Pelayanan Publik",
+    "difficulty": "hots",
+    "question_text": "Seorang peserta pelatihan eksternal dari instansi daerah mengeluh dengan nada tinggi karena gagal mengunggah berkas ujian praktik akibat koneksi Wi-Fi lokal terputus sesaat. Ia menyalahkan kualitas pengelolaan laboratorium Anda di depan peserta lain. Sikap Anda adalah...",
+    "options": {
+      "A": "Membalas dengan nada tegas agar peserta tersebut menghormati petugas laboratorium di depan umum.",
+      "B": "Tetap tenang, mendengarkan keluhan dengan empati, segera memindahkan koneksi ke jaringan cadangan atau LAN kabel agar berkas dapat diunggah, lalu memeriksa akar gangguan.",
+      "C": "Menjelaskan panjang lebar bahwa gangguan berasal dari penyedia layanan internet eksternal dan bukan kesalahan Anda.",
+      "D": "Meminta peserta lain menenangkan orang tersebut sementara Anda memeriksa ruang server.",
+      "E": "Mencatat namanya untuk dilaporkan ke panitia penyelenggara karena bersikap tidak sopan."
+    },
+    "answer_key": null,
+    "option_scores": { "A": 1, "B": 5, "C": 3, "D": 4, "E": 2 },
+    "rationale": "Dalam menghadapi komplain emosional, ASN pelayan publik harus mengendalikan emosi, berempati, dan mengutamakan pemulihan layanan terlebih dahulu sebelum menjelaskan faktor teknis (Opsi B = 5).",
+    "solving_steps": null
+  },
+  {
+    "code": "TKP-006",
+    "exam_type": "SKD",
+    "category": "TKP",
+    "subtopic": "Pelayanan Publik",
+    "difficulty": "medium",
+    "question_text": "Banyak mahasiswa luar kota yang masih kesulitan mengakses layanan peminjaman peralatan penelitian karena harus datang langsung mengisi buku registrasi di kampus saat jam kerja terbatas. Gagasan pelayanan publik yang paling tepat adalah...",
+    "options": {
+      "A": "Tetap mempertahankan registrasi manual agar mahasiswa terbiasa disiplin datang ke kampus.",
+      "B": "Memperpanjang jam buka loket manual hingga malam hari tanpa mengubah sistem pencatatan.",
+      "C": "Mengembangkan sistem peminjaman daring terintegrasi dengan jadwal ketersediaan alat serta notifikasi status persetujuan secara real-time.",
+      "D": "Mengizinkan mahasiswa menitipkan formulir kertas melalui pesan singkat pribadi kepada petugas.",
+      "E": "Membatasi peminjaman alat hanya untuk mahasiswa yang berdomisili dekat dengan kampus."
+    },
+    "answer_key": null,
+    "option_scores": { "A": 2, "B": 4, "C": 5, "D": 3, "E": 1 },
+    "rationale": "Inovasi layanan publik berbasis digitalisasi (Opsi C = 5) meningkatkan efisiensi, transparansi ketersediaan alat, serta kemudahan akses bagi seluruh pengguna layanan tanpa diskriminasi.",
+    "solving_steps": null
+  },
+  {
+    "code": "TKP-007",
+    "exam_type": "SKD",
+    "category": "TKP",
+    "subtopic": "Pelayanan Publik",
+    "difficulty": "medium",
+    "question_text": "Saat Anda sedang melayani antrean pengembalian perangkat praktikum yang cukup panjang, seorang kenalan lama datang dan meminta berkas pengembaliannya didahulukan karena ia harus segera pergi ke bandara. Sikap Anda adalah...",
+    "options": {
+      "A": "Menolak secara halus dan sopan serta tetap melayani sesuai nomor antrean demi keadilan bagi seluruh pengguna layanan.",
+      "B": "Mendahulukannya sebentar agar tidak mengecewakan kenalan dekat.",
+      "C": "Meminta izin kepada mahasiswa di barisan depan agar bersedia memberikan gilirannya kepada kenalan Anda.",
+      "D": "Menyuruhnya meninggalkan alat di meja tanpa pemeriksaan agar bisa langsung berangkat.",
+      "E": "Memintanya menunggu di ruang dalam agar tidak terlihat oleh mahasiswa yang sedang mengantre."
+    },
+    "answer_key": null,
+    "option_scores": { "A": 5, "B": 2, "C": 4, "D": 1, "E": 3 },
+    "rationale": "Pelayanan publik yang berintegritas harus adil dan non-diskriminatif (Opsi A = 5). Memberi privilese kepada kenalan atau melewatkan pemeriksaan alat melanggar asas keadilan dan akuntabilitas.",
+    "solving_steps": null
+  },
+  {
+    "code": "TKP-008",
+    "exam_type": "SKD",
+    "category": "TKP",
+    "subtopic": "Pelayanan Publik",
+    "difficulty": "hots",
+    "question_text": "Untuk meningkatkan kualitas layanan laboratorium terpadu pada semester baru, pimpinan meminta setiap PLP merumuskan standar pelayanan minimal (SPM). Langkah paling tepat yang Anda lakukan adalah...",
+    "options": {
+      "A": "Menyalin seluruh dokumen standar pelayanan milik perguruan tinggi lain tanpa penyesuaian kondisi lokal.",
+      "B": "Menetapkan target layanan yang sangat longgar agar unit kerja selalu dinilai berhasil mencapai target.",
+      "C": "Menyusun standar pelayanan hanya berdasarkan kemampuan alat yang paling sering digunakan.",
+      "D": "Mengidentifikasi kebutuhan dosen dan mahasiswa, menyusun maklumat layanan serta indikator waktu tanggap yang terukur, dan menyosialisasikannya secara terbuka.",
+      "E": "Menyerahkan penyusunan standar sepenuhnya kepada tim administrasi jurusan."
+    },
+    "answer_key": null,
+    "option_scores": { "A": 3, "B": 2, "C": 4, "D": 5, "E": 1 },
+    "rationale": "Standar pelayanan publik yang bermutu disusun berbasis kebutuhan pengguna layanan (user-centric), memiliki indikator terukur, realistis, dan dipublikasikan agar tercipta akuntabilitas (Opsi D = 5).",
+    "solving_steps": null
+  },
+  {
+    "code": "TKP-009",
+    "exam_type": "SKD",
+    "category": "TKP",
+    "subtopic": "Jejaring Kerja",
+    "difficulty": "hots",
+    "question_text": "Dalam proyek perancangan laboratorium kecerdasan buatan terpadu di politeknik, Anda ditempatkan dalam satu tim bersama dua dosen senior dan tiga teknisi dari jurusan berbeda yang memiliki gaya kerja sangat berlainan sehingga rapat sering berjalan buntu. Sikap Anda untuk menjaga sinergi tim adalah...",
+    "options": {
+      "A": "Mengikuti saja pendapat dosen paling senior agar rapat cepat selesai tanpa perdebatan.",
+      "B": "Mengambil peran sebagai fasilitator komunikasi, merangkum titik temu kebutuhan teknis masing-masing jurusan, dan mengusulkan pembagian peran berbasis keahlian.",
+      "C": "Bekerja secara terpisah pada bagian tugas Anda sendiri agar tidak terhambat perbedaan pendapat.",
+      "D": "Meminta pimpinan mengganti anggota tim dari jurusan lain yang dianggap kurang kooperatif.",
+      "E": "Menunda pelaksanaan tugas sambil menunggu anggota tim lain berinisiatif menyelesaikan perbedaan mereka."
+    },
+    "answer_key": null,
+    "option_scores": { "A": 3, "B": 5, "C": 4, "D": 1, "E": 2 },
+    "rationale": "Jejaring kerja menilai kemampuan membangun kolaborasi lintas unit, menyelaraskan perbedaan sudut pandang, dan menjaga produktivitas tim. Opsi B (5) aktif menjembatani komunikasi dan membagi peran secara konstruktif.",
+    "solving_steps": null
+  },
+  {
+    "code": "TKP-010",
+    "exam_type": "SKD",
+    "category": "TKP",
+    "subtopic": "Jejaring Kerja",
+    "difficulty": "medium",
+    "question_text": "Sebuah mitra industri teknologi informasi menawarkan program magang dan hibah perangkat uji jaringan ke laboratorium politeknik, namun syarat dokumen kerja samanya melibatkan bagian hukum, keuangan, dan jurusan. Langkah paling tepat agar kerja sama terwujud baik adalah...",
+    "options": {
+      "A": "Langsung menerima perangkat uji tersebut secara informal agar segera bisa dipakai praktikum.",
+      "B": "Menyerahkan kontak mitra industri kepada jurusan lalu melepaskan diri dari proses tindak lanjut.",
+      "C": "Menunggu mitra industri menghubungi pimpinan politeknik secara langsung tanpa pendampingan.",
+      "D": "Menolak tawaran mitra karena proses birokrasi antarunit biasanya memakan waktu lama.",
+      "E": "Menginisiasi rapat koordinasi lintas unit (jurusan, bagian kerja sama, hukum, dan BMN) agar draf perjanjian kerja sama selaras aturan dan tepat waktu."
+    },
+    "answer_key": null,
+    "option_scores": { "A": 2, "B": 4, "C": 3, "D": 1, "E": 5 },
+    "rationale": "Kemitraan vokasi dengan industri memerlukan jejaring kerja internal dan eksternal yang tertib regulasi. Opsi E (5) mengoordinasikan para pemangku kepentingan agar peluang kerja sama berjalan cepat sekaligus sah secara hukum dan aset.",
+    "solving_steps": null
+  },
+  {
+    "code": "TKP-011",
+    "exam_type": "SKD",
+    "category": "TKP",
+    "subtopic": "Jejaring Kerja",
+    "difficulty": "medium",
+    "question_text": "Anda baru saja dimutasi ke unit laboratorium baru yang seluruh rekan kerjanya sudah bertahun-tahun bekerja bersama dan memiliki pola komunikasi internal yang erat. Agar cepat beradaptasi dan membangun jejaring kerja yang solid, tindakan pertama Anda adalah...",
+    "options": {
+      "A": "Memperkenalkan diri secara terbuka, mempelajari alur kerja dan budaya kolaborasi unit baru, serta proaktif menawarkan bantuan pada tugas tim yang sedang berjalan.",
+      "B": "Langsung mengubah seluruh aturan kerja lama karena standar di tempat kerja sebelumnya lebih modern.",
+      "C": "Membatasi komunikasi sebatas urusan surat dinas formal agar terlihat profesional dan berwibawa.",
+      "D": "Menunggu rekan kerja baru mengajak berbicara terlebih dahulu supaya tidak terkesan mencampuri urusan mereka.",
+      "E": "Hanya bergaul dengan pegawai baru yang memiliki usia sebaya."
+    },
+    "answer_key": null,
+    "option_scores": { "A": 5, "B": 2, "C": 4, "D": 3, "E": 1 },
+    "rationale": "Adaptabilitas dan pembangunan relasi kerja menuntut sikap terbuka, menghargai proses yang ada, dan inisiatif berkontribusi nyata (Opsi A = 5) sebelum mengusulkan pembaruan secara kolaboratif.",
+    "solving_steps": null
+  },
+  {
+    "code": "TKP-012",
+    "exam_type": "SKD",
+    "category": "TKP",
+    "subtopic": "Jejaring Kerja",
+    "difficulty": "hots",
+    "question_text": "Salah satu rekan kerja di tim pengelolaan jaringan tampak kewalahan menyelesaikan migrasi data menjelang akreditasi karena kurang menguasai skrip otomasi, sementara pekerjaan Anda sendiri hampir selesai. Sikap Anda adalah...",
+    "options": {
+      "A": "Membiarkannya menyelesaikan sendiri karena pembagian tugas sudah ditetapkan sejak awal rapat.",
+      "B": "Mengambil alih seluruh tugasnya secara diam-diam tanpa memberi tahu dirinya agar cepat beres.",
+      "C": "Menyelesaikan sisa pekerjaan Anda terlebih dahulu dengan tuntas, lalu menawarkan bantuan serta berbagi skrip otomasi sambil membimbing cara penggunaannya.",
+      "D": "Melaporkan kelemahan rekan tersebut kepada atasan agar tugas migrasi dialihkan ke pegawai lain.",
+      "E": "Menyarankan rekan tersebut bekerja lembur di akhir pekan agar target tidak terlewat."
+    },
+    "answer_key": null,
+    "option_scores": { "A": 2, "B": 4, "C": 5, "D": 1, "E": 3 },
+    "rationale": "Jejaring kerja yang sehat ditandai dengan saling mendukung pencapaian target organisasi dan transfer pengetahuan (knowledge sharing) tanpa merendahkan rekan kerja (Opsi C = 5).",
+    "solving_steps": null
+  },
+  {
+    "code": "TKP-013",
+    "exam_type": "SKD",
+    "category": "TKP",
+    "subtopic": "Jejaring Kerja",
+    "difficulty": "medium",
+    "question_text": "Terjadi kesalahpahaman jadwal pemakaian ruang laboratorium antara dua kelompok dosen pengampu mata kuliah berbeda karena masing-masing merasa sudah mendaftar lebih dahulu. Sebagai koordinator operasional ruangan, tindakan Anda adalah...",
+    "options": {
+      "A": "Membiarkan kedua dosen berunding sendiri menentukan siapa yang berhak memakai ruangan.",
+      "B": "Mengundang kedua pihak secara santun, menunjukkan catatan log pemesanan resmi, dan mencarikan solusi ruang alternatif atau penjadwalan ulang yang saling menguntungkan.",
+      "C": "Memenangkan dosen yang memiliki jabatan struktural lebih tinggi di kampus.",
+      "D": "Membatalkan kedua jadwal praktikum pada hari itu hingga muncul kesepakatan tertulis.",
+      "E": "Menyalahkan petugas jaga sif sebelumnya di hadapan kedua dosen."
+    },
+    "answer_key": null,
+    "option_scores": { "A": 4, "B": 5, "C": 1, "D": 3, "E": 2 },
+    "rationale": "Penyelesaian konflik koordinasi kerja menuntut objektivitas berbasis bukti (log resmi) dan sikap mediasi yang solutif (Opsi B = 5). Menyalahkan rekan di depan pengguna (E = 2) dan bersikap diskriminatif jabatan (C = 1) merusak jejaring kerja.",
+    "solving_steps": null
+  },
+  {
+    "code": "TKP-014",
+    "exam_type": "SKD",
+    "category": "TKP",
+    "subtopic": "Jejaring Kerja",
+    "difficulty": "hots",
+    "question_text": "Politeknik Anda tergabung dalam konsorsium PLP perguruan tinggi vokasi se-Kalimantan untuk berbagi modul praktikum dan kalibrasi peralatan. Dalam forum diskusi daring konsorsium, terdapat usulan pertukaran praktik baik SOP keselamatan laboratorium. Partisipasi terbaik Anda adalah...",
+    "options": {
+      "A": "Menjadi peserta pasif yang hanya mengunduh dokumen milik politeknik lain.",
+      "B": "Menahan dokumen terbaik institusi Anda agar keunggulan kampus tidak ditiru pihak lain.",
+      "C": "Mengkritik kekurangan SOP kampus lain agar standar institusi Anda tampak paling unggul.",
+      "D": "Berbagi dokumen SOP dan inovasi pengelolaan laboratorium yang telah teruji di unit Anda sekaligus mengadopsi praktik baik dari anggota lain yang relevan.",
+      "E": "Menyampaikan bahwa setiap laboratorium memiliki kondisi unik sehingga tidak perlu standar bersama."
+    },
+    "answer_key": null,
+    "option_scores": { "A": 4, "B": 2, "C": 1, "D": 5, "E": 3 },
+    "rationale": "Jejaring kerja eksternal mengedepankan kolaborasi timbal balik (mutual learning) demi kemajuan pendidikan vokasi nasional. Opsi D (5) aktif memberi sekaligus belajar secara profesional.",
+    "solving_steps": null
+  },
+  {
+    "code": "TKP-015",
+    "exam_type": "SKD",
+    "category": "TKP",
+    "subtopic": "Jejaring Kerja",
+    "difficulty": "medium",
+    "question_text": "Dalam kepanitiaan lomba kompetensi siswa bidang jaringan komputer tingkat provinsi di kampus, divisi perlengkapan mengalami keterlambatan kedatangan kabel LAN cadangan sehingga dapat mengganggu kesiapan arena lomba. Sikap Anda yang bertugas di divisi teknis sistem adalah...",
+    "options": {
+      "A": "Menegaskan bahwa pengadaan kabel sepenuhnya tanggung jawab divisi perlengkapan.",
+      "B": "Segera berkoordinasi dengan divisi perlengkapan untuk meminjam stok cadangan internal laboratorium sementara waktu dan membantu proses crimping agar arena siap tepat waktu.",
+      "C": "Menunggu hingga kabel dari divisi perlengkapan tiba baru memulai instalasi jaringan.",
+      "D": "Melaporkan ketua divisi perlengkapan ke pimpinan kampus sebelum acara dimulai.",
+      "E": "Mengurangi jumlah meja peserta lomba tanpa persetujuan panitia inti."
+    },
+    "answer_key": null,
+    "option_scores": { "A": 2, "B": 5, "C": 3, "D": 4, "E": 1 },
+    "rationale": "Solidaritas antar-divisi dan orientasi pada keberhasilan acara bersama adalah inti jejaring kerja. Opsi B (5) mengambil langkah proaktif dan kolaboratif tanpa saling menyalahkan.",
+    "solving_steps": null
+  },
+  {
+    "code": "TKP-016",
+    "exam_type": "SKD",
+    "category": "TKP",
+    "subtopic": "Jejaring Kerja",
+    "difficulty": "medium",
+    "question_text": "Atasan memberikan tugas penyusunan peta jalan pengembangan laboratorium untuk lima tahun ke depan dan membebaskan Anda memilih tim kecil pendamping. Kriteria utama yang Anda prioritaskan saat membentuk jejaring tim kerja adalah...",
+    "options": {
+      "A": "Memilih teman akrab sehari-hari agar suasana rapat selalu santai.",
+      "B": "Memilih pegawai paling junior saja agar mudah diarahkan mengikuti seluruh ide Anda.",
+      "C": "Mengombinasikan kompetensi teknis, keahlian tata kelola anggaran, dan kemampuan komunikasi lintas jurusan serta kesediaan berkomitmen.",
+      "D": "Mengerjakan seluruh draf seorang diri lalu meminta tanda tangan rekan lain di akhir.",
+      "E": "Memilih pegawai yang memiliki paling sedikit jadwal tugas meskipun tidak memahami bidang laboratorium."
+    },
+    "answer_key": null,
+    "option_scores": { "A": 3, "B": 2, "C": 5, "D": 4, "E": 1 },
+    "rationale": "Efektivitas jejaring kerja dibangun di atas keberagaman kompetensi yang saling melengkapi dan komitmen bersama pada tujuan organisasi (Opsi C = 5).",
+    "solving_steps": null
+  },
+  {
+    "code": "TKP-017",
+    "exam_type": "SKD",
+    "category": "TKP",
+    "subtopic": "Sosial Budaya",
+    "difficulty": "hots",
+    "question_text": "Di ruang kerja unit laboratorium tempat Anda bertugas terdapat pegawai dan mahasiswa magang dari beragam suku, bahasa daerah, dan kebiasaan budaya. Suatu hari terdengar candaan bernada stereotip terhadap aksen bicara salah seorang mahasiswa baru asal daerah terpencil. Sikap Anda adalah...",
+    "options": {
+      "A": "Ikut tertawa ringan agar suasana ruang kerja tetap terasa cair dan tidak kaku.",
+      "B": "Membiarkannya saja selama mahasiswa tersebut tidak menunjukkan ekspresi marah secara langsung.",
+      "C": "Meminta mahasiswa tersebut membatasi berbicara agar tidak menjadi bahan candaan rekan lain.",
+      "D": "Memarahi rekan yang bercanda dengan suara keras di hadapan seluruh mahasiswa praktikum.",
+      "E": "Menegur secara santun dan membangun kesadaran bahwa keberagaman dialek dan budaya adalah kekayaan bangsa yang harus dihormati di lingkungan akademik."
+    },
+    "answer_key": null,
+    "option_scores": { "A": 1, "B": 3, "C": 2, "D": 4, "E": 5 },
+    "rationale": "Kompetensi Sosial Budaya menuntut ASN menjadi perekat bangsa yang peka terhadap inklusivitas dan menolak perundungan berbasis stereotip SARA secara bijak namun tegas (Opsi E = 5).",
+    "solving_steps": null
+  },
+  {
+    "code": "TKP-018",
+    "exam_type": "SKD",
+    "category": "TKP",
+    "subtopic": "Sosial Budaya",
+    "difficulty": "medium",
+    "question_text": "Ketika Anda ditugaskan melakukan pendampingan pengabdian masyarakat di desa mitra politeknik yang memiliki norma adat sangat kuat terkait tata krama bertamu dan waktu kegiatan keagamaan warga, sikap Anda adalah...",
+    "options": {
+      "A": "Menyesuaikan jadwal pelatihan teknologi informasi dengan agenda budaya setempat serta menghormati adat bertamu yang berlaku tanpa mengurangi substansi kegiatan.",
+      "B": "Memaksakan jadwal standar kampus agar warga desa terbiasa dengan disiplin waktu industri.",
+      "C": "Menyelesaikan kegiatan secepat mungkin lalu segera kembali ke kota karena merasa kurang cocok dengan suasana desa.",
+      "D": "Mengkritik kebiasaan warga desa yang dianggap memperlambat produktivitas pelatihan.",
+      "E": "Meminta kepala desa mengubah agenda rutin warga demi menyesuaikan jadwal tim kampus."
+    },
+    "answer_key": null,
+    "option_scores": { "A": 5, "B": 4, "C": 3, "D": 1, "E": 2 },
+    "rationale": "Adaptasi sosial budaya menuntut penghormatan terhadap kearifan lokal selama tidak melanggar hukum maupun menurunkan mutu pengabdian (Opsi A = 5). Meminta warga mengubah agenda rutin (E = 2) atau merendahkan kebiasaan warga (D = 1) menunjukkan kurangnya empati budaya.",
+    "solving_steps": null
+  },
+  {
+    "code": "TKP-019",
+    "exam_type": "SKD",
+    "category": "TKP",
+    "subtopic": "Sosial Budaya",
+    "difficulty": "hots",
+    "question_text": "Dalam organisasi mahasiswa di jurusan, muncul ketegangan antara dua kelompok mahasiswa yang berbeda latar belakang daerah akibat kesalahpahaman pembagian jadwal pemakaian ruang inkubator riset. Sebagai pembina teknis laboratorium, langkah Anda adalah...",
+    "options": {
+      "A": "Memihak kelompok yang berasal dari daerah mayoritas agar situasi lebih mudah dikendalikan.",
+      "B": "Memfasilitasi dialog mediasi yang netral, menekankan aturan pemakaian yang setara bagi seluruh mahasiswa, dan mendorong proyek kolaborasi lintas kelompok.",
+      "C": "Menutup akses ruang inkubator secara permanen hingga akhir semester.",
+      "D": "Meminta petugas keamanan kampus membubarkan kedua kelompok tanpa mendengar kronologi.",
+      "E": "Menghindari keterlibatan karena menganggap konflik antarmahasiswa merupakan urusan kemahasiswaan semata."
+    },
+    "answer_key": null,
+    "option_scores": { "A": 1, "B": 5, "C": 3, "D": 2, "E": 4 },
+    "rationale": "ASN berperan sebagai perekat dan pemersatu bangsa. Opsi B (5) mengambil posisi netral, menegakkan keadilan prosedural, serta mengubah potensi konflik menjadi sinergi kolaboratif.",
+    "solving_steps": null
+  },
+  {
+    "code": "TKP-020",
+    "exam_type": "SKD",
+    "category": "TKP",
+    "subtopic": "Sosial Budaya",
+    "difficulty": "medium",
+    "question_text": "Menjelang perayaan hari besar keagamaan salah satu pegawai di unit kerja Anda, unit laboratorium mendapat beban persiapan akreditasi yang padat. Sikap sosial budaya paling tepat yang ditunjukkan dalam tim kerja adalah...",
+    "options": {
+      "A": "Menuntut seluruh pegawai tetap masuk lembur di hari raya keagamaan tanpa pengecualian.",
+      "B": "Mengizinkan rekan tersebut libur namun menggeser seluruh tanggung jawabnya hanya kepada satu pegawai magang.",
+      "C": "Membagi jadwal piket dan beban penyelesaian dokumen secara adil dengan memberi keleluasaan rekan tersebut beribadah pada hari besarnya.",
+      "D": "Mengeluhkan cuti hari raya rekan tersebut karena dianggap menghambat target unit.",
+      "E": "Meminta rekan tersebut menukar jadwal liburnya dengan tunjangan lembur."
+    },
+    "answer_key": null,
+    "option_scores": { "A": 3, "B": 4, "C": 5, "D": 2, "E": 1 },
+    "rationale": "Toleransi beragama di tempat kerja diwujudkan melalui pengaturan tugas yang adil dan saling mendukung sehingga hak beribadah terpenuhi tanpa mengorbankan target organisasi (Opsi C = 5).",
+    "solving_steps": null
+  },
+  {
+    "code": "TKP-021",
+    "exam_type": "SKD",
+    "category": "TKP",
+    "subtopic": "Sosial Budaya",
+    "difficulty": "hots",
+    "question_text": "Kampus menerima mahasiswa pertukaran dari luar negeri serta mahasiswa afirmasi dari berbagai provinsi di Indonesia untuk mengikuti praktikum bersama di laboratorium. Beberapa mahasiswa lokal tampak canggung berinteraksi sehingga kelompok praktikum cenderung terpisah berdasarkan asal daerah. Tindakan Anda adalah...",
+    "options": {
+      "A": "Membiarkan mahasiswa memilih kelompok sendiri agar merasa nyaman meskipun terkotak-kotak.",
+      "B": "Menempatkan seluruh mahasiswa afirmasi dan asing dalam satu kelas khusus terpisah dari mahasiswa lokal.",
+      "C": "Mewajibkan mahasiswa asing langsung fasih berbahasa daerah setempat sebelum masuk lab.",
+      "D": "Merancang pembagian kelompok praktikum secara acak lintas daerah dan memfasilitasi sesi orientasi komunikasi inklusif dengan bahasa Indonesia yang baik serta bahasa kerja internasional bila diperlukan.",
+      "E": "Menilai praktikum mahasiswa asing dan afirmasi dengan standar kelulusan yang lebih rendah."
+    },
+    "answer_key": null,
+    "option_scores": { "A": 4, "B": 2, "C": 1, "D": 5, "E": 3 },
+    "rationale": "Pengelolaan keberagaman sosial budaya di kampus menuntut integrasi aktif, bukan segregasi atau penurunan standar. Opsi D (5) mendorong perbauran sehat dan kesetaraan mutu akademik.",
+    "solving_steps": null
+  },
+  {
+    "code": "TKP-022",
+    "exam_type": "SKD",
+    "category": "TKP",
+    "subtopic": "Sosial Budaya",
+    "difficulty": "medium",
+    "question_text": "Dalam acara gotong royong bersih lingkungan kampus dan penataan gudang peralatan bersama lintas unit, Anda melihat seorang pegawai baru tampak canggung karena belum mengenal banyak orang. Sikap Anda adalah...",
+    "options": {
+      "A": "Tetap bekerja di kelompok unit sendiri agar pekerjaan cepat tuntas.",
+      "B": "Menyapa dengan ramah, mengajaknya bergabung dalam kelompok kerja, dan memperkenalkannya kepada rekan dari unit lain.",
+      "C": "Memberinya tugas mencatat daftar hadir saja di sudut ruangan.",
+      "D": "Memperhatikan dari jauh sampai ia berani bergabung sendiri.",
+      "E": "Menyuruhnya membantu bagian angkut barang berat karena masih muda."
+    },
+    "answer_key": null,
+    "option_scores": { "A": 3, "B": 5, "C": 4, "D": 2, "E": 1 },
+    "rationale": "Kepedulian sosial dan inklusivitas ditunjukkan melalui keramahan aktif merangkul anggota baru agar tercipta ikatan kebersamaan lintas unit kerja (Opsi B = 5).",
+    "solving_steps": null
+  },
+  {
+    "code": "TKP-023",
+    "exam_type": "SKD",
+    "category": "TKP",
+    "subtopic": "Sosial Budaya",
+    "difficulty": "medium",
+    "question_text": "Saat rapat penentuan jadwal kerja bakti penataan kabel jaringan laboratorium, muncul perdebatan mengenai hari pelaksanaan karena ada pegawai yang memiliki agenda kegiatan adat keluarga pada hari Sabtu. Sikap Anda yang mencerminkan kepekaan sosial budaya adalah...",
+    "options": {
+      "A": "Mendengarkan masukan tersebut dan mencari opsi waktu alternatif bersama (misalnya Jumat sore atau penjadwalan bergilir) agar pekerjaan selesai dan hak sosial pegawai tetap dihormati.",
+      "B": "Menolak pertimbangan agenda adat karena kepentingan kantor harus mengalahkan semua urusan pribadi.",
+      "C": "Membebaskan pegawai tersebut tidak hadir asal membayar uang pengganti konsumsi.",
+      "D": "Mengadakan voting cepat tanpa mendiskusikan alternatif jadwal.",
+      "E": "Menunda penataan kabel tanpa batas waktu yang jelas."
+    },
+    "answer_key": null,
+    "option_scores": { "A": 5, "B": 2, "C": 3, "D": 4, "E": 1 },
+    "rationale": "Kepekaan sosial budaya berpadu dengan musyawarah mufakat menghasilkan solusi penjadwalan yang menghargai kewajiban sosial/adat tanpa mengorbankan penyelesaian tugas (Opsi A = 5).",
+    "solving_steps": null
+  },
+  {
+    "code": "TKP-024",
+    "exam_type": "SKD",
+    "category": "TKP",
+    "subtopic": "Sosial Budaya",
+    "difficulty": "hots",
+    "question_text": "Di media sosial internal alumni kampus, muncul unggahan yang membanding-bandingkan kemajuan fasilitas politeknik di Jawa dengan politeknik di Kalimantan dengan nada merendahkan masyarakat lokal. Sebagai ASN yang peduli persatuan bangsa, tanggapan Anda adalah...",
+    "options": {
+      "A": "Ikut berkomentar emosional membela daerah sendiri sambil menyerang balik daerah lain.",
+      "B": "Melaporkan seluruh akun pengunggah sebagai pelaku makar tanpa membaca konteks.",
+      "C": "Menyalahkan pemerintah daerah di forum komentar terbuka.",
+      "D": "Menghapus keanggotaan dari forum alumni agar tidak membaca unggahan serupa.",
+      "E": "Menghadirkan perspektif konstruktif berbasis capaian nyata dan keunikan potensi SDM lokal, serta mengajak kolaborasi antarkampus vokasi se-Indonesia tanpa sentimen kedaerahan."
+    },
+    "answer_key": null,
+    "option_scores": { "A": 2, "B": 1, "C": 3, "D": 4, "E": 5 },
+    "rationale": "ASN menjaga wawasan kebangsaan dengan meredam sentimen kedaerahan secara elegan, berbasis data positif, dan mendorong persatuan nasional (Opsi E = 5).",
+    "solving_steps": null
+  },
+  {
+    "code": "TKP-025",
+    "exam_type": "SKD",
+    "category": "TKP",
+    "subtopic": "Teknologi Informasi dan Komunikasi",
+    "difficulty": "hots",
+    "question_text": "Instansi Anda mewajibkan peralihan pelaporan inventaris barang milik negara (BMN) dan logbook praktikum dari buku tulis manual ke sistem informasi terintegrasi berbasis web. Beberapa teknisi senior merasa kesulitan dan enggan beralih karena terbiasa pola lama. Sikap Anda adalah...",
+    "options": {
+      "A": "Menggunakan sistem digital untuk pekerjaan Anda sendiri dan membiarkan teknisi senior tetap memakai buku tulis.",
+      "B": "Mempelajari sistem baru tersebut hingga mahir, membuat panduan bergambar ringkas langkah demi langkah, dan mendampingi teknisi senior secara sabar hingga terbiasa.",
+      "C": "Mengeluhkan sikap teknisi senior kepada kepala unit agar diberi sanksi disiplin.",
+      "D": "Mengisi seluruh data milik teknisi senior setiap hari agar laporan cepat terkumpul.",
+      "E": "Menunggu pelatihan resmi dari pusat berbulan-bulan sebelum mulai menggunakan aplikasi."
+    },
+    "answer_key": null,
+    "option_scores": { "A": 3, "B": 5, "C": 1, "D": 4, "E": 2 },
+    "rationale": "Adaptasi TIK bukan hanya soal menguasai teknologi untuk diri sendiri, tetapi juga menjadi motor transformasi digital di unit kerja melalui edukasi dan pendampingan rekan (Opsi B = 5).",
+    "solving_steps": null
+  },
+  {
+    "code": "TKP-026",
+    "exam_type": "SKD",
+    "category": "TKP",
+    "subtopic": "Teknologi Informasi dan Komunikasi",
+    "difficulty": "medium",
+    "question_text": "Anda menerima pesan surel yang mengatasnamakan admin sistem kementerian berisi tautan pembaruan data kepegawaian dan meminta Anda segera memasukkan NIP serta kata sandi akun SSO kampus dalam waktu 1 jam. Tindakan yang mencerminkan literasi keamanan TIK adalah...",
+    "options": {
+      "A": "Segera mengisi formulir pada tautan tersebut karena mencantumkan logo resmi kementerian.",
+      "B": "Meneruskan surel tersebut ke grup WhatsApp pegawai untuk menanyakan apakah ada yang sudah mengisi.",
+      "C": "Memeriksa keaslian alamat domain pengirim, tidak mengeklik tautan mencurigakan, mengonfirmasi langsung ke unit TI resmi kampus, dan memperingatkan rekan kerja jika terbukti phishing.",
+      "D": "Mengisi dengan kata sandi sementara lalu menggantinya seminggu kemudian.",
+      "E": "Mengabaikan seluruh surel kedinasan termasuk yang berasal dari alamat resmi kampus."
+    },
+    "answer_key": null,
+    "option_scores": { "A": 1, "B": 3, "C": 5, "D": 2, "E": 4 },
+    "rationale": "Keamanan siber ASN menuntut verifikasi domain resmi, pencegahan phishing, konfirmasi melalui kanal resmi unit TI, dan edukasi kolektif agar tidak terjadi kebocoran kredensial (Opsi C = 5).",
+    "solving_steps": null
+  },
+  {
+    "code": "TKP-027",
+    "exam_type": "SKD",
+    "category": "TKP",
+    "subtopic": "Teknologi Informasi dan Komunikasi",
+    "difficulty": "hots",
+    "question_text": "Dalam pengelolaan laboratorium komputer dengan 40 unit PC yang sering mengalami perubahan konfigurasi akibat eksperimen mahasiswa, proses instalasi ulang manual satu per satu menyita waktu hingga dua hari penuh. Upaya pemanfaatan TIK yang paling efektif dan inovatif adalah...",
+    "options": {
+      "A": "Melarang mahasiswa melakukan eksperimen instalasi aplikasi apa pun di komputer laboratorium.",
+      "B": "Meminta seluruh mahasiswa membantu menginstal ulang sistem operasi secara manual setelah praktikum.",
+      "C": "Mengajukan penambahan 10 tenaga honorer khusus untuk menginstal ulang PC setiap minggu.",
+      "D": "Menerapkan otomasi deployment image (seperti Clonezilla/PXE boot/virtualisasi atau container) serta skrip pemulihan konfigurasi otomatis sehingga pemulihan lab berlangsung cepat dan seragam.",
+      "E": "Menggunakan sistem operasi seadanya tanpa pembaruan agar tidak perlu melakukan konfigurasi ulang."
+    },
+    "answer_key": null,
+    "option_scores": { "A": 3, "B": 4, "C": 2, "D": 5, "E": 1 },
+    "rationale": "Pemanfaatan TIK untuk efisiensi kerja diwujudkan lewat otomasi dan standardisasi deployment tanpa membatasi ruang belajar mahasiswa (Opsi D = 5).",
+    "solving_steps": null
+  },
+  {
+    "code": "TKP-028",
+    "exam_type": "SKD",
+    "category": "TKP",
+    "subtopic": "Teknologi Informasi dan Komunikasi",
+    "difficulty": "medium",
+    "question_text": "Saat melakukan rapat koordinasi daring lintas kampus menggunakan aplikasi konferensi video, koneksi internet salah satu narasumber tidak stabil sehingga materi presentasi gagal tampil. Sebagai penanggung jawab teknis acara, langkah terbaik Anda adalah...",
+    "options": {
+      "A": "Meminta narasumber mengirimkan salinan salindia melalui kanal cadangan agar Anda bantu tayangkan dari host (share screen) sembari menyarankan narasumber mematikan kamera video untuk menghemat bandwidth.",
+      "B": "Menghentikan rapat sampai koneksi narasumber kembali normal meskipun memakan waktu lama.",
+      "C": "Menyalahkan narasumber karena tidak mempersiapkan koneksi cadangan sebelum rapat dimulai.",
+      "D": "Melanjutkan acara dengan melewati sesi narasumber tersebut tanpa konfirmasi.",
+      "E": "Meminta seluruh peserta keluar dan masuk ulang ke ruang rapat virtual secara bersamaan."
+    },
+    "answer_key": null,
+    "option_scores": { "A": 5, "B": 3, "C": 1, "D": 2, "E": 4 },
+    "rationale": "Penguasaan TIK praktis dalam situasi gangguan daring ditunjukkan melalui mitigasi teknis yang cepat dan tepat sasaran (host-side slide sharing dan optimasi bandwidth) sehingga rapat tetap produktif (Opsi A = 5).",
+    "solving_steps": null
+  },
+  {
+    "code": "TKP-029",
+    "exam_type": "SKD",
+    "category": "TKP",
+    "subtopic": "Teknologi Informasi dan Komunikasi",
+    "difficulty": "hots",
+    "question_text": "Sebuah aplikasi kecerdasan buatan generatif baru sedang populer dan banyak digunakan rekan kerja untuk menyusun draf surat maupun laporan teknis laboratorium secara cepat, termasuk dengan mengunggah dokumen internal berstatus rahasia ke layanan publik gratis. Sikap Anda adalah...",
+    "options": {
+      "A": "Menolak total penggunaan AI dalam pekerjaan administrasi karena dianggap tidak orisinal.",
+      "B": "Mengunggah seluruh data anggaran dan data pribadi mahasiswa ke AI publik agar pembuatan laporan selesai dalam hitungan detik.",
+      "C": "Memanfaatkan teknologi AI secara bijak untuk meningkatkan produktivitas penulisan, namun melakukan anonimisasi data sensitif serta selalu memverifikasi akurasi teknis keluarannya.",
+      "D": "Menggunakan hasil AI mentah-mentah tanpa membaca ulang isinya selama formatnya sudah rapi.",
+      "E": "Membiarkan rekan kerja mengunggah dokumen internal selama tidak ketahuan atasan."
+    },
+    "answer_key": null,
+    "option_scores": { "A": 4, "B": 1, "C": 5, "D": 3, "E": 2 },
+    "rationale": "Adaptasi TIK modern menuntut keseimbangan antara inovasi produktivitas dengan kepatuhan keamanan informasi dan akurasi (Opsi C = 5). Menolak total (A = 4) aman secara data namun kurang adaptif, sementara membocorkan dokumen rahasia (B = 1) fatal.",
+    "solving_steps": null
+  },
+  {
+    "code": "TKP-030",
+    "exam_type": "SKD",
+    "category": "TKP",
+    "subtopic": "Teknologi Informasi dan Komunikasi",
+    "difficulty": "medium",
+    "question_text": "Anda menemukan bahwa arsip sertifikat kalibrasi, garansi perangkat, dan manual alat laboratorium selama 5 tahun terakhir masih tersimpan terpencar di beberapa flashdisk pribadi pegawai sehingga sering hilang saat dibutuhkan auditor. Solusi berbasis TIK paling tepat adalah...",
+    "options": {
+      "A": "Mencetak seluruh dokumen menjadi map fisik tebal di lemari besi dan membuang arsip digitalnya.",
+      "B": "Membangun repositori arsip digital terpusat di server/cloud resmi institusi dengan struktur penamaan terstandar, hak akses berbasis peran, dan jadwal pencadangan otomatis.",
+      "C": "Mengumpulkan seluruh flashdisk ke dalam satu kotak di meja kerja kepala laboratorium.",
+      "D": "Mengunggah seluruh dokumen garansi dan sertifikat ke akun media sosial publik agar mudah dicari.",
+      "E": "Menyalin semua file ke komputer pribadi Anda seorang saja agar aman dari kehilangan."
+    },
+    "answer_key": null,
+    "option_scores": { "A": 3, "B": 5, "C": 2, "D": 1, "E": 4 },
+    "rationale": "Tata kelola arsip digital modern menuntut penyimpanan terpusat di infrastruktur resmi institusi, terstruktur, terkendali aksesnya, dan memiliki mekanisme backup (Opsi B = 5).",
+    "solving_steps": null
+  },
+  {
+    "code": "TKP-031",
+    "exam_type": "SKD",
+    "category": "TKP",
+    "subtopic": "Teknologi Informasi dan Komunikasi",
+    "difficulty": "medium",
+    "question_text": "Mahasiswa sering menanyakan informasi ketersediaan jadwal kosong laboratorium melalui pesan pribadi yang berbeda-beda sehingga informasi sering tumpang tindih. Langkah pemanfaatan TIK yang paling praktis adalah...",
+    "options": {
+      "A": "Menjawab satu per satu pesan WhatsApp mahasiswa setiap malam hari.",
+      "B": "Menempel jadwal kertas di pintu laboratorium dan melarang pertanyaan via pesan daring.",
+      "C": "Meminta ketua tingkat tiap kelas menghafalkan jadwal ruangan teman-temannya.",
+      "D": "Menonaktifkan ponsel dinas di luar jam istirahat agar tidak terganggu pertanyaan jadwal.",
+      "E": "Menyediakan kalender jadwal penggunaan laboratorium berbasis web/QR code yang diperbarui real-time dan dapat dipantau seluruh sivitas akademika."
+    },
+    "answer_key": null,
+    "option_scores": { "A": 4, "B": 3, "C": 2, "D": 1, "E": 5 },
+    "rationale": "Digitalisasi papan informasi jadwal real-time (Opsi E = 5) mengurangi miskomunikasi, meningkatkan transparansi layanan, dan menghemat waktu kerja petugas maupun pengguna.",
+    "solving_steps": null
+  },
+  {
+    "code": "TKP-032",
+    "exam_type": "SKD",
+    "category": "TKP",
+    "subtopic": "Teknologi Informasi dan Komunikasi",
+    "difficulty": "hots",
+    "question_text": "Kampus berencana menerapkan sistem pemantauan suhu, kelembaban, dan konsumsi daya ruang server berbasis Internet of Things (IoT), namun teknologi sensor tersebut belum pernah Anda pelajari sebelumnya. Sikap Anda adalah...",
+    "options": {
+      "A": "Menolak implementasi sistem IoT karena merasa sistem pengecekan termometer manual sudah cukup.",
+      "B": "Antusias mempelajari dokumentasi teknisnya, mengikuti pelatihan singkat atau uji coba prototipe bersama dosen terkait, serta menyiapkan prosedur pemantauan peringatannya.",
+      "C": "Menyetujui di depan pimpinan tetapi tetap menggunakan pencatatan manual tanpa membuka dasbor IoT.",
+      "D": "Menyerahkan seluruh pengoperasian sistem baru kepada mahasiswa PKL agar tidak menambah beban kerja.",
+      "E": "Menunggu sampai sistem rusak atau bermasalah baru mempelajari cara kerjanya."
+    },
+    "answer_key": null,
+    "option_scores": { "A": 2, "B": 5, "C": 3, "D": 4, "E": 1 },
+    "rationale": "Kesiapan belajar teknologi baru (continuous learning) dan integrasi ke dalam SOP operasional laboratorium merupakan inti indikator Adaptasi TIK (Opsi B = 5).",
+    "solving_steps": null
+  },
+  {
+    "code": "TKP-033",
+    "exam_type": "SKD",
+    "category": "TKP",
+    "subtopic": "Profesionalisme",
+    "difficulty": "hots",
+    "question_text": "Dua hari menjelang jadwal asesmen lapangan akreditasi program studi, ditemukan ketidakcocokan data antara daftar inventaris perangkat lunak berlisensi pada dokumen borang dengan kondisi terpasang di beberapa PC laboratorium. Padahal Anda sudah memiliki rencana liburan keluarga akhir pekan ini. Sikap profesional Anda adalah...",
+    "options": {
+      "A": "Tetap berangkat liburan karena akhir pekan merupakan hak istirahat pegawai di luar jam kerja.",
+      "B": "Mengubah angka pada dokumen borang agar tampak sesuai dengan komputer meskipun kenyataannya tidak terpasang.",
+      "C": "Menyampaikan kondisi riil secara jujur, berkoordinasi dengan tim akreditasi dan pimpinan untuk segera memverifikasi serta menyelaraskan pembaruan instalasi/dokumen sebelum hari asesmen dengan menjadwal ulang agenda pribadi bila diperlukan.",
+      "D": "Menyalahkan penyusun borang akreditasi karena tidak memeriksa komputer sebelum mencetak dokumen.",
+      "E": "Mematikan komputer yang tidak sesuai lisensinya selama proses kunjungan asesor berlangsung."
+    },
+    "answer_key": null,
+    "option_scores": { "A": 4, "B": 1, "C": 5, "D": 3, "E": 2 },
+    "rationale": "Profesionalisme menuntut tanggung jawab tuntas, kejujuran fakta (anti-manipulasi), dan kesediaan memprioritaskan kepentingan strategis institusi saat situasi krusial (Opsi C = 5).",
+    "solving_steps": null
+  },
+  {
+    "code": "TKP-034",
+    "exam_type": "SKD",
+    "category": "TKP",
+    "subtopic": "Profesionalisme",
+    "difficulty": "medium",
+    "question_text": "Anda melakukan kesalahan konfigurasi VLAN pada switch inti sehingga menyebabkan koneksi jaringan di dua ruang laboratorium terputus selama 15 menit menjelang ujian praktikum. Tidak ada yang mengetahui bahwa Anda yang baru saja mengubah konfigurasi tersebut. Sikap profesional Anda adalah...",
+    "options": {
+      "A": "Segera melakukan rollback konfigurasi agar ujian berjalan tepat waktu, mengakui kekeliruan secara jujur kepada koordinator/dosen pengawas, dan mencatat insiden di log perubahan agar tidak terulang.",
+      "B": "Segera mengembalikan konfigurasi ke backup sebelumnya secara diam-diam dan menyalahkan fluktuasi jaringan kampus.",
+      "C": "Membiarkan jaringan terputus sementara sambil mencari penyebab tanpa memberi informasi apa pun kepada dosen.",
+      "D": "Meminta teknisi yunior mengambil alih tanggung jawab perbaikan agar reputasi Anda tetap terjaga.",
+      "E": "Menunda perbaikan hingga jam makan siang supaya tidak terlihat sedang mengubah konfigurasi."
+    },
+    "answer_key": null,
+    "option_scores": { "A": 5, "B": 3, "C": 4, "D": 1, "E": 2 },
+    "rationale": "Profesionalisme mencakup akuntabilitas atas kesalahan sendiri, kecepatan pemulihan sistem, transparansi kepada pihak terdampak, dan dokumentasi perbaikan (Opsi A = 5).",
+    "solving_steps": null
+  },
+  {
+    "code": "TKP-035",
+    "exam_type": "SKD",
+    "category": "TKP",
+    "subtopic": "Profesionalisme",
+    "difficulty": "hots",
+    "question_text": "Atasan menugaskan Anda menyusun Kerangka Acuan Kerja (KAK) pengadaan workstation riset laboratorium dalam waktu tiga hari, namun Anda belum pernah menyusun rincian spesifikasi teknis untuk beban komputasi pemodelan AI berskala besar. Langkah profesional Anda adalah...",
+    "options": {
+      "A": "Menolak tugas tersebut karena berada di luar pengalaman kerja Anda sebelumnya.",
+      "B": "Menggunakan spesifikasi produk dari satu brosur vendor tertentu yang paling mudah dihubungi.",
+      "C": "Menyalin KAK pengadaan komputer administrasi perkantoran biasa agar cepat selesai.",
+      "D": "Mengumpulkan data kebutuhan beban kerja dari dosen peneliti, membandingkan spesifikasi dan harga pasar secara objektif, berkonsultasi dengan pakar/rekan berpengalaman, dan menyelesaikannya tepat waktu.",
+      "E": "Mengulur waktu pengumpulan hingga atasan lupa atau mengalihkan tugas ke orang lain."
+    },
+    "answer_key": null,
+    "option_scores": { "A": 4, "B": 3, "C": 2, "D": 5, "E": 1 },
+    "rationale": "Profesionalisme menuntut kemauan belajar cepat berbasis riset kebutuhan dan objektivitas teknis pengadaan publik tanpa mengunci merek vendor tertentu (Opsi D = 5).",
+    "solving_steps": null
+  },
+  {
+    "code": "TKP-036",
+    "exam_type": "SKD",
+    "category": "TKP",
+    "subtopic": "Profesionalisme",
+    "difficulty": "medium",
+    "question_text": "Di saat jam kerja kantor masih berlangsung dan seluruh tugas pemeliharaan rutin harian sudah selesai lebih awal, sikap paling profesional sebagai ASN PLP adalah...",
+    "options": {
+      "A": "Memanfaatkan sisa waktu untuk bermain gim di komputer laboratorium karena pekerjaan pokok sudah tuntas.",
+      "B": "Melakukan pemeriksaan preventif lanjutan pada perangkat cadangan, memperbarui dokumentasi SOP/modul praktikum, atau berdiskusi persiapan kegiatan lab minggu depan.",
+      "C": "Pulang lebih awal sebelum jam absen sore tanpa izin atasan.",
+      "D": "Mengajak rekan kerja lain mengobrol santai di ruang istirahat hingga jam pulang.",
+      "E": "Menonton video hiburan secara daring di ruang administrasi."
+    },
+    "answer_key": null,
+    "option_scores": { "A": 1, "B": 5, "C": 2, "D": 4, "E": 3 },
+    "rationale": "Disiplin waktu kerja dan produktivitas proaktif menuntut ASN mengisi jam kerja dengan aktivitas bernilai tambah bagi peningkatan mutu layanan dan kesiapan laboratorium (Opsi B = 5).",
+    "solving_steps": null
+  },
+  {
+    "code": "TKP-037",
+    "exam_type": "SKD",
+    "category": "TKP",
+    "subtopic": "Profesionalisme",
+    "difficulty": "hots",
+    "question_text": "Seorang dosen meminta Anda menandatangani surat keterangan bahwa seluruh 30 mahasiswa di kelasnya telah menyelesaikan praktikum dengan kehadiran 100%, padahal berdasarkan absensi logbook laboratorium terdapat 3 mahasiswa yang tidak pernah hadir. Sikap Anda adalah...",
+    "options": {
+      "A": "Menandatangani surat tersebut demi menghormati kewenangan dosen pengampu mata kuliah.",
+      "B": "Menandatangani surat setelah meminta 3 mahasiswa tersebut membersihkan ruang laboratorium sebagai kompensasi.",
+      "C": "Menghapus baris nama 3 mahasiswa tersebut dari arsip logbook agar data terlihat seragam.",
+      "D": "Menyerahkan blangko kosong bertanda tangan Anda agar dosen mengisinya sendiri.",
+      "E": "Menolak secara sopan menandatangani keterangan yang tidak sesuai fakta dan hanya mengesahkan data kehadiran sesuai catatan logbook resmi laboratorium."
+    },
+    "answer_key": null,
+    "option_scores": { "A": 3, "B": 4, "C": 1, "D": 2, "E": 5 },
+    "rationale": "Integritas data dan keteguhan profesional melarang pengesahan dokumen yang menyimpang dari fakta lapangan, meskipun diminta oleh pihak dengan posisi akademik lebih tinggi (Opsi E = 5).",
+    "solving_steps": null
+  },
+  {
+    "code": "TKP-038",
+    "exam_type": "SKD",
+    "category": "TKP",
+    "subtopic": "Profesionalisme",
+    "difficulty": "medium",
+    "question_text": "Dalam pelatihan sertifikasi kompetensi PLP tingkat nasional, Anda memperoleh hasil evaluasi yang menunjukkan kelemahan pada aspek analisis risiko K3 listrik tegangan menengah. Sikap profesional Anda adalah...",
+    "options": {
+      "A": "Merasa hasil tersebut tidak relevan karena Anda lebih sering menangani perangkat lunak.",
+      "B": "Menerima umpan balik dengan terbuka, menyusun rencana belajar mandiri, serta mengikuti pendampingan praktik K3 kelistrikan bersama tim ahli terkait.",
+      "C": "Menyalahkan instruktur pelatihan karena materi ujian dianggap terlalu sulit.",
+      "D": "Menyembunyikan hasil evaluasi tersebut dari atasan agar tidak memengaruhi penilaian kinerja.",
+      "E": "Berusaha tidak lagi ditugaskan pada pekerjaan yang berkaitan dengan kelistrikan ruang server."
+    },
+    "answer_key": null,
+    "option_scores": { "A": 3, "B": 5, "C": 1, "D": 2, "E": 4 },
+    "rationale": "Profesionalisme ditandai dengan kemauan memperbaiki kelemahan kompetensi secara sadar (growth mindset) untuk mendukung keselamatan dan kualitas kerja (Opsi B = 5).",
+    "solving_steps": null
+  },
+  {
+    "code": "TKP-039",
+    "exam_type": "SKD",
+    "category": "TKP",
+    "subtopic": "Profesionalisme",
+    "difficulty": "medium",
+    "question_text": "Pada waktu yang bersamaan, Anda diminta menghadiri rapat penyusunan anggaran tahunan unit, menyelesaikan perbaikan darurat komputer ruang ujian sertifikasi yang akan dipakai 2 jam lagi, serta memverifikasi pengembalian alat mahasiswa. Urutan prioritas profesional Anda adalah...",
+    "options": {
+      "A": "Mengutamakan pemulihan komputer ruang ujian yang mendesak sambil menugaskan atau menjadwalkan pengembalian alat mahasiswa dengan jelas, serta mengonfirmasi kehadiran/perwakilan pada rapat anggaran.",
+      "B": "Menghadiri rapat anggaran terlebih dahulu hingga selesai baru memperbaiki komputer ruang ujian.",
+      "C": "Mengerjakan verifikasi pengembalian alat terlebih dahulu karena lebih mudah dan cepat selesai.",
+      "D": "Mengajukan izin sakit karena beban pekerjaan bersamaan dirasa terlalu berat.",
+      "E": "Menunda perbaikan komputer ujian keesokan harinya dan meminta jadwal ujian diundur."
+    },
+    "answer_key": null,
+    "option_scores": { "A": 5, "B": 3, "C": 4, "D": 1, "E": 2 },
+    "rationale": "Manajemen prioritas berbasis urgensi dan dampak layanan publik menempatkan kesiapan ruang ujian sertifikasi yang berbatas waktu 2 jam sebagai prioritas utama dengan tetap menjaga koordinasi (Opsi A = 5).",
+    "solving_steps": null
+  },
+  {
+    "code": "TKP-040",
+    "exam_type": "SKD",
+    "category": "TKP",
+    "subtopic": "Profesionalisme",
+    "difficulty": "hots",
+    "question_text": "Setelah lima tahun bekerja sebagai pengelola laboratorium, Anda menyadari standar kompetensi dan teknologi komputasi berkembang sangat pesat. Komitmen pengembangan diri profesional yang paling tepat adalah...",
+    "options": {
+      "A": "Mengandalkan pengalaman kerja lima tahun terakhir karena pola praktikum dasar tidak banyak berubah.",
+      "B": "Hanya mengikuti pelatihan apabila dibiayai penuh dengan surat tugas dan uang saku dari kantor.",
+      "C": "Secara berkala mengikuti sertifikasi keahlian relevan, membaca perkembangan standar lab modern, dan mengujicobakan metode pembelajaran praktikum baru bersama dosen.",
+      "D": "Mempelajari topik populer hanya di luar bidang laboratorium untuk persiapan pindah bagian.",
+      "E": "Menyerahkan seluruh pembaruan materi praktikum kepada asisten mahasiswa yang lebih muda."
+    },
+    "answer_key": null,
+    "option_scores": { "A": 2, "B": 4, "C": 5, "D": 1, "E": 3 },
+    "rationale": "PLP Ahli Pertama dituntut terus mengembangkan keahlian dan inovasi pengelolaan laboratorium selaras perkembangan IPTEK (Opsi C = 5).",
+    "solving_steps": null
+  },
+  {
+    "code": "TKP-041",
+    "exam_type": "SKD",
+    "category": "TKP",
+    "subtopic": "Profesionalisme",
+    "difficulty": "medium",
+    "question_text": "Dalam pengelolaan suku cadang laboratorium seperti kabel patch, konektor RJ45, dan pasta termal, Anda melihat beberapa barang habis pakai sering diambil tanpa pencatatan sehingga stok mendadak kosong saat dibutuhkan. Langkah perbaikan profesional adalah...",
+    "options": {
+      "A": "Mengunci lemari stok dan melarang teknisi lain mengambil barang meskipun untuk perbaikan mendesak.",
+      "B": "Mengeluarkan uang pribadi setiap kali stok habis agar tidak perlu membuat laporan.",
+      "C": "Menyembunyikan sebagian stok cadangan khusus untuk penggunaan Anda sendiri.",
+      "D": "Menata kartu kendali stok (keluar-masuk barang) dengan batas minimum pengingat (reorder point) dan mewajibkan pencatatan sederhana setiap pengambilan.",
+      "E": "Membiarkan saja sampai akhir tahun anggaran baru mengajukan pembelian ulang."
+    },
+    "answer_key": null,
+    "option_scores": { "A": 3, "B": 4, "C": 2, "D": 5, "E": 1 },
+    "rationale": "Profesionalisme tata kelola laboratorium memerlukan sistem pengendalian inventaris yang tertib, transparan, dan mencegah kehabisan stok mendadak (Opsi D = 5).",
+    "solving_steps": null
+  },
+  {
+    "code": "TKP-042",
+    "exam_type": "SKD",
+    "category": "TKP",
+    "subtopic": "Anti Radikalisme",
+    "difficulty": "hots",
+    "question_text": "Saat melakukan pemeliharaan rutin komputer laboratorium umum, Anda menemukan seseorang sengaja memasang wallpaper dan mengunduh materi propaganda ekstremisme kekerasan yang mengajak menolak ideologi negara Pancasila di beberapa PC. Tindakan paling tepat adalah...",
+    "options": {
+      "A": "Mengamankan dokumentasi log akses dan bukti digital, membersihkan konten terlarang tersebut sesuai prosedur keamanan TI, lalu melaporkan temuan kepada pimpinan unit dan tim pengawas kampus untuk ditindaklanjuti secara resmi.",
+      "B": "Langsung menghapus seluruh file tanpa mencatat atau melapor kepada siapa pun agar masalah tidak membesar.",
+      "C": "Mengunggah foto layar komputer tersebut ke media sosial pribadi untuk memviralkan kejadian.",
+      "D": "Membiarkannya saja sebagai bentuk kebebasan berekspresi di ruang publik kampus.",
+      "E": "Menutup seluruh laboratorium secara sepihak dan menginterogasi mahasiswa yang terakhir duduk di meja tersebut."
+    },
+    "answer_key": null,
+    "option_scores": { "A": 5, "B": 4, "C": 2, "D": 1, "E": 3 },
+    "rationale": "Dalam menghadapi indikasi penyebaran paham radikal/ekstremisme di fasilitas negara, ASN wajib bersikap tegas dengan mengamankan bukti untuk pelaporan berjenjang kepada pejabat berwenang serta melakukan remediasi teknis tanpa main hakim sendiri (Opsi A = 5).",
+    "solving_steps": null
+  },
+  {
+    "code": "TKP-043",
+    "exam_type": "SKD",
+    "category": "TKP",
+    "subtopic": "Anti Radikalisme",
+    "difficulty": "hots",
+    "question_text": "Seorang rekan kerja baru sering membagikan tautan kajian tertutup di grup obrolan unit kerja yang isinya mempertentangkan kewajiban loyalitas kepada NKRI dan menanamkan sikap antipati terhadap sesama pegawai yang berbeda pandangan keagamaan. Sikap Anda adalah...",
+    "options": {
+      "A": "Mendiamkannya dan keluar dari grup kerja agar tidak ikut terlibat.",
+      "B": "Mengingatkan secara santun dan berwibawa mengenai etika ASN serta nilai moderasi beragama, sekaligus melaporkan pola penyebaran paham intoleran secara berjenjang jika terus berlanjut.",
+      "C": "Berdebat sengit menggunakan kata-kata kasar di grup kerja setiap kali ia mengirim tautan.",
+      "D": "Ikut membaca dan menyebarkan ke forum luar kampus untuk mengetahui respons orang lain.",
+      "E": "Mengajak rekan lain mengucilkan pegawai tersebut dalam seluruh kegiatan kantor."
+    },
+    "answer_key": null,
+    "option_scores": { "A": 4, "B": 5, "C": 2, "D": 1, "E": 3 },
+    "rationale": "Penanganan gejala intoleransi/radikalisme internal dilakukan secara persuasif-beretika dengan menegakkan norma ASN dan eskalasi pelaporan berjenjang bila berlanjut (Opsi B = 5), bukan pengucilan (E = 3) atau penyebaran ulang (D = 1).",
+    "solving_steps": null
+  },
+  {
+    "code": "TKP-044",
+    "exam_type": "SKD",
+    "category": "TKP",
+    "subtopic": "Anti Radikalisme",
+    "difficulty": "medium",
+    "question_text": "Anda diajak mengikuti sebuah forum diskusi daring bertajuk pengembangan teknologi namun di tengah acara pembicara mulai mengarahkan peserta untuk menolak sistem pemerintahan yang sah dan menghalalkan perusakan fasilitas publik demi perubahan ideologi. Sikap Anda adalah...",
+    "options": {
+      "A": "Tetap bertahan hingga selesai agar tidak menyinggung teman yang mengundang.",
+      "B": "Merekam pembicaraan dan memotong bagian tertentu untuk bahan candaan.",
+      "C": "Mendengarkan dengan saksama karena menganggap hal tersebut hanya wacana ilmiah biasa.",
+      "D": "Menolak ajakan tersebut secara tegas, segera meninggalkan forum, dan melaporkan atau memberi peringatan kepada pihak terkait bila forum tersebut mencatut nama institusi kampus.",
+      "E": "Membagikan tautan forum tersebut kepada mahasiswa agar mereka melatih daya kritisnya."
+    },
+    "answer_key": null,
+    "option_scores": { "A": 3, "B": 2, "C": 4, "D": 5, "E": 1 },
+    "rationale": "Kesetiaan ASN pada Pancasila, UUD 1945, NKRI, dan pemerintahan yang sah menuntut ketegasan menolak ideologi kekerasan serta menjaga nama baik institusi dari pencatutan (Opsi D = 5).",
+    "solving_steps": null
+  },
+  {
+    "code": "TKP-045",
+    "exam_type": "SKD",
+    "category": "TKP",
+    "subtopic": "Anti Radikalisme",
+    "difficulty": "hots",
+    "question_text": "Di lingkungan komunitas kampus, sekelompok mahasiswa mulai menunjukkan perilaku eksklusif dengan melarang anggotanya bekerja sama dalam tugas praktikum dengan mahasiswa yang berbeda agama atau keyakinan. Sebagai pembina aktivitas lab, langkah preventif dan edukatif Anda adalah...",
+    "options": {
+      "A": "Menuruti permintaan mereka untuk dipisahkan kelompoknya demi menghindari keributan di laboratorium.",
+      "B": "Langsung mengeluarkan seluruh anggota kelompok tersebut dari mata kuliah praktikum tanpa dialog.",
+      "C": "Membiarkan kondisi tersebut selama nilai tugas mereka tetap dikumpulkan tepat waktu.",
+      "D": "Menyindir perilaku eksklusif mereka di tengah pengarahan praktikum di depan seluruh kelas.",
+      "E": "Menegaskan kebijakan laboratorium yang inklusif bagi semua mahasiswa, memberikan pembinaan tentang etika kerja profesional lintas latar belakang, dan berkoordinasi dengan unit pembinaan kemahasiswaan."
+    },
+    "answer_key": null,
+    "option_scores": { "A": 2, "B": 3, "C": 1, "D": 4, "E": 5 },
+    "rationale": "Pencegahan intoleransi dan bibit radikalisme dilakukan dengan menegakkan aturan inklusivitas institusi, pendekatan edukatif-dialogis, dan koordinasi pembinaan terpadu (Opsi E = 5).",
+    "solving_steps": null
+  },
+  {
+    "code": "TKP-046",
+    "exam_type": "SKD",
+    "category": "TKP",
+    "subtopic": "Anti Radikalisme",
+    "difficulty": "medium",
+    "question_text": "Salah satu pegawai di unit lain mengajak Anda menandatangani petisi internal yang menyerukan pemboikotan upacara bendera kenegaraan di kampus karena menganggap upacara tersebut sekadar formalitas yang bertentangan dengan keyakinan pribadinya. Sikap Anda adalah...",
+    "options": {
+      "A": "Menandatangani petisi atas dasar solidaritas sesama pegawai kampus.",
+      "B": "Menolak menandatangani petisi, menjelaskan secara santun bahwa upacara bendera adalah wujud penghormatan pada perjuangan bangsa dan disiplin ASN, serta mengedepankan dialog kebangsaan.",
+      "C": "Menolak menandatangani namun menyarankan agar ia mengumpulkan tanda tangan dari mahasiswa saja.",
+      "D": "Mengambil foto daftar penandatangan dan menyebarkannya di grup alumni.",
+      "E": "Tidak menandatangani tetapi memilih absen pula saat pelaksanaan upacara agar netral."
+    },
+    "answer_key": null,
+    "option_scores": { "A": 1, "B": 5, "C": 2, "D": 3, "E": 4 },
+    "rationale": "ASN wajib setia dan taat pada simbol kedaulatan negara serta nilai kebangsaan. Penolakan santun disertai pemahaman moderat dan keteladanan disiplin (Opsi B = 5) mencerminkan sikap anti radikalisme.",
+    "solving_steps": null
+  },
+  {
+    "code": "TKP-047",
+    "exam_type": "SKD",
+    "category": "TKP",
+    "subtopic": "Anti Radikalisme",
+    "difficulty": "hots",
+    "question_text": "Dalam pengawasan penggunaan laboratorium riset malam hari, Anda mengetahui terdapat pertemuan rutin tak berizin oleh pihak eksternal di ruang lab yang membahas penolakan terhadap dasar negara dan penggalangan dana mencurigakan. Sikap Anda adalah...",
+    "options": {
+      "A": "Mengunci pintu dari luar dan memadamkan listrik secara tiba-tiba tanpa koordinasi.",
+      "B": "Mengabaikannya karena jam kerja Anda sudah berakhir dan itu bukan tanggung jawab pribadi Anda.",
+      "C": "Mengikuti aturan pengamanan kampus dengan segera berkoordinasi dengan satuan pengamanan (satpam) dan pimpinan berwenang untuk membubarkan kegiatan tak berizin secara tertib serta mendata penggunaan fasilitas.",
+      "D": "Menarik iuran sewa ruangan kepada pihak eksternal tersebut agar masuk kas laboratorium.",
+      "E": "Bergabung duduk mendengarkan sebentar untuk memastikan isi diskusinya seorang diri."
+    },
+    "answer_key": null,
+    "option_scores": { "A": 3, "B": 2, "C": 5, "D": 1, "E": 4 },
+    "rationale": "Keamanan fasilitas negara dari penyalahgunaan untuk aktivitas terlarang menuntut koordinasi cepat dengan petugas keamanan dan pimpinan berwenang sesuai prosedur (Opsi C = 5), bukan bertindak gegabah sendirian.",
+    "solving_steps": null
+  },
+  {
+    "code": "TKP-048",
+    "exam_type": "SKD",
+    "category": "TKP",
+    "subtopic": "Anti Radikalisme",
+    "difficulty": "medium",
+    "question_text": "Ketika bertugas menjaga stan pameran inovasi teknologi kampus untuk masyarakat umum, seseorang membagikan selebaran provokatif bernada kebencian terhadap kelompok masyarakat tertentu di sekitar stan laboratorium Anda. Sikap yang paling tepat adalah...",
+    "options": {
+      "A": "Menegur secara sopan bahwa area pameran akademik bebas dari propaganda kebencian serta segera menginformasikan panitia dan petugas keamanan acara untuk penanganan lebih lanjut.",
+      "B": "Membiarkan saja karena area koridor pameran di luar batas meja stan Anda.",
+      "C": "Merampas seluruh selebaran dari tangan orang tersebut dengan paksa.",
+      "D": "Mengambil satu selebaran untuk dibagikan lagi kepada pengunjung stan Anda sebagai bahan diskusi.",
+      "E": "Mengemasi seluruh peralatan pameran dan meninggalkan lokasi acara."
+    },
+    "answer_key": null,
+    "option_scores": { "A": 5, "B": 3, "C": 4, "D": 1, "E": 2 },
+    "rationale": "Menjaga ruang publik pendidikan bebas dari ujaran kebencian dilakukan secara tertib, komunikatif, dan berkoordinasi dengan petugas keamanan/panitia tanpa tindakan kekerasan main hakim sendiri (Opsi A = 5).",
+    "solving_steps": null
+  },
+  {
+    "code": "TKP-049",
+    "exam_type": "SKD",
+    "category": "TKP",
+    "subtopic": "Anti Radikalisme",
+    "difficulty": "medium",
+    "question_text": "Dalam upaya membangun ketahanan ideologi di kalangan asisten laboratorium mahasiswa, program pembinaan yang paling efektif dan berkelanjutan yang dapat Anda usulkan adalah...",
+    "options": {
+      "A": "Mewajibkan pemeriksaan isi ponsel pribadi seluruh asisten laboratorium setiap minggu.",
+      "B": "Melarang seluruh asisten mengikuti organisasi kemahasiswaan apa pun di dalam maupun luar kampus.",
+      "C": "Memberikan hukuman skorsing tanpa klarifikasi bagi asisten yang berbeda pendapat dengan dosen.",
+      "D": "Membudayakan diskusi literasi digital, etika profesi ASN/teknologi, serta proyek pengabdian masyarakat lintas budaya yang menumbuhkan empati dan cinta tanah air.",
+      "E": "Memasang kamera pengawas dengan rekaman suara di ruang istirahat mahasiswa."
+    },
+    "answer_key": null,
+    "option_scores": { "A": 3, "B": 4, "C": 1, "D": 5, "E": 2 },
+    "rationale": "Ketahanan ideologi paling efektif dibangun melalui edukasi nalar kritis, literasi digital, dan pengamalan nyata nilai Pancasila (Opsi D = 5), bukan pengawasan invasif yang melanggar privasi atau hukuman otoriter.",
+    "solving_steps": null
+  },
+  {
+    "code": "TKP-050",
+    "exam_type": "SKD",
+    "category": "TKP",
+    "subtopic": "Pelayanan Publik",
+    "difficulty": "hots",
+    "question_text": "Pada masa puncak pengerjaan proyek akhir mahasiswa vokasi, permintaan layanan konsultasi teknis perangkat dan perpanjangan jam operasional laboratorium meningkat dua kali lipat. Sebagai PLP yang berorientasi pelayanan prima dan profesionalisme, langkah terbaik Anda adalah...",
+    "options": {
+      "A": "Menolak seluruh permohonan perpanjangan jam operasional karena batas jam kerja standar tidak boleh berubah.",
+      "B": "Membuka laboratorium hingga tengah malam tanpa petugas pendamping agar mahasiswa bebas bekerja sendiri.",
+      "C": "Mengusulkan skema jam layanan terjadwal bergilir (shift) bersama rekan PLP/asisten terlatih dengan pengawasan K3 ketat serta membuka sesi klinik teknis kelompok agar kebutuhan mahasiswa terlayani aman dan merata.",
+      "D": "Memungut biaya tambahan pribadi dari mahasiswa untuk mengganti waktu lembur petugas.",
+      "E": "Membatasi layanan hanya untuk mahasiswa bimbingan dosen tertentu yang dekat dengan unit lab."
+    },
+    "answer_key": null,
+    "option_scores": { "A": 3, "B": 4, "C": 5, "D": 1, "E": 2 },
+    "rationale": "Pelayanan publik prima pada masa puncak tetap harus memperhatikan keselamatan kerja (K3), keadilan layanan, dan integritas anti-pungli. Opsi C (5) menghadirkan solusi organisasi yang terstruktur, aman, dan berkeadilan.",
+    "solving_steps": null
+  }
+]

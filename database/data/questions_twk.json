@@ -1,0 +1,667 @@
+[
+  {
+    "code": "TWK-001",
+    "exam_type": "SKD",
+    "category": "TWK",
+    "subtopic": "Nasionalisme",
+    "difficulty": "hots",
+    "question_text": "Sebuah laboratorium kampus di daerah perbatasan menerima perangkat lunak desain berbantuan komputer versi bajakan dari pihak ketiga untuk menghemat anggaran praktikum. Sebagai ASN Pranata Laboratorium Pendidikan yang meneladani semangat nasionalisme ekonomi dan kedaulatan digital bangsa, sikap paling tepat yang mencerminkan cinta tanah air serta kepatuhan hukum adalah...",
+    "options": {
+      "A": "Menggunakan perangkat lunak bajakan tersebut hanya di jaringan lokal tertutup agar tidak terdeteksi vendor asing.",
+      "B": "Menolak penggunaan perangkat lunak ilegal dan mengusulkan penggunaan alternatif perangkat lunak sumber terbuka atau pengadaan lisensi resmi sesuai ketentuan anggaran negara.",
+      "C": "Menerima hibah tersebut sementara waktu hingga anggaran tahun berikutnya disetujui oleh pimpinan politeknik.",
+      "D": "Meminta mahasiswa membawa laptop pribadi masing-masing yang sudah terpasang perangkat lunak bajakan agar kampus bebas tanggung jawab.",
+      "E": "Menyimpan installer tersebut sebagai arsip darurat apabila lisensi resmi mengalami kendala aktivasi."
+    },
+    "answer_key": "B",
+    "option_scores": null,
+    "rationale": "Nasionalisme modern seorang ASN tidak hanya berwujud simbolis, melainkan diwujudkan melalui ketaatan pada hukum nasional (UU Hak Cipta), integritas pengelolaan institusi publik, dan kemandirian teknologi (misalnya pemanfaatan open-source atau pengadaan resmi). Opsi A, C, D, dan E tetap memfasilitasi atau menoleransi pelanggaran hukum yang merusak wibawa institusi negara.",
+    "solving_steps": null
+  },
+  {
+    "code": "TWK-002",
+    "exam_type": "SKD",
+    "category": "TWK",
+    "subtopic": "Nasionalisme",
+    "difficulty": "hots",
+    "question_text": "Dalam pengembangan teknologi kecerdasan buatan di perguruan tinggi vokasi, mahasiswa sering lebih membanggakan korpus data dan model berbahasa asing daripada melestarikan bahasa daerah dan kearifan lokal Nusantara. Upaya strategis paling tepat yang selaras dengan semangat Sumpah Pemuda 1928 di era digital adalah...",
+    "options": {
+      "A": "Melarang penggunaan dataset berbahasa asing di seluruh kegiatan praktikum laboratorium komputasi.",
+      "B": "Mengganti bahasa pemrograman berbasis bahasa Inggris dengan bahasa daerah dalam seluruh mata kuliah.",
+      "C": "Menginisiasi proyek riset terapan dan dataset terbuka berbahasa Indonesia serta bahasa daerah untuk memperkuat kedaulatan digital nasional tanpa menutup diri dari sains global.",
+      "D": "Mewajibkan setiap mahasiswa menghafalkan teks Sumpah Pemuda sebelum menggunakan fasilitas laboratorium.",
+      "E": "Membatasi akses publikasi ilmiah internasional agar inovasi lokal tidak ditiru oleh peneliti luar negeri."
+    },
+    "answer_key": "C",
+    "option_scores": null,
+    "rationale": "Semangat nasionalisme dalam Sumpah Pemuda menekankan persatuan, bahasa persatuan (Bahasa Indonesia), dan kemajuan bangsa yang terbuka namun berdaulat. Mengembangkan inovasi teknologi berbasis kekayaan bahasa nasional dan lokal tanpa isolasionisme (Opsi C) adalah implementasi substansial, sedangkan opsi A, B, D, dan E bersifat kaku, tidak realistis, atau menutup akses ilmu pengetahuan.",
+    "solving_steps": null
+  },
+  {
+    "code": "TWK-003",
+    "exam_type": "SKD",
+    "category": "TWK",
+    "subtopic": "Nasionalisme",
+    "difficulty": "medium",
+    "question_text": "Pada era pergerakan nasional, organisasi Budi Utomo sering dipandang sebagai tonggak awal kebangkitan nasional karena...",
+    "options": {
+      "A": "Mengubah pola perjuangan dari perlawanan bersenjata yang bersifat kedaerahan menjadi perjuangan terorganisasi berbasis pendidikan dan kesadaran kebangsaan.",
+      "B": "Berhasil mengusir pemerintah kolonial Belanda dari Pulau Jawa melalui jalur diplomasi internasional.",
+      "C": "Menetapkan Bahasa Indonesia sebagai satu-satunya bahasa pengantar resmi di seluruh sekolah kolonial.",
+      "D": "Menghimpun seluruh partai politik radikal dalam satu deklarasi kemerdekaan pada tahun 1908.",
+      "E": "Membentuk tentara rakyat pertama yang terpusat di Batavia untuk melakukan mogok massal."
+    },
+    "answer_key": "A",
+    "option_scores": null,
+    "rationale": "Didirikan pada 20 Mei 1908, Budi Utomo menandai pergeseran strategi perjuangan bangsa dari perlawanan fisik lokal yang mudah dipecah belah menjadi pergerakan modern yang terorganisasi melalui pendidikan dan penguatan martabat bangsa. Opsi B, C, D, dan E tidak sesuai fakta sejarah tahun 1908.",
+    "solving_steps": null
+  },
+  {
+    "code": "TWK-004",
+    "exam_type": "SKD",
+    "category": "TWK",
+    "subtopic": "Nasionalisme",
+    "difficulty": "hots",
+    "question_text": "Ketimpangan literasi digital antara wilayah perkotaan dan daerah tertinggal, terdepan, dan terluar (3T) dapat memicu kesenjangan pembangunan nasional. Sebagai sivitas akademika ASN di Kalimantan Timur, kontribusi nyata yang mencerminkan nasionalisme inklusif adalah...",
+    "options": {
+      "A": "Memusatkan seluruh pelatihan teknologi informasi hanya bagi mahasiswa berprestasi di pusat kota agar cepat bersaing secara global.",
+      "B": "Mendorong program pengabdian masyarakat berbasis transfer teknologi tepat guna dan pendampingan literasi digital bagi sekolah atau komunitas di wilayah penyangga dan pedalaman.",
+      "C": "Menunggu alokasi anggaran khusus dari pemerintah pusat sebelum menyusun modul pelatihan berbasis komunitas.",
+      "D": "Menyampaikan kritik tajam di media sosial mengenai lambatnya pembangunan infrastruktur telekomunikasi nasional.",
+      "E": "Membatasi akses laboratorium hanya untuk kegiatan internal yang menghasilkan pendapatan PNBP tinggi."
+    },
+    "answer_key": "B",
+    "option_scores": null,
+    "rationale": "Nasionalisme yang berkeadilan sosial (Sila ke-5 Pancasila) diwujudkan dengan menjembatani kesenjangan antardaerah melalui peran Tri Dharma perguruan tinggi, yakni pengabdian kepada masyarakat secara konkret. Opsi A dan E eksklusif, sedangkan C dan D pasif/tidak solutif.",
+    "solving_steps": null
+  },
+  {
+    "code": "TWK-005",
+    "exam_type": "SKD",
+    "category": "TWK",
+    "subtopic": "Nasionalisme",
+    "difficulty": "medium",
+    "question_text": "Konsep Wawasan Nusantara memandang wilayah Indonesia beserta segenap isinya sebagai satu kesatuan politik, ekonomi, sosial budaya, serta pertahanan dan keamanan. Dalam penyelenggaraan layanan pendidikan tinggi vokasi negeri, implikasi dari kesatuan sosial budaya adalah...",
+    "options": {
+      "A": "Menyeragamkan seluruh adat dan bahasa daerah mahasiswa di lingkungan kampus menjadi satu budaya tunggal.",
+      "B": "Mengutamakan penerimaan calon mahasiswa dari daerah asal kampus agar tradisi lokal tidak tergerus.",
+      "C": "Menjamin akses layanan akademik dan fasilitas laboratorium yang setara serta menghormati keragaman latar belakang mahasiswa dari seluruh penjuru Nusantara.",
+      "D": "Membentuk kelompok praktikum berdasarkan kesamaan suku atau daerah asal agar komunikasi lebih lancar.",
+      "E": "Menghapuskan kegiatan kemahasiswaan berbasis seni daerah karena dianggap menghambat modernisasi."
+    },
+    "answer_key": "C",
+    "option_scores": null,
+    "rationale": "Wawasan Nusantara dalam aspek sosial budaya menegaskan bahwa masyarakat Indonesia adalah satu bangsa yang majemuk namun memiliki kesetaraan hak dan kewajiban. Layanan yang non-diskriminatif dan menghargai keberagaman (Opsi C) mencerminkan asas tersebut, sedangkan segregasi (D) maupun penyeragaman paksa (A, E) bertentangan dengan Bhinneka Tunggal Ika.",
+    "solving_steps": null
+  },
+  {
+    "code": "TWK-006",
+    "exam_type": "SKD",
+    "category": "TWK",
+    "subtopic": "Nasionalisme",
+    "difficulty": "hots",
+    "question_text": "Menjelang hari besar nasional, di lingkungan kerja muncul perdebatan mengenai produk dalam negeri untuk pengadaan perangkat jaringan yang harganya sedikit lebih mahal dengan spesifikasi setara dibandingkan produk impor. Tindakan yang paling mencerminkan nasionalisme dalam tata kelola pemerintahan yang baik adalah...",
+    "options": {
+      "A": "Tetap memilih produk impor secara diam-diam tanpa memperhatikan ketentuan Tingkat Komponen Dalam Negeri (TKDN).",
+      "B": "Mengutamakan produk dalam negeri yang memenuhi standar teknis dan sertifikasi TKDN sesuai regulasi pengadaan barang/jasa pemerintah guna memperkuat industri nasional.",
+      "C": "Membeli produk rakitan tanpa dokumen resmi dari kenalan agar anggaran terserap lebih cepat.",
+      "D": "Menunda seluruh pengadaan perangkat laboratorium hingga harga produk lokal turun di bawah harga pasar internasional.",
+      "E": "Membagi paket pengadaan menjadi pembelian kecil-kecil agar terhindar dari kewajiban verifikasi TKDN."
+    },
+    "answer_key": "B",
+    "option_scores": null,
+    "rationale": "Kebijakan Peningkatan Penggunaan Produk Dalam Negeri (P3DN) dan pemenuhan TKDN merupakan wujud nyata nasionalisme ekonomi yang sah secara hukum. Opsi A dan E melanggar aturan pengadaan, C melanggar akuntabilitas, dan D menghambat layanan publik.",
+    "solving_steps": null
+  },
+  {
+    "code": "TWK-007",
+    "exam_type": "SKD",
+    "category": "TWK",
+    "subtopic": "Nasionalisme",
+    "difficulty": "medium",
+    "question_text": "Peristiwa Rengasdengklok pada 16 Agustus 1945 memberikan pelajaran penting tentang karakter kebangsaan antara golongan muda dan golongan tua. Nilai utama yang paling relevan bagi ASN masa kini dari peristiwa tersebut adalah...",
+    "options": {
+      "A": "Keberanian memaksakan kehendak tanpa musyawarah apabila merasa paling benar.",
+      "B": "Kesediaan mengesampingkan ego generasi dan perbedaan strategi demi satu tujuan besar, yaitu kepentingan serta kedaulatan bangsa.",
+      "C": "Penolakan total terhadap segala bentuk diplomasi dengan pihak eksternal.",
+      "D": "Kewajiban menunda keputusan strategis hingga seluruh kelompok mencapai suara bulat tanpa kompromi.",
+      "E": "Dominasi peran pemuda dalam mengambil alih seluruh struktur birokrasi secara sepihak."
+    },
+    "answer_key": "B",
+    "option_scores": null,
+    "rationale": "Meskipun sempat terjadi perbedaan pandangan mengenai waktu dan cara proklamasi, baik golongan muda maupun Soekarno-Hatta akhirnya bermufakat demi kemerdekaan Indonesia pada 17 Agustus 1945. Nilai kuncinya adalah sinergi lintas generasi dan mengutamakan kepentingan bangsa di atas ego kelompok.",
+    "solving_steps": null
+  },
+  {
+    "code": "TWK-008",
+    "exam_type": "SKD",
+    "category": "TWK",
+    "subtopic": "Integritas",
+    "difficulty": "hots",
+    "question_text": "Seorang rekan kerja meminta Anda menandatangani berita acara serah terima pekerjaan pemeliharaan 40 unit komputer laboratorium meskipun baru 25 unit yang selesai diperiksa, dengan alasan akhir tahun anggaran sudah dekat dan sisanya pasti dibereskan minggu depan. Sikap berintegritas yang harus Anda ambil adalah...",
+    "options": {
+      "A": "Menandatangani berita acara tersebut dengan catatan lisan agar pencairan anggaran rekanan tidak terhambat.",
+      "B": "Menolak menandatangani berita acara sebelum seluruh unit diverifikasi selesai dan berfungsi sesuai spesifikasi kontrak, serta melaporkan kondisi riil kepada atasan.",
+      "C": "Meminta rekan kerja lain yang menandatangani agar Anda tidak menanggung risiko administratif di kemudian hari.",
+      "D": "Menandatangani berita acara setelah rekanan menyerahkan jaminan uang tunai sementara di laboratorium.",
+      "E": "Mengabaikan permintaan tersebut dan mengambil cuti mendadak hingga proses pencairan anggaran selesai."
+    },
+    "answer_key": "B",
+    "option_scores": null,
+    "rationale": "Integritas menuntut kesesuaian antara fakta lapangan, dokumen resmi, dan kejujuran moral. Menandatangani BAST fiktif atau belum tuntas merupakan pelanggaran hukum administrasi dan potensi tindak pidana korupsi (kerugian negara). Opsi A, C, D, dan E mencerminkan kompromi terhadap kecurangan atau penghindaran tanggung jawab.",
+    "solving_steps": null
+  },
+  {
+    "code": "TWK-009",
+    "exam_type": "SKD",
+    "category": "TWK",
+    "subtopic": "Integritas",
+    "difficulty": "hots",
+    "question_text": "Setelah proses pengadaan perangkat server laboratorium selesai secara transparan dan sesuai prosedur, vendor mengirimkan dua buah bingkisan elektronik bernilai jutaan rupiah ke ruang kerja Anda sebagai ucapan terima kasih. Berdasarkan prinsip integritas dan pengendalian gratifikasi ASN, tindakan yang tepat adalah...",
+    "options": {
+      "A": "Menerima bingkisan tersebut lalu membagikannya secara merata kepada seluruh teknisi laboratorium.",
+      "B": "Menolak secara santun sejak awal dan apabila barang sudah terlanjur ditinggalkan atau dikirim tanpa persetujuan, segera melaporkannya kepada Unit Pengendalian Gratifikasi (UPG) atau KPK sesuai ketentuan.",
+      "C": "Menyimpan bingkisan tersebut di gudang laboratorium sebagai inventaris cadangan tanpa mencatatnya di daftar BMN.",
+      "D": "Menerimanya karena proses lelang sudah selesai sehingga tidak lagi memengaruhi keputusan pengadaan.",
+      "E": "Menjual barang tersebut dan memasukkan uangnya ke kas sosial pegawai laboratorium."
+    },
+    "answer_key": "B",
+    "option_scores": null,
+    "rationale": "Menurut UU No. 20 Tahun 2001 tentang Pemberantasan Tipikor, pemberian yang berhubungan dengan jabatan dan berlawanan dengan kewajiban ASN merupakan gratifikasi yang wajib ditolak atau dilaporkan ke KPK/UPG dalam batas waktu 30 hari kerja. Alasan 'sudah selesai lelang' atau 'untuk kas sosial' tetap tidak membenarkan penerimaan gratifikasi.",
+    "solving_steps": null
+  },
+  {
+    "code": "TWK-010",
+    "exam_type": "SKD",
+    "category": "TWK",
+    "subtopic": "Integritas",
+    "difficulty": "medium",
+    "question_text": "Komitmen antikorupsi dalam nilai dasar integritas memiliki sembilan nilai utama menurut KPK. Manakah pasangan nilai yang termasuk dalam kategori nilai inti (core) integritas?",
+    "options": {
+      "A": "Jujur, disiplin, dan tanggung jawab",
+      "B": "Sederhana, kompetitif, dan pragmatis",
+      "C": "Berani, eksklusif, dan patuh buta",
+      "D": "Mandiri, otoriter, dan hemat",
+      "E": "Peduli, fleksibel terhadap aturan, dan kerja keras"
+    },
+    "answer_key": "A",
+    "option_scores": null,
+    "rationale": "Sembilan nilai antikorupsi KPK terdiri atas nilai inti (Jujur, Disiplin, Tanggung Jawab), nilai sikap (Adil, Berani, Peduli), dan nilai etos kerja (Kerja Keras, Sederhana, Mandiri). Opsi B, C, D, dan E memuat sifat yang tidak termasuk nilai antikorupsi seperti pragmatis, eksklusif, otoriter, atau fleksibel terhadap aturan.",
+    "solving_steps": null
+  },
+  {
+    "code": "TWK-011",
+    "exam_type": "SKD",
+    "category": "TWK",
+    "subtopic": "Integritas",
+    "difficulty": "hots",
+    "question_text": "Saat melakukan audit internal log penggunaan laboratorium komputer, Anda menemukan bahwa seorang senior menggunakan server kampus di luar jam kerja untuk aktivitas penambangan aset kripto pribadi yang menghabiskan daya listrik institusi. Tindakan berintegritas yang paling tepat adalah...",
+    "options": {
+      "A": "Mendiamkannya karena pelaku adalah pegawai senior yang berjasa merintis laboratorium.",
+      "B": "Mengumpulkan bukti log sistem secara objektif, menegur secara profesional sesuai kewenangan, serta melaporkan temuan kepada pimpinan unit pengelola laboratorium untuk penindakan sesuai kode etik dan aturan BMN.",
+      "C": "Mematikan server secara sepihak dan menyebarkan tangkapan layar pelanggaran tersebut ke grup percakapan mahasiswa.",
+      "D": "Meminta bagian keuntungan hasil aktivitas tersebut untuk biaya operasional alat tulis laboratorium.",
+      "E": "Menghapus catatan log agar tidak menjadi temuan auditor eksternal di akhir tahun."
+    },
+    "answer_key": "B",
+    "option_scores": null,
+    "rationale": "Integritas dan keberanian moral menuntut penegakan aturan tanpa pandang bulu terhadap penyalahgunaan aset negara (BMN/listrik institusi) melalui prosedur pelaporan resmi berbasis bukti objektif. Menutupi (A, E), mempermalukan di ruang publik mahasiswa (C), atau meminta bagian (D) adalah pelanggaran etik dan hukum.",
+    "solving_steps": null
+  },
+  {
+    "code": "TWK-012",
+    "exam_type": "SKD",
+    "category": "TWK",
+    "subtopic": "Integritas",
+    "difficulty": "medium",
+    "question_text": "Seorang pegawai laboratorium tidak pernah menunda pencatatan pemakaian bahan habis pakai dan selalu memeriksa ulang kelengkapan data sebelum disahkan meskipun tidak diawasi langsung oleh kepala laboratorium. Sikap tersebut menunjukkan dimensi integritas berupa...",
+    "options": {
+      "A": "Kepatuhan semu akibat takut sanksi administratif.",
+      "B": "Konsistensi antara nilai kejujuran, akuntabilitas, dan tindakan nyata dalam kesendirian maupun pengawasan.",
+      "C": "Keinginan memperoleh tunjangan kinerja lebih tinggi melalui pencitraan.",
+      "D": "Kecenderungan perfeksionis yang memperlambat birokrasi pelaporan.",
+      "E": "Ketergantungan penuh pada prosedur tertulis tanpa inisiatif pribadi."
+    },
+    "answer_key": "B",
+    "option_scores": null,
+    "rationale": "Hakikat integritas adalah keteguhan memegang prinsip moral dan etika profesi secara konsisten, baik ketika diawasi maupun saat bekerja mandiri, sehingga terwujud akuntabilitas yang jujur.",
+    "solving_steps": null
+  },
+  {
+    "code": "TWK-013",
+    "exam_type": "SKD",
+    "category": "TWK",
+    "subtopic": "Integritas",
+    "difficulty": "hots",
+    "question_text": "Dalam uji sertifikasi kompetensi mahasiswa di laboratorium, seorang peserta yang merupakan kerabat dekat pimpinan meminta Anda membocorkan skenario konfigurasi jaringan yang akan diujikan agar peluang lulusnya lebih besar. Prinsip integritas yang harus ditegakkan dalam situasi benturan kepentingan tersebut adalah...",
+    "options": {
+      "A": "Memberikan kisi-kisi lengkap hanya kepada kerabat tersebut secara tertutup.",
+      "B": "Menolak permintaan tersebut dengan tegas dan menjaga kerahasiaan soal uji kompetensi demi prinsip keadilan serta objektivitas penilaian.",
+      "C": "Memberikan soal latihan yang hampir identik dengan soal ujian agar tetap terlihat membantu pimpinan.",
+      "D": "Melaporkan peserta tersebut langsung ke kepolisian tanpa klarifikasi.",
+      "E": "Mengizinkan peserta tersebut mengikuti uji kompetensi terlebih dahulu agar dapat mengamati polanya."
+    },
+    "answer_key": "B",
+    "option_scores": null,
+    "rationale": "Menjaga kerahasiaan instrumen evaluasi dan menolak nepotisme/benturan kepentingan adalah inti integritas dan keadilan. Opsi A, C, dan E mencederai objektivitas ujian, sedangkan D berlebihan karena belum terjadi tindak pidana yang memerlukan pelaporan kepolisian.",
+    "solving_steps": null
+  },
+  {
+    "code": "TWK-014",
+    "exam_type": "SKD",
+    "category": "TWK",
+    "subtopic": "Integritas",
+    "difficulty": "medium",
+    "question_text": "Pengisian Laporan Harta Kekayaan Penyelenggara Negara (LHKPN) atau Laporan Harta Kekayaan Aparatur Sipil Negara (LHKASN) secara jujur dan tepat waktu merupakan instrumen tata kelola yang bertujuan untuk...",
+    "options": {
+      "A": "Membatasi hak ASN untuk memiliki tabungan dan investasi pribadi yang sah.",
+      "B": "Menumbuhkan budaya transparansi, akuntabilitas, serta pencegahan dini terhadap potensi konflik kepentingan dan penyalahgunaan wewenang.",
+      "C": "Mempublikasikan seluruh data rekening pribadi ASN agar dapat diakses bebas oleh pihak swasta.",
+      "D": "Menilai kelayakan pemberian bantuan sosial bagi pegawai berpenghasilan rendah.",
+      "E": "Menggantikan kewajiban pelaporan pajak penghasilan tahunan pegawai negeri."
+    },
+    "answer_key": "B",
+    "option_scores": null,
+    "rationale": "Pelaporan harta kekayaan ASN merupakan mekanisme transparansi dan pengawasan preventif guna memastikan kesesuaian profil kekayaan dengan penghasilan yang sah serta mencegah tindak pidana korupsi.",
+    "solving_steps": null
+  },
+  {
+    "code": "TWK-015",
+    "exam_type": "SKD",
+    "category": "TWK",
+    "subtopic": "Bela Negara",
+    "difficulty": "hots",
+    "question_text": "Serangan siber berupa ransomware dan kebocoran data akademik pada server perguruan tinggi negeri merupakan ancaman non-militer nyata terhadap ketahanan nasional di bidang informasi. Peran bela negara yang paling relevan dijalankan oleh seorang PLP di laboratorium komputer adalah...",
+    "options": {
+      "A": "Menunggu tim keamanan siber kementerian turun tangan sebelum melakukan pembaruan sistem keamanan server lokal.",
+      "B": "Menerapkan tata kelola keamanan jaringan, pembaruan patch sistem, pencadangan berkala (backup), serta edukasi kesadaran siber bagi pengguna laboratorium.",
+      "C": "Memutuskan seluruh koneksi internet kampus secara permanen selama masa perkuliahan berlangsung.",
+      "D": "Menyimpan seluruh kata sandi administrator dalam satu berkas teks di komputer bersama agar mudah diakses teknisi.",
+      "E": "Menyerahkan sepenuhnya pengelolaan firewall laboratorium kepada mahasiswa tingkat akhir tanpa pengawasan."
+    },
+    "answer_key": "B",
+    "option_scores": null,
+    "rationale": "Bela negara bagi ASN non-militer diwujudkan sesuai profesi masing-masing (UU No. 23 Tahun 2019 tentang Pengelolaan Sumber Daya Nasional untuk Pertahanan Negara). Di lingkungan TI, menjaga kedaulatan dan ketahanan sistem informasi melalui pengamanan proaktif (B) adalah bentuk bela negara yang tepat.",
+    "solving_steps": null
+  },
+  {
+    "code": "TWK-016",
+    "exam_type": "SKD",
+    "category": "TWK",
+    "subtopic": "Bela Negara",
+    "difficulty": "medium",
+    "question_text": "Pasal 27 Ayat (3) UUD NRI Tahun 1945 menegaskan bahwa setiap warga negara berhak dan wajib ikut serta dalam upaya pembelaan negara. Di antara nilai dasar bela negara berikut, yang secara langsung menekankan kesiapan menjaga keselamatan bangsa sekaligus kesehatan fisik dan mental dalam bekerja adalah...",
+    "options": {
+      "A": "Kemampuan awal bela negara",
+      "B": "Rela berkorban untuk bangsa dan negara",
+      "C": "Sadar berbangsa dan bernegara",
+      "D": "Cinta tanah air",
+      "E": "Setia pada Pancasila sebagai ideologi negara"
+    },
+    "answer_key": "A",
+    "option_scores": null,
+    "rationale": "Lima nilai dasar bela negara meliputi: (1) Cinta tanah air, (2) Sadar berbangsa dan bernegara, (3) Setia pada Pancasila sebagai ideologi negara, (4) Rela berkorban untuk bangsa dan negara, dan (5) Kemampuan awal bela negara (yang mencakup kesiapsiagaan psikis dan fisik, kesehatan jasmani/rohani, serta keterampilan tanggap darurat/K3).",
+    "solving_steps": null
+  },
+  {
+    "code": "TWK-017",
+    "exam_type": "SKD",
+    "category": "TWK",
+    "subtopic": "Bela Negara",
+    "difficulty": "hots",
+    "question_text": "Beredarnya disinformasi terkait kebijakan seleksi CPNS dan isu perpecahan berbasis SARA di grup komunikasi alumni berpotensi melemahkan kepercayaan publik terhadap institusi negara. Implementasi nilai kesadaran berbangsa dan bernegara yang tepat adalah...",
+    "options": {
+      "A": "Meneruskan pesan tersebut dengan tambahan keterangan 'belum tentu benar' agar anggota lain menilai sendiri.",
+      "B": "Memverifikasi kebenaran informasi melalui kanal resmi instansi, tidak ikut menyebarkan hoaks, dan meluruskan informasi secara santun berbasis fakta.",
+      "C": "Langsung memblokir seluruh anggota grup yang pernah membagikan informasi tidak resmi tanpa penjelasan.",
+      "D": "Mendiamkan penyebaran kabar bohong tersebut karena bukan menjadi tugas pokok pengelola laboratorium.",
+      "E": "Membuat akun anonim untuk membantah isu tersebut menggunakan bahasa emosional."
+    },
+    "answer_key": "B",
+    "option_scores": null,
+    "rationale": "Kesadaran berbangsa dan bernegara di ruang digital menuntut literasi informasi, tanggung jawab menjaga kohesi sosial, serta penyampaian klarifikasi berbasis data resmi pemerintah secara beretika. Opsi A justru memperluas disinformasi, sedangkan D bersikap apatis.",
+    "solving_steps": null
+  },
+  {
+    "code": "TWK-018",
+    "exam_type": "SKD",
+    "category": "TWK",
+    "subtopic": "Bela Negara",
+    "difficulty": "hots",
+    "question_text": "Ketika terjadi bencana banjir di wilayah sekitar kampus yang menyebabkan pemukiman warga tergenang dan aktivitas akademik terganggu, wujud nilai 'rela berkorban untuk bangsa dan negara' bagi ASN di politeknik adalah...",
+    "options": {
+      "A": "Hanya menunggu instruksi tertulis dari kementerian pusat sebelum membantu mengamankan aset laboratorium.",
+      "B": "Sigap mengamankan peralatan laboratorium vital dari risiko kerusakan sekaligus berpartisipasi aktif dalam tim relawan atau dukungan teknis posko tanggap darurat kampus sesuai kapasitas.",
+      "C": "Mengajukan tuntutan pembayaran lembur khusus terlebih dahulu sebelum bersedia memeriksa kondisi ruang server saat darurat.",
+      "D": "Membuka seluruh laboratorium tanpa pengawasan bagi pengungsi tanpa koordinasi dengan tim K3 dan pimpinan.",
+      "E": "Menyampaikan laporan bahwa seluruh kegiatan harus dihentikan total selama satu semester."
+    },
+    "answer_key": "B",
+    "option_scores": null,
+    "rationale": "Rela berkorban berarti mendahulukan keselamatan bersama, aset publik, dan kepentingan masyarakat di atas kenyamanan pribadi, tetap dilakukan secara terkoordinasi serta memperhatikan prosedur keselamatan kerja (K3).",
+    "solving_steps": null
+  },
+  {
+    "code": "TWK-019",
+    "exam_type": "SKD",
+    "category": "TWK",
+    "subtopic": "Bela Negara",
+    "difficulty": "medium",
+    "question_text": "Dalam sistem pertahanan dan keamanan rakyat semesta (Sishankamrata) menurut Pasal 30 Ayat (2) UUD NRI Tahun 1945, kedudukan komponen masyarakat sipil termasuk ASN adalah sebagai...",
+    "options": {
+      "A": "Kekuatan utama pertahanan bersenjata menggantikan peran TNI di wilayah perbatasan.",
+      "B": "Kekuatan utama penegakan hukum dan keamanan ketertiban masyarakat di tingkat daerah.",
+      "C": "Kekuatan pendukung bersama komponen cadangan dalam mendukung kekuatan utama TNI dan Polri.",
+      "D": "Satuan pengawas independen yang tidak terikat komando negara dalam situasi darurat.",
+      "E": "Lembaga pengelola anggaran pertahanan di tingkat perguruan tinggi."
+    },
+    "answer_key": "C",
+    "option_scores": null,
+    "rationale": "Pasal 30 Ayat (2) UUD NRI Tahun 1945 menyatakan bahwa usaha pertahanan dan keamanan negara dilaksanakan melalui sistem pertahanan dan keamanan rakyat semesta oleh TNI dan Polri sebagai kekuatan utama, dan rakyat sebagai kekuatan pendukung.",
+    "solving_steps": null
+  },
+  {
+    "code": "TWK-020",
+    "exam_type": "SKD",
+    "category": "TWK",
+    "subtopic": "Bela Negara",
+    "difficulty": "hots",
+    "question_text": "Ketergantungan penuh perguruan tinggi Indonesia terhadap layanan cloud asing untuk menyimpan data riset strategis nasional berpotensi menimbulkan risiko kedaulatan data. Langkah bela negara yang paling konstruktif dari perspektif pengelola infrastruktur TI kampus adalah...",
+    "options": {
+      "A": "Memindahkan data sensitif dan hasil riset strategis ke infrastruktur cloud lokal atau server internal perguruan tinggi yang memenuhi standar keamanan dan klasifikasi data nasional.",
+      "B": "Menghapus seluruh data riset yang telah selesai agar tidak dicuri pihak luar.",
+      "C": "Mencetak seluruh basis data ke dalam arsip kertas dan menghentikan penggunaan komputasi awan.",
+      "D": "Mengunggah seluruh data riset secara terbuka ke repositori publik agar tidak memiliki nilai rahasia.",
+      "E": "Menggunakan penyedia layanan gratis tanpa kontrak kerahasiaan selama kapasitasnya mencukupi."
+    },
+    "answer_key": "A",
+    "option_scores": null,
+    "rationale": "Menjaga kedaulatan dan keamanan data strategis riset nasional melalui pengelolaan infrastruktur lokal/on-premise atau cloud dalam negeri yang tersertifikasi keamanan mencerminkan bela negara di era transformasi digital sesuai prinsip pelindungan data dan ketahanan nasional.",
+    "solving_steps": null
+  },
+  {
+    "code": "TWK-021",
+    "exam_type": "SKD",
+    "category": "TWK",
+    "subtopic": "Bela Negara",
+    "difficulty": "medium",
+    "question_text": "Salah satu bentuk ancaman non-militer di lingkungan akademik yang dapat merusak daya saing sumber daya manusia Indonesia adalah rendahnya etos kerja, plagiarisme riset, dan budaya instan. Upaya bela negara untuk menangkal ancaman tersebut di laboratorium pendidikan tinggi adalah...",
+    "options": {
+      "A": "Menerapkan standar integritas akademik, pengujian terukur, dan pendampingan ketelitian eksperimen mahasiswa secara konsisten.",
+      "B": "Meluluskan seluruh laporan praktikum mahasiswa agar rasio kelulusan mata kuliah terlihat tinggi.",
+      "C": "Mengizinkan mahasiswa menyalin laporan praktikum angkatan sebelumnya untuk menghemat waktu asisten.",
+      "D": "Mengurangi jam praktik laboratorium dan menggantinya seluruhnya dengan tugas membaca ringkasan.",
+      "E": "Memberikan nilai maksimal kepada mahasiswa yang aktif di organisasi meskipun tidak mengikuti praktikum."
+    },
+    "answer_key": "A",
+    "option_scores": null,
+    "rationale": "Kualitas SDM unggul merupakan fondasi ketahanan nasional. Membudayakan disiplin ilmiah, keaslian karya, dan ketelitian uji laboratorium secara konsisten memperkuat daya saing bangsa dan menangkal degradasi etos akademik.",
+    "solving_steps": null
+  },
+  {
+    "code": "TWK-022",
+    "exam_type": "SKD",
+    "category": "TWK",
+    "subtopic": "Empat Konsensus Kebangsaan",
+    "difficulty": "hots",
+    "question_text": "Dalam penyusunan tata tertib penggunaan laboratorium terpadu di sebuah politeknik negeri, muncul usulan agar jadwal praktikum pada hari Jumat dan hari raya keagamaan tertentu diatur sedemikian rupa sehingga mahasiswa dari semua latar belakang agama tetap dapat menjalankan ibadah tanpa kehilangan hak belajar. Kebijakan tersebut mencerminkan pengamalan Pancasila terutama sila ke-...",
+    "options": {
+      "A": "Sila Pertama dan Sila Kelima karena menjamin kebebasan beribadah sekaligus keadilan akses pendidikan bagi semua mahasiswa.",
+      "B": "Sila Kedua saja karena hanya mengatur sopan santun antarindividu.",
+      "C": "Sila Ketiga saja karena bertujuan menyeragamkan jadwal kegiatan kampus.",
+      "D": "Sila Keempat saja karena merupakan hasil pemungutan suara mayoritas.",
+      "E": "Sila Kelima saja tanpa keterkaitan dengan nilai ketuhanan."
+    },
+    "answer_key": "A",
+    "option_scores": null,
+    "rationale": "Pancasila merupakan satu kesatuan nilai yang saling menjiwai. Menghormati pelaksanaan ibadah seluruh pemeluk agama adalah wujud Sila ke-1 (Ketuhanan Yang Maha Esa), sedangkan memastikan tidak ada mahasiswa yang kehilangan hak layanan praktikum merupakan wujud Sila ke-5 (Keadilan Sosial).",
+    "solving_steps": null
+  },
+  {
+    "code": "TWK-023",
+    "exam_type": "SKD",
+    "category": "TWK",
+    "subtopic": "Empat Konsensus Kebangsaan",
+    "difficulty": "medium",
+    "question_text": "Berdasarkan ketentuan UUD NRI Tahun 1945 setelah amandemen, lembaga negara yang berwenang menguji undang-undang terhadap Undang-Undang Dasar serta memutus sengketa kewenangan lembaga negara yang kewenangannya diberikan oleh UUD adalah...",
+    "options": {
+      "A": "Mahkamah Agung",
+      "B": "Mahkamah Konstitusi",
+      "C": "Komisi Yudisial",
+      "D": "Majelis Permusyawaratan Rakyat",
+      "E": "Dewan Perwakilan Daerah"
+    },
+    "answer_key": "B",
+    "option_scores": null,
+    "rationale": "Pasal 24C Ayat (1) UUD NRI Tahun 1945 menetapkan bahwa Mahkamah Konstitusi berwenang mengadili pada tingkat pertama dan terakhir yang putusannya bersifat final untuk menguji undang-undang terhadap UUD, memutus sengketa kewenangan lembaga negara yang kewenangannya diberikan oleh UUD, memutus pembubaran partai politik, dan memutus perselisihan hasil pemilu. Mahkamah Agung menguji peraturan perundang-undangan di bawah undang-undang terhadap undang-undang.",
+    "solving_steps": null
+  },
+  {
+    "code": "TWK-024",
+    "exam_type": "SKD",
+    "category": "TWK",
+    "subtopic": "Empat Konsensus Kebangsaan",
+    "difficulty": "hots",
+    "question_text": "Pasal 31 Ayat (3) UUD NRI Tahun 1945 mengamanatkan pemerintah mengusahakan dan menyelenggarakan satu sistem pendidikan nasional yang meningkatkan keimanan dan ketakwaan serta akhlak mulia dalam rangka mencerdaskan kehidupan bangsa. Dalam konteks politeknik vokasi, keseimbangan antara keterampilan teknis dan akhlak mulia diwujudkan melalui...",
+    "options": {
+      "A": "Penilaian mahasiswa yang hanya berfokus pada kecepatan merakit perangkat tanpa memperhatikan etika keselamatan kerja dan kejujuran data.",
+      "B": "Integrasi kompetensi keahlian industri dengan budaya kerja berintegritas, disiplin K3, kolaborasi, dan kepedulian sosial dalam setiap praktikum.",
+      "C": "Penghapusan mata kuliah pengembangan karakter agar seluruh SKS diisi pemrograman tingkat lanjut.",
+      "D": "Pemberian sanksi DO langsung bagi mahasiswa yang melakukan kesalahan teknis pertama kali di laboratorium.",
+      "E": "Pembatasan akses riset hanya bagi dosen tanpa melibatkan mahasiswa vokasi."
+    },
+    "answer_key": "B",
+    "option_scores": null,
+    "rationale": "Amanat Pasal 31 Ayat (3) menuntut pendidikan tidak hanya mencetak tenaga terampil secara kognitif/psikomotorik, tetapi juga berakhlak mulia dan berintegritas. Pendidikan vokasi yang memadukan keahlian industri dengan etika profesi dan keselamatan kerja mencerminkan amanat konstitusi tersebut.",
+    "solving_steps": null
+  },
+  {
+    "code": "TWK-025",
+    "exam_type": "SKD",
+    "category": "TWK",
+    "subtopic": "Empat Konsensus Kebangsaan",
+    "difficulty": "medium",
+    "question_text": "Prinsip Negara Kesatuan Republik Indonesia yang ditegaskan dalam Pasal 1 Ayat (1) dan Pasal 37 Ayat (5) UUD NRI Tahun 1945 mengandung makna hukum tata negara bahwa...",
+    "options": {
+      "A": "Bentuk Negara Kesatuan Republik Indonesia dapat diubah menjadi negara serikat melalui referendum daerah.",
+      "B": "Khusus mengenai bentuk Negara Kesatuan Republik Indonesia tidak dapat dilakukan perubahan melalui prosedur amandemen UUD.",
+      "C": "Pemerintah daerah memiliki kedaulatan penuh untuk menjalin perjanjian pertahanan militer dengan negara lain.",
+      "D": "Otonomi daerah menghapus kewenangan pemerintah pusat dalam urusan pendidikan tinggi dan pertahanan.",
+      "E": "Presiden dapat membubarkan bentuk negara kesatuan apabila disetujui oleh DPR."
+    },
+    "answer_key": "B",
+    "option_scores": null,
+    "rationale": "Pasal 37 Ayat (5) UUD NRI Tahun 1945 secara tegas menyatakan: 'Khusus mengenai bentuk Negara Kesatuan Republik Indonesia tidak dapat dilakukan perubahan.' Ini menjadi batas materiil perubahan konstitusi untuk menjaga keutuhan NKRI.",
+    "solving_steps": null
+  },
+  {
+    "code": "TWK-026",
+    "exam_type": "SKD",
+    "category": "TWK",
+    "subtopic": "Empat Konsensus Kebangsaan",
+    "difficulty": "hots",
+    "question_text": "Semboyan 'Bhinneka Tunggal Ika' yang diambil dari Kakawin Sutasoma karya Mpu Tantular memuat makna filosofis mendalam bagi tata kelola lembaga publik di daerah multikultural. Penerapan prinsip tersebut yang paling tepat saat terjadi perbedaan pendapat teknis antarpengelola laboratorium dari latar budaya komunikasi berbeda adalah...",
+    "options": {
+      "A": "Memaksakan gaya komunikasi kelompok mayoritas sebagai standar tunggal perilaku informal di kantor.",
+      "B": "Mengedepankan dialog terbuka berbasis objektivitas teknis, saling menghormati gaya komunikasi masing-masing, dan menyatukan komitmen pada standar mutu layanan bersama.",
+      "C": "Menghindari rapat koordinasi tatap muka agar tidak terjadi gesekan pendapat.",
+      "D": "Membagi pengelolaan laboratorium berdasarkan kesamaan daerah asal pegawai agar lebih harmonis.",
+      "E": "Menyerahkan seluruh keputusan kepada pimpinan tanpa mendengarkan masukan staf teknis."
+    },
+    "answer_key": "B",
+    "option_scores": null,
+    "rationale": "Bhinneka Tunggal Ika mengajarkan kesatuan dalam keberagaman (unity in diversity): perbedaan gaya maupun latar belakang tidak menjadi alasan perpecahan atau segregasi (D), melainkan dikelola melalui dialog saling menghormati demi tujuan bersama yang objektif (B).",
+    "solving_steps": null
+  },
+  {
+    "code": "TWK-027",
+    "exam_type": "SKD",
+    "category": "TWK",
+    "subtopic": "Empat Konsensus Kebangsaan",
+    "difficulty": "medium",
+    "question_text": "Dalam hierarki kedudukan Pancasila sebagai sumber dari segala sumber hukum negara di Indonesia (UU No. 12 Tahun 2011 jo. UU No. 13 Tahun 2022), konsekuensi yuridis terhadap setiap peraturan internal instansi pemerintah adalah...",
+    "options": {
+      "A": "Peraturan teknis laboratorium tidak boleh bertentangan dengan nilai-nilai Pancasila maupun peraturan perundang-undangan yang lebih tinggi.",
+      "B": "Pancasila hanya berlaku pada tingkat undang-undang dan tidak mengikat peraturan operasional tingkat kampus.",
+      "C": "Keputusan kepala unit kerja dapat mengesampingkan undang-undang apabila bersifat mendesak.",
+      "D": "Pedoman operasional ASN cukup merujuk pada kebiasaan setempat tanpa mengacu pada norma hukum nasional.",
+      "E": "Peraturan menteri memiliki kedudukan lebih tinggi daripada Undang-Undang Dasar selama mengatur urusan teknis."
+    },
+    "answer_key": "A",
+    "option_scores": null,
+    "rationale": "Sebagai staatsfundamentalnorm dan sumber dari segala sumber hukum negara, Pancasila menjiwai seluruh hierarki peraturan perundang-undangan hingga aturan operasional/SOP di tingkat unit kerja, sehingga tidak boleh ada regulasi yang bertentangan dengan nilai Pancasila maupun norma hukum di atasnya.",
+    "solving_steps": null
+  },
+  {
+    "code": "TWK-028",
+    "exam_type": "SKD",
+    "category": "TWK",
+    "subtopic": "Empat Konsensus Kebangsaan",
+    "difficulty": "hots",
+    "question_text": "Konsep demokrasi Pancasila dalam Sila Keempat menekankan mekanisme musyawarah untuk mufakat yang dipimpin oleh hikmat kebijaksanaan. Apabila dalam rapat evaluasi tata kelola laboratorium tidak tercapai kata mufakat setelah musyawarah mendalam, langkah konstitusional dan etis selanjutnya adalah...",
+    "options": {
+      "A": "Membatalkan seluruh program kerja laboratorium selama satu tahun anggaran.",
+      "B": "Mengambil keputusan melalui pemungutan suara terbanyak secara jujur dan bertanggung jawab, lalu semua pihak tetap berkomitmen melaksanakan keputusan bersama.",
+      "C": "Membiarkan setiap sub-laboratorium berjalan dengan aturan sendiri-sendiri tanpa keputusan rapat.",
+      "D": "Mengizinkan kelompok yang kalah suara untuk memboikot pelaksanaan hasil rapat.",
+      "E": "Menunda pelaksanaan layanan praktikum mahasiswa hingga seluruh peserta rapat berubah pikiran."
+    },
+    "answer_key": "B",
+    "option_scores": null,
+    "rationale": "Dalam prinsip demokrasi Pancasila, musyawarah mufakat selalu diutamakan terlebih dahulu. Bila mufakat tidak tercapai meski telah diupayakan secara bijaksana, pengambilan keputusan melalui suara terbanyak (voting) diperbolehkan sesuai mekanisme UUD 1945 (mis. Pasal 2 Ayat 3) dan hasilnya wajib dihormati serta dijalankan bersama dengan penuh tanggung jawab.",
+    "solving_steps": null
+  },
+  {
+    "code": "TWK-029",
+    "exam_type": "SKD",
+    "category": "TWK",
+    "subtopic": "Bahasa Indonesia",
+    "difficulty": "medium",
+    "question_text": "Perhatikan kalimat berikut: 'Bagi para seluruh peserta praktikum diwajibkan menyerahkan kartu kendali keselamatan kerja sebelum memasuki ruang server.' Perbaikan paling tepat agar kalimat tersebut menjadi kalimat efektif sesuai kaidah Bahasa Indonesia baku adalah...",
+    "options": {
+      "A": "Para seluruh peserta praktikum diwajibkan menyerahkan kartu kendali keselamatan kerja sebelum memasuki ruang server.",
+      "B": "Bagi semua peserta praktikum diwajibkan menyerahkan kartu kendali keselamatan kerja sebelum memasuki ruang server.",
+      "C": "Seluruh peserta praktikum wajib menyerahkan kartu kendali keselamatan kerja sebelum memasuki ruang server.",
+      "D": "Kepada seluruh peserta praktikum diwajibkan untuk menyerahkan kartu kendali keselamatan kerja sebelum memasuki ruang server.",
+      "E": "Untuk para peserta praktikum diwajibkan menyerahkan kartu kendali keselamatan kerja sebelum masuk ke dalam ruang server."
+    },
+    "answer_key": "C",
+    "option_scores": null,
+    "rationale": "Kalimat awal tidak efektif karena: (1) penggunaan preposisi 'Bagi' di awal kalimat menghilangkan kejelasan subjek; (2) pleonasme/kemubaziran kata jamak ganda 'para seluruh'. Menghapus 'Bagi' dan 'para' serta memakai 'Seluruh peserta praktikum wajib...' menghasilkan struktur S-P-O-K yang ringkas dan efektif.",
+    "solving_steps": null
+  },
+  {
+    "code": "TWK-030",
+    "exam_type": "SKD",
+    "category": "TWK",
+    "subtopic": "Bahasa Indonesia",
+    "difficulty": "medium",
+    "question_text": "Penulisan kata serapan dan unsur gabungan kata yang seluruhnya baku sesuai Ejaan Yang Disempurnakan (EYD) Edisi V adalah...",
+    "options": {
+      "A": "analisis, sistem, risiko, pascapanen, kerja sama",
+      "B": "analisa, sistim, resiko, pasca panen, kerjasama",
+      "C": "analisis, sistem, resiko, pascapanen, kerjasama",
+      "D": "analisa, sistem, risiko, pasca-panen, kerja sama",
+      "E": "analisis, sistim, risiko, pasca panen, kerja sama"
+    },
+    "answer_key": "A",
+    "option_scores": null,
+    "rationale": "Bentuk baku dalam KBBI dan EYD V adalah: analisis (bukan analisa), sistem (bukan sistim), risiko (bukan resiko), pascapanen (unsur terikat 'pasca-' ditulis serangkai dengan bentuk dasar), dan kerja sama (ditulis terpisah karena tidak mendapat imbuhan gabung awal-akhir seperti 'bekerja sama' vs 'kerja sama').",
+    "solving_steps": null
+  },
+  {
+    "code": "TWK-031",
+    "exam_type": "SKD",
+    "category": "TWK",
+    "subtopic": "Bahasa Indonesia",
+    "difficulty": "hots",
+    "question_text": "Bacalah paragraf berikut!\n(1) Transformasi laboratorium pendidikan tinggi vokasi tidak cukup hanya mengganti perangkat keras berkapasitas tinggi. (2) Tanpa pembaruan prosedur operasi standar dan peningkatan kompetensi pranata laboratorium, perangkat mutakhir sering kali hanya beroperasi pada sebagian kecil kapasitasnya. (3) Di samping itu, integrasi keselamatan kerja berbasis digital turut menentukan keberlangsungan layanan praktikum yang aman. (4) Oleh karena itu, modernisasi laboratorium harus berjalan beriringan antara investasi infrastruktur dan penguatan sumber daya manusia pengelolanya.\n\nGagasan utama paragraf tersebut adalah...",
+    "options": {
+      "A": "Penggantian perangkat keras berkapasitas tinggi merupakan syarat tunggal modernisasi laboratorium.",
+      "B": "Keberhasilan modernisasi laboratorium vokasi menuntut keseimbangan antara pembaruan infrastruktur dan penguatan SDM serta tata kelola.",
+      "C": "Perangkat mutakhir di laboratorium vokasi sering rusak akibat kurangnya anggaran pemeliharaan tahunan.",
+      "D": "Keselamatan kerja berbasis digital lebih penting dibandingkan kapasitas perangkat keras laboratorium.",
+      "E": "Pranata laboratorium pendidikan perlu mengganti seluruh prosedur operasi standar setiap semester."
+    },
+    "answer_key": "B",
+    "option_scores": null,
+    "rationale": "Paragraf bersifat induktif dengan kalimat penegas di akhir (kalimat 4) yang merangkum kalimat 1–3: modernisasi laboratorium memerlukan keselarasan antara investasi infrastruktur dan penguatan SDM/tata kelola (SOP dan K3). Opsi A bertentangan dengan kalimat 1, sedangkan C, D, dan E menyimpang dari isi teks.",
+    "solving_steps": null
+  },
+  {
+    "code": "TWK-032",
+    "exam_type": "SKD",
+    "category": "TWK",
+    "subtopic": "Bahasa Indonesia",
+    "difficulty": "medium",
+    "question_text": "Dalam naskah dinas resmi instansi pemerintah, penulisan alamat surat atau rincian yang menggunakan tanda baca dan huruf kapital paling tepat menurut EYD V adalah...",
+    "options": {
+      "A": "Yth. Direktur Politeknik Negeri Samarinda, Jalan Dr. Cipto Mangunkusumo, Samarinda.",
+      "B": "Yth. Direktur Politeknik Negeri Samarinda\nJalan Dr. Cipto Mangunkusumo, Samarinda",
+      "C": "Kepada Yth: Direktur Politeknik Negeri Samarinda\nJln. Dr. Cipto Mangunkusumo, Samarinda.",
+      "D": "Yth. direktur Politeknik Negeri Samarinda\nJalan dr. Cipto Mangunkusumo, Samarinda",
+      "E": "Kepada Yth. Direktur Politeknik Negeri Samarinda,\nJalan Dr. Cipto Mangunkusumo, Samarinda."
+    },
+    "answer_key": "B",
+    "option_scores": null,
+    "rationale": "Dalam tata naskah dinas dan EYD V: (1) singkatan 'Yth.' tidak didahului 'Kepada' dan diakhiri titik (bukan titik dua); (2) nama jabatan yang diikuti nama instansi ditulis dengan huruf kapital awal ('Direktur Politeknik Negeri Samarinda'); (3) kata 'Jalan' tidak disingkat 'Jln.'; (4) gelar dokter pada nama jalan menggunakan 'Dr.' (jika Dokter/Doktor sesuai nama jalan resmi Dr. Cipto Mangunkusumo, kapital di awal singkatan gelar); dan (5) akhir baris alamat surat dinas tidak diakhiri tanda titik.",
+    "solving_steps": null
+  },
+  {
+    "code": "TWK-033",
+    "exam_type": "SKD",
+    "category": "TWK",
+    "subtopic": "Bahasa Indonesia",
+    "difficulty": "hots",
+    "question_text": "Cermati penggunaan konjungsi pada kalimat berikut: 'Server utama laboratorium tetap beroperasi normal, namun demikian beberapa node komputasi cadangan perlu dikalibrasi ulang; oleh karena itu proses pencadangan otomatis dijadwalkan ulang malam ini.' Perbaikan tanda baca dan konjungsi antarklausa yang paling tepat adalah...",
+    "options": {
+      "A": "Server utama laboratorium tetap beroperasi normal; akan tetapi, beberapa node komputasi cadangan perlu dikalibrasi ulang sehingga proses pencadangan otomatis dijadwalkan ulang malam ini.",
+      "B": "Server utama laboratorium tetap beroperasi normal, namun demikian, beberapa node komputasi cadangan perlu dikalibrasi ulang, oleh karena itu proses pencadangan otomatis dijadwalkan ulang malam ini.",
+      "C": "Server utama laboratorium tetap beroperasi normal, tetapi beberapa node komputasi cadangan perlu dikalibrasi ulang; sehingga proses pencadangan otomatis dijadwalkan ulang malam ini.",
+      "D": "Server utama laboratorium tetap beroperasi normal melainkan beberapa node komputasi cadangan perlu dikalibrasi ulang sehingga proses pencadangan otomatis dijadwalkan ulang malam ini.",
+      "E": "Server utama laboratorium tetap beroperasi normal; namun beberapa node komputasi cadangan perlu dikalibrasi ulang, oleh karena itu proses pencadangan otomatis dijadwalkan ulang malam ini."
+    },
+    "answer_key": "A",
+    "option_scores": null,
+    "rationale": "Konjungsi 'namun demikian' tidak baku (yang baku 'akan tetapi' atau 'meskipun demikian' sebagai penghubung antarkalimat, atau 'tetapi' sebagai konjungsi intrakalimat). Pada Opsi A, titik koma memisahkan klausa setara yang diikuti ungkapan penghubung 'akan tetapi,' bertanda koma, lalu konjungsi intrakalimat 'sehingga' digunakan tanpa tanda koma/titik koma sebelumnya. Opsi B salah karena 'namun demikian' tidak baku; C salah karena memakai ';' sebelum 'sehingga'; D salah karena 'melainkan' hanya untuk penyangkalan berpasangan 'bukan... melainkan'; E salah karena 'namun' adalah konjungsi antarkalimat dan 'oleh karena itu' tidak boleh didahului koma.",
+    "solving_steps": null
+  },
+  {
+    "code": "TWK-034",
+    "exam_type": "SKD",
+    "category": "TWK",
+    "subtopic": "Bahasa Indonesia",
+    "difficulty": "medium",
+    "question_text": "Manakah kalimat berikut yang menggunakan kata berimbuhan secara tepat sesuai kaidah morfologi Bahasa Indonesia?",
+    "options": {
+      "A": "Tim teknisi sedang mensurvei kesiapan jaringan sebelum menyosialisasikan jadwal baru.",
+      "B": "Tim teknisi sedang menyurvei kesiapan jaringan sebelum mensosialisasikan jadwal baru.",
+      "C": "Tim teknisi sedang menyurvei kesiapan jaringan sebelum menyosialisasikan jadwal baru.",
+      "D": "Tim teknisi sedang mensurvai kesiapan jaringan sebelum mensosialisasi jadwal baru.",
+      "E": "Tim teknisi sedang mensurvei kesiapan jaringan sebelum mensosialisasi jadwal baru."
+    },
+    "answer_key": "C",
+    "option_scores": null,
+    "rationale": "Menurut kaidah peluluhan fonem K, T, S, P pada pengimbuhan meN-: kata dasar berawal huruf s yang diikuti vokal ('survei' -> s+u, 'sosialisasi' -> s+o) wajib luluh menjadi 'meny-', sehingga bentuk bakunya adalah 'menyurvei' dan 'menyosialisasikan'.",
+    "solving_steps": null
+  },
+  {
+    "code": "TWK-035",
+    "exam_type": "SKD",
+    "category": "TWK",
+    "subtopic": "Bahasa Indonesia",
+    "difficulty": "hots",
+    "question_text": "Perhatikan kalimat berikut: 'Laporan pemeliharaan perangkat laboratorium komputer yang disusun oleh tim teknisi minggu lalu sudah diserahkan kepada Wakil Direktur Bidang Akademik.' Unsur inti (pola kalimat dasar) dari kalimat tersebut adalah...",
+    "options": {
+      "A": "Tim teknisi menyusun laporan.",
+      "B": "Laporan sudah diserahkan.",
+      "C": "Perangkat laboratorium komputer disusun.",
+      "D": "Wakil Direktur menerima laporan.",
+      "E": "Laporan pemeliharaan perangkat diserahkan kepada teknisi."
+    },
+    "answer_key": "B",
+    "option_scores": null,
+    "rationale": "Subjek kalimat adalah frasa panjang 'Laporan pemeliharaan perangkat laboratorium komputer yang disusun oleh tim teknisi minggu lalu' (inti subjek: 'Laporan'), predikatnya 'sudah diserahkan', dan pelengkapnya 'kepada Wakil Direktur Bidang Akademik'. Maka inti kalimatnya adalah 'Laporan sudah diserahkan'.",
+    "solving_steps": null
+  }
+]

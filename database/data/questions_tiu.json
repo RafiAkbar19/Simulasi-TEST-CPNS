@@ -1,0 +1,972 @@
+[
+  {
+    "code": "TIU-001",
+    "exam_type": "SKD",
+    "category": "TIU",
+    "subtopic": "Penalaran Verbal - Analogi",
+    "difficulty": "medium",
+    "question_text": "OSILOSKOP : GELOMBANG = ...\nPasangan kata yang memiliki hubungan analogi paling sejajar dengan pasangan kata di atas adalah...",
+    "options": {
+      "A": "TERMOSKOP : SUHU",
+      "B": "ANEMOMETER : ANGIN",
+      "C": "KALORIMETER : PANAS",
+      "D": "SPEKTROMETER : CAHAYA",
+      "E": "MIKROMETER : KETEBALAN"
+    },
+    "answer_key": "B",
+    "option_scores": null,
+    "rationale": "Hubungan fungsional pada 'OSILOSKOP : GELOMBANG' adalah instrumen laboratorium yang digunakan untuk mengamati/mengukur karakteristik suatu fenomena fisis (gelombang). Padanan paling sejajar adalah 'ANEMOMETER : ANGIN', yakni instrumen pengukur kecepatan/karakteristik angin sebagai fenomena fisis. Termoskop hanya mendeteksi perubahan tanpa skala numerik; mikrometer mengukur besaran dimensi (ketebalan), bukan fenomena dinamis.",
+    "solving_steps": [
+      "Identifikasi hubungan kata di ruas kiri: OSILOSKOP adalah instrumen laboratorium untuk mengamati dan mengukur GELOMBANG (fenomena fisis).",
+      "Uji kalimat penghubung yang konsisten: '[Alat] digunakan untuk mengukur/mengamati [fenomena/objek]'.",
+      "Periksa opsi A-E: Termoskop hanya mendeteksi perubahan suhu tanpa skala kuantitatif baku; Kalorimeter mengukur kalor (panas); Mikrometer mengukur ketebalan (besaran, bukan fenomena); Anemometer mengukur kecepatan angin.",
+      "Pilih padanan dengan fungsi alat ukur dan kelas kata paling presisi sesuai kunci B (Anemometer : Angin)."
+    ]
+  },
+  {
+    "code": "TIU-002",
+    "exam_type": "SKD",
+    "category": "TIU",
+    "subtopic": "Penalaran Verbal - Analogi",
+    "difficulty": "medium",
+    "question_text": "SERVER : KLIEN = ...\nPasangan kata yang memiliki pola hubungan kalimat paling setara dengan pasangan kata di atas adalah...",
+    "options": {
+      "A": "PRODUSEN : KONSUMEN",
+      "B": "DOSEN : LABORATORIUM",
+      "C": "PERANGKAT KERAS : KABEL",
+      "D": "ROUTER : SAKLAR",
+      "E": "KODE : KOMPILER"
+    },
+    "answer_key": "A",
+    "option_scores": null,
+    "rationale": "Dalam arsitektur jaringan komputer, SERVER menyediakan layanan/sumber daya yang diminta dan diterima oleh KLIEN. Hubungan penyedia layanan terhadap penerima layanan paling sejajar dengan PRODUSEN yang menghasilkan barang/jasa untuk KONSUMEN.",
+    "solving_steps": [
+      "Tentukan relasi fungsional: SERVER berperan sebagai penyedia layanan bagi KLIEN sebagai penerima layanan.",
+      "Terapkan kalimat uji: '[X] menyediakan layanan/produk yang digunakan oleh [Y]'.",
+      "Uji opsi: Produsen menyediakan produk yang digunakan oleh Konsumen (sesuai). Dosen-Laboratorium (profesi-tempat), Perangkat keras-Kabel (kategori-bagian), Router-Saklar (dua perangkat setara), Kode-Kompiler (objek-pemroses).",
+      "Simpulkan bahwa jawaban yang tepat adalah A."
+    ]
+  },
+  {
+    "code": "TIU-003",
+    "exam_type": "SKD",
+    "category": "TIU",
+    "subtopic": "Penalaran Verbal - Induktif",
+    "difficulty": "hots",
+    "question_text": "Semua perangkat jaringan di Laboratorium Cisco telah dikonfigurasi menggunakan protokol keamanan WPA3 dan enkripsi VLAN. Sebagian perangkat di gedung kuliah bersama masih menggunakan protokol WPA2. Tidak ada perangkat berprotokol WPA2 yang terhubung ke jaringan inti kampus.\n\nSimpulan yang paling tepat berdasarkan pernyataan di atas adalah...",
+    "options": {
+      "A": "Sebagian perangkat di Laboratorium Cisco tidak terhubung ke jaringan inti kampus.",
+      "B": "Sebagian perangkat di gedung kuliah bersama tidak terhubung ke jaringan inti kampus.",
+      "C": "Semua perangkat yang terhubung ke jaringan inti kampus berada di Laboratorium Cisco.",
+      "D": "Semua perangkat di gedung kuliah bersama menggunakan enkripsi VLAN.",
+      "E": "Tidak ada perangkat di Laboratorium Cisco yang berada di gedung kuliah bersama."
+    },
+    "answer_key": "B",
+    "option_scores": null,
+    "rationale": "Diketahui: (1) Sebagian perangkat di gedung kuliah bersama menggunakan WPA2. (2) Tidak ada perangkat WPA2 yang terhubung ke jaringan inti kampus. Dari irisan dua premis tersebut dapat disimpulkan secara sah bahwa sebagian perangkat di gedung kuliah bersama tidak terhubung ke jaringan inti kampus.",
+    "solving_steps": [
+      "Petakan premis: P1 = Lab Cisco -> WPA3 + VLAN; P2 = Sebagian perangkat Gedung Kuliah Bersama (GKB) -> WPA2; P3 = WPA2 -> Tidak terhubung jaringan inti.",
+      "Gabungkan P2 dan P3: Jika sebagian perangkat GKB memakai WPA2, dan semua WPA2 tidak terhubung jaringan inti, maka sebagian perangkat GKB tidak terhubung jaringan inti.",
+      "Evaluasi distraktor: A salah karena Lab Cisco memakai WPA3 (bukan WPA2); C terlalu luas (konversi tak sah); D dan E tidak didukung premis.",
+      "Pastikan simpulan paling tepat adalah B."
+    ]
+  },
+  {
+    "code": "TIU-004",
+    "exam_type": "SKD",
+    "category": "TIU",
+    "subtopic": "Penalaran Verbal - Induktif",
+    "difficulty": "hots",
+    "question_text": "Setiap kali beban listrik ruang server melebihi 85% kapasitas UPS, suhu rak server naik di atas 27°C. Jika suhu rak server naik di atas 27°C, sistem pendingin cadangan otomatis menyala. Hari ini sistem pendingin cadangan tidak menyala.\n\nSimpulan yang pasti benar adalah...",
+    "options": {
+      "A": "Beban listrik ruang server hari ini kurang dari atau sama dengan 85% kapasitas UPS.",
+      "B": "Suhu rak server hari ini tepat berada pada angka 27°C.",
+      "C": "UPS ruang server mengalami kerusakan pada sensor daya.",
+      "D": "Beban listrik ruang server hari ini lebih dari 85% namun AC utama masih berfungsi.",
+      "E": "Sistem pendingin cadangan akan menyala besok pagi."
+    },
+    "answer_key": "A",
+    "option_scores": null,
+    "rationale": "Dengan aturan silogisme hipotetis dan modus tollens: Beban > 85% -> Suhu > 27°C -> Pendingin cadangan menyala. Karena pendingin cadangan TIDAK menyala (~R), maka Suhu <= 27°C (~Q), dan akibatnya Beban listrik <= 85% (~P).",
+    "solving_steps": [
+      "Ubah pernyataan menjadi implikasi: P (beban > 85%) => Q (suhu > 27°C) => R (pendingin cadangan menyala).",
+      "Identifikasi fakta hari ini: ~R (sistem pendingin cadangan tidak menyala).",
+      "Terapkan Modus Tollens berantai: ~R => ~Q => ~P.",
+      "Negasi dari 'beban > 85%' adalah 'beban <= 85%' (kurang dari atau sama dengan 85%).",
+      "Pilih opsi A yang menyatakan negasi tepat dari P."
+    ]
+  },
+  {
+    "code": "TIU-005",
+    "exam_type": "SKD",
+    "category": "TIU",
+    "subtopic": "Penalaran Verbal - Induktif",
+    "difficulty": "medium",
+    "question_text": "Semua mahasiswa Jurusan Teknik Informatika wajib mengikuti praktikum Basis Data atau Pemrograman Web. Mahasiswa yang mengikuti praktikum Pemrograman Web juga memperoleh modul keamanan aplikasi. Raka adalah mahasiswa Jurusan Teknik Informatika yang tidak memperoleh modul keamanan aplikasi.\n\nBerdasarkan informasi tersebut, kesimpulan yang paling tepat adalah...",
+    "options": {
+      "A": "Raka mengikuti praktikum Basis Data dan Pemrograman Web sekaligus.",
+      "B": "Raka tidak mengikuti praktikum Basis Data.",
+      "C": "Raka mengikuti praktikum Basis Data.",
+      "D": "Raka bukan mahasiswa aktif Jurusan Teknik Informatika.",
+      "E": "Raka hanya memperoleh modul Pemrograman Web tanpa praktikum."
+    },
+    "answer_key": "C",
+    "option_scores": null,
+    "rationale": "Raka adalah mahasiswa TI sehingga wajib mengikuti (Basis Data ATAU Pemrograman Web). Karena Raka tidak memperoleh modul keamanan aplikasi, menurut modus tollens ia pasti TIDAK mengikuti Pemrograman Web. Karena salah satu dari disjungsi wajib terpenuhi, Raka pasti mengikuti praktikum Basis Data.",
+    "solving_steps": [
+      "Premis 1: Mahasiswa TI => (Basis Data v Pemrograman Web).",
+      "Premis 2: Pemrograman Web => Modul Keamanan Aplikasi.",
+      "Fakta: Raka = Mahasiswa TI, dan ~(Modul Keamanan Aplikasi).",
+      "Dari Premis 2 + Fakta (Modus Tollens): Raka tidak mengikuti Pemrograman Web.",
+      "Dari Premis 1 (Silogisme Disjungtif): Karena wajib ikut salah satu dan tidak ikut Pemrograman Web, maka Raka pasti mengikuti Basis Data (Opsi C)."
+    ]
+  },
+  {
+    "code": "TIU-006",
+    "exam_type": "SKD",
+    "category": "TIU",
+    "subtopic": "Penalaran Verbal - Silogisme",
+    "difficulty": "medium",
+    "question_text": "Semua teknisi yang bertugas di Laboratorium Jaringan menguasai konfigurasi mikrotik. Sebagian staf Unit Teknologi Informasi bertugas di Laboratorium Jaringan.\n\nSimpulan yang sah dari kedua premis tersebut adalah...",
+    "options": {
+      "A": "Semua staf Unit Teknologi Informasi menguasai konfigurasi mikrotik.",
+      "B": "Sebagian staf Unit Teknologi Informasi menguasai konfigurasi mikrotik.",
+      "C": "Semua yang menguasai konfigurasi mikrotik adalah staf Unit Teknologi Informasi.",
+      "D": "Sebagian teknisi Laboratorium Jaringan bukan pengelola mikrotik.",
+      "E": "Tidak ada staf Unit Teknologi Informasi yang bertugas di luar Laboratorium Jaringan."
+    },
+    "answer_key": "B",
+    "option_scores": null,
+    "rationale": "Premis universal afirmatif (Semua A adalah B) digabung dengan premis partikular afirmatif (Sebagian C adalah A) menghasilkan simpulan partikular afirmatif: Sebagian C adalah B (Sebagian staf Unit TI menguasai konfigurasi mikrotik).",
+    "solving_steps": [
+      "Tuliskan struktur premis: Semua X (teknisi Lab Jaringan) -> Y (kuasai mikrotik). Sebagian Z (staf Unit TI) -> X.",
+      "Terapkan aturan silogisme kategoris: Premis partikular ('Sebagian') membatasi simpulan agar ikut bersifat partikular.",
+      "Gabungkan irisan: Sebagian Z berada di himpunan X, dan seluruh X berada di himpunan Y, sehingga sebagian Z pasti berada di himpunan Y.",
+      "Pilih opsi B dan eliminasi opsi A, C, E yang membuat generalisasi berlebihan ('Semua'/'Tidak ada')."
+    ]
+  },
+  {
+    "code": "TIU-007",
+    "exam_type": "SKD",
+    "category": "TIU",
+    "subtopic": "Penalaran Verbal - Silogisme",
+    "difficulty": "hots",
+    "question_text": "Jika berkas kalibrasi instrumen lengkap, maka alat ukur layak digunakan untuk praktikum atau diusulkan memperoleh sertifikat akreditasi lab. Ternyata alat ukur tidak layak digunakan untuk praktikum dan tidak diusulkan memperoleh sertifikat akreditasi lab.\n\nKesimpulan yang tepat adalah...",
+    "options": {
+      "A": "Berkas kalibrasi instrumen lengkap tetapi alat sedang diperbaiki.",
+      "B": "Berkas kalibrasi instrumen tidak lengkap.",
+      "C": "Alat ukur tetap dapat dipakai praktikum tanpa sertifikat.",
+      "D": "Jika alat ukur layak digunakan, maka sertifikat akreditasi tidak diperlukan.",
+      "E": "Berkas kalibrasi instrumen sedang dalam proses pengesahan."
+    },
+    "answer_key": "B",
+    "option_scores": null,
+    "rationale": "Bentuk implikasi: P => (Q v R). Fakta yang diberikan adalah (~Q ^ ~R), yang menurut Hukum De Morgan ekuivalen dengan ~(Q v R). Dengan Modus Tollens, disimpulkan ~P, yaitu berkas kalibrasi instrumen tidak lengkap.",
+    "solving_steps": [
+      "Misalkan P = berkas lengkap, Q = layak praktikum, R = diusulkan sertifikat. Pernyataan awal: P => (Q v R).",
+      "Fakta lapangan: ~Q dan ~R, yang berdasarkan Hukum De Morgan sama dengan ~(Q v R).",
+      "Terapkan Modus Tollens: dari P => (Q v R) dan ~(Q v R), diperoleh ~P.",
+      "Terjemahkan ~P: berkas kalibrasi instrumen tidak lengkap (Opsi B)."
+    ]
+  },
+  {
+    "code": "TIU-008",
+    "exam_type": "SKD",
+    "category": "TIU",
+    "subtopic": "Penalaran Verbal - Silogisme",
+    "difficulty": "hots",
+    "question_text": "Tidak ada peralatan Kategori 3 di laboratorium yang boleh dioperasikan tanpa pendampingan PLP. Sebagian alat komputasi paralel adalah peralatan Kategori 3.\n\nSimpulan yang paling tepat adalah...",
+    "options": {
+      "A": "Semua alat komputasi paralel tidak boleh dioperasikan tanpa pendampingan PLP.",
+      "B": "Sebagian peralatan Kategori 3 bukan alat komputasi paralel.",
+      "C": "Sebagian alat komputasi paralel tidak boleh dioperasikan tanpa pendampingan PLP.",
+      "D": "Semua alat yang boleh dioperasikan tanpa pendampingan PLP adalah alat Kategori 1.",
+      "E": "Tidak ada alat komputasi paralel yang memerlukan pendampingan PLP."
+    },
+    "answer_key": "C",
+    "option_scores": null,
+    "rationale": "Premis 1: Semua Kategori 3 -> tidak boleh dioperasikan tanpa pendampingan PLP. Premis 2: Sebagian alat komputasi paralel -> Kategori 3. Jadi, sebagian alat komputasi paralel tidak boleh dioperasikan tanpa pendampingan PLP.",
+    "solving_steps": [
+      "Ubah kalimat negatif universal menjadi bentuk standar: Semua A (Kategori 3) -> ~B (tidak boleh dioperasikan tanpa pendampingan PLP).",
+      "Premis kedua: Sebagian C (alat komputasi paralel) -> A.",
+      "Gabungkan kedua premis: Sebagian C -> A -> ~B.",
+      "Simpulan sah: Sebagian alat komputasi paralel tidak boleh dioperasikan tanpa pendampingan PLP (Opsi C)."
+    ]
+  },
+  {
+    "code": "TIU-009",
+    "exam_type": "SKD",
+    "category": "TIU",
+    "subtopic": "Penalaran Verbal - Silogisme",
+    "difficulty": "medium",
+    "question_text": "Jika praktikum IoT dilaksanakan secara luring, maka modul mikrokontroler dibagikan kepada mahasiswa. Jika modul mikrokontroler dibagikan, maka PLP mencatat nomor seri inventaris di logbook. Hari ini praktikum IoT dilaksanakan secara luring.\n\nKesimpulan yang benar adalah...",
+    "options": {
+      "A": "PLP tidak mencatat nomor seri inventaris di logbook.",
+      "B": "Modul mikrokontroler tidak dibagikan kepada mahasiswa.",
+      "C": "PLP mencatat nomor seri inventaris di logbook.",
+      "D": "Mahasiswa membawa mikrokontroler milik pribadi.",
+      "E": "Praktikum IoT minggu depan akan dilaksanakan secara daring."
+    },
+    "answer_key": "C",
+    "option_scores": null,
+    "rationale": "Menggunakan silogisme hipotetis dan modus ponens: P => Q dan Q => R menghasilkan P => R. Diketahui P terjadi (praktikum IoT luring), maka R pasti terjadi (PLP mencatat nomor seri inventaris di logbook).",
+    "solving_steps": [
+      "Tulis rantai implikasi: P (IoT luring) => Q (modul dibagikan) => R (PLP mencatat nomor seri di logbook).",
+      "Ringkas rantai menjadi P => R.",
+      "Diketahui premis fakta: P terjadi hari ini.",
+      "Dengan Modus Ponens, simpulkan R: PLP mencatat nomor seri inventaris di logbook (Opsi C)."
+    ]
+  },
+  {
+    "code": "TIU-010",
+    "exam_type": "SKD",
+    "category": "TIU",
+    "subtopic": "Penalaran Verbal - Silogisme",
+    "difficulty": "hots",
+    "question_text": "Pernyataan yang ekuivalen (setara kebenarannya) dengan kalimat: 'Jika server cadangan aktif, maka layanan praktikum tetap berjalan lancar' adalah...",
+    "options": {
+      "A": "Jika server cadangan tidak aktif, maka layanan praktikum tidak berjalan lancar.",
+      "B": "Jika layanan praktikum berjalan lancar, maka server cadangan aktif.",
+      "C": "Server cadangan tidak aktif atau layanan praktikum tetap berjalan lancar.",
+      "D": "Server cadangan aktif dan layanan praktikum tidak berjalan lancar.",
+      "E": "Jika layanan praktikum tidak berjalan lancar, maka server cadangan aktif."
+    },
+    "answer_key": "C",
+    "option_scores": null,
+    "rationale": "Dalam logika proposisi, implikasi P => Q selalu ekuivalen dengan ~P v Q ('Server cadangan tidak aktif atau layanan praktikum tetap berjalan lancar') serta ekuivalen dengan kontraposisinya ~Q => ~P.",
+    "solving_steps": [
+      "Identifikasi bentuk implikasi: P => Q, dengan P = 'server cadangan aktif' dan Q = 'layanan praktikum tetap berjalan lancar'.",
+      "Ingat dua bentuk ekuivalensi logis dari P => Q: (1) Kontraposisi: ~Q => ~P, dan (2) Disjungsi: ~P v Q.",
+      "Periksa opsi: Opsi A adalah invers (~P => ~Q, salah), Opsi B adalah konvers (Q => P, salah), Opsi D adalah negasi (P ^ ~Q, salah).",
+      "Opsi C tepat berbentuk ~P v Q, sehingga ekuivalen dengan pernyataan soal."
+    ]
+  },
+  {
+    "code": "TIU-011",
+    "exam_type": "SKD",
+    "category": "TIU",
+    "subtopic": "Penalaran Verbal - Analitis",
+    "difficulty": "hots",
+    "question_text": "Lima praktikum jurusan TI (Jaringan, Basis Data, Kecerdasan Buatan, Sistem Operasi, dan Keamanan Siber) dijadwalkan dari Senin sampai Jumat, masing-masing satu praktikum per hari dengan ketentuan:\n1) Kecerdasan Buatan dijadwalkan tepat sebelum Keamanan Siber.\n2) Sistem Operasi tidak boleh dijadwalkan pada hari Senin atau Jumat.\n3) Jaringan dijadwalkan pada hari Senin.\n4) Basis Data dijadwalkan tiga hari setelah Sistem Operasi.\n\nPraktikum yang dilaksanakan pada hari Rabu adalah...",
+    "options": {
+      "A": "Jaringan",
+      "B": "Sistem Operasi",
+      "C": "Kecerdasan Buatan",
+      "D": "Basis Data",
+      "E": "Keamanan Siber"
+    },
+    "answer_key": "C",
+    "option_scores": null,
+    "rationale": "Senin = Jaringan (syarat 3). Karena Basis Data dijadwalkan 3 hari setelah Sistem Operasi dan Sistem Operasi bukan di Senin/Jumat, satu-satunya pasangan hari yang berjarak 3 hari adalah Selasa (Sistem Operasi) dan Jumat (Basis Data). Dua hari tersisa yang berurutan adalah Rabu dan Kamis untuk Kecerdasan Buatan diikuti Keamanan Siber. Jadi, hari Rabu adalah Kecerdasan Buatan.",
+    "solving_steps": [
+      "Tulis slot hari: Senin (1), Selasa (2), Rabu (3), Kamis (4), Jumat (5), dan tempatkan Jaringan di Senin (1).",
+      "Analisis syarat (4): Basis Data = Sistem Operasi + 3 hari. Dari sisa hari {2,3,4,5}, hanya pasangan (2, 5) yang berselisih 3 hari -> Sistem Operasi = Selasa (2), Basis Data = Jumat (5).",
+      "Periksa syarat (2): Sistem Operasi di Selasa memenuhi aturan tidak di Senin atau Jumat.",
+      "Isi dua slot tersisa (Rabu dan Kamis) dengan blok berurutan Kecerdasan Buatan -> Keamanan Siber: Rabu = Kecerdasan Buatan, Kamis = Keamanan Siber.",
+      "Simpulkan bahwa praktikum hari Rabu adalah Kecerdasan Buatan (Opsi C)."
+    ]
+  },
+  {
+    "code": "TIU-012",
+    "exam_type": "SKD",
+    "category": "TIU",
+    "subtopic": "Penalaran Verbal - Analitis",
+    "difficulty": "hots",
+    "question_text": "Enam mahasiswa (A, B, C, D, E, F) duduk mengelilingi meja praktikum bundar berjarak sama. Diketahui:\n1) A duduk berhadapan langsung dengan D.\n2) B duduk tepat di sebelah kanan A.\n3) C duduk di antara D dan E, dan tidak bersebelahan dengan A.\n4) F duduk di sebelah kiri D.\n\nSiapakah yang duduk tepat di sebelah kiri A?",
+    "options": {
+      "A": "B",
+      "B": "C",
+      "C": "D",
+      "D": "E",
+      "E": "F"
+    },
+    "answer_key": "D",
+    "option_scores": null,
+    "rationale": "Letakkan A di posisi jam 6 (menghadap pusat meja): kanan A adalah jam 4 (B), berhadapan A adalah jam 12 (D). Sebelah kiri D (menghadap pusat meja, yaitu searah jarum jam dari jam 12 -> jam 2) adalah F. Tersisa posisi jam 10 (sebelah kanan D) dan jam 8 (sebelah kiri A). Karena C berada di antara D (jam 12) dan E serta tidak bersebelahan dengan A (jam 6), maka C di jam 10 dan E di jam 8. Dengan demikian, yang duduk di sebelah kiri A (jam 8) adalah E.",
+    "solving_steps": [
+      "Gambar lingkaran 6 kursi bernomor searah jarum jam: 12, 2, 4, 6, 8, 10 (semua menghadap ke pusat meja).",
+      "Tempatkan A di posisi 6. Karena A berhadapan dengan D, maka D di posisi 12.",
+      "Dari sudut pandang menghadap pusat di posisi 6, sebelah kanan A adalah posisi 4 -> tempatkan B di 4.",
+      "Dari posisi 12 menghadap pusat, sebelah kiri D adalah posisi 2 -> tempatkan F di 2.",
+      "Tersisa posisi 10 dan 8 untuk C dan E. Karena C di antara D (12) dan E, maka C di 10 dan E di 8.",
+      "Jadi, tepat di sebelah kiri A (posisi 8) adalah E (Opsi D)."
+    ]
+  },
+  {
+    "code": "TIU-013",
+    "exam_type": "SKD",
+    "category": "TIU",
+    "subtopic": "Penalaran Verbal - Analitis",
+    "difficulty": "medium",
+    "question_text": "Dalam uji kecepatan pemrosesan lima unit komputer kerja (P, Q, R, S, dan T):\n- Unit Q lebih cepat daripada unit P, tetapi lebih lambat daripada unit R.\n- Unit S lebih lambat daripada unit P, tetapi lebih cepat daripada unit T.\n\nUrutan komputer kerja dari yang paling cepat hingga paling lambat adalah...",
+    "options": {
+      "A": "R, Q, P, S, T",
+      "B": "Q, R, P, S, T",
+      "C": "R, P, Q, S, T",
+      "D": "R, Q, S, P, T",
+      "E": "T, S, P, Q, R"
+    },
+    "answer_key": "A",
+    "option_scores": null,
+    "rationale": "Dari pernyataan pertama: R > Q > P. Dari pernyataan kedua: P > S > T. Menggabungkan kedua rantai ketidaksamaan pada titik temu P menghasilkan urutan lengkap R > Q > P > S > T.",
+    "solving_steps": [
+      "Ubah kalimat pertama menjadi pertidaksamaan kecepatan: R > Q > P.",
+      "Ubah kalimat kedua menjadi pertidaksamaan kecepatan: P > S > T.",
+      "Gabungkan kedua rantai melalui elemen perantara P: R > Q > P > S > T.",
+      "Cocokkan dengan pilihan jawaban: R, Q, P, S, T (Opsi A)."
+    ]
+  },
+  {
+    "code": "TIU-014",
+    "exam_type": "SKD",
+    "category": "TIU",
+    "subtopic": "Penalaran Verbal - Analitis",
+    "difficulty": "hots",
+    "question_text": "Empat teknisi laboratorium (Dina, Eko, Fajar, dan Gina) menguasai keahlian yang berbeda di antara Linux, Jaringan, Basis Data, dan Elektronika (setiap orang menguasai tepat dua keahlian, dan setiap keahlian dikuasai tepat dua orang):\n1) Dina menguasai Linux dan tidak menguasai Elektronika.\n2) Eko menguasai Elektronika dan Basis Data.\n3) Fajar tidak menguasai Jaringan maupun Basis Data.\n4) Orang yang menguasai Linux tidak ada yang menguasai Basis Data.\n\nKeahlian yang dikuasai oleh Gina adalah...",
+    "options": {
+      "A": "Linux dan Elektronika",
+      "B": "Jaringan dan Basis Data",
+      "C": "Jaringan dan Elektronika",
+      "D": "Linux dan Basis Data",
+      "E": "Linux dan Jaringan"
+    },
+    "answer_key": "B",
+    "option_scores": null,
+    "rationale": "Setiap dari 4 orang memiliki 2 keahlian (total 8 slot) dan tiap keahlian dimiliki 2 orang. (1) Eko = Elektronika, Basis Data. (2) Fajar tidak punya Jaringan & Basis Data -> satu-satunya dua keahlian tersisa untuk Fajar adalah Linux & Elektronika! (3) Sekarang Elektronika sudah penuh (Eko & Fajar), dan Linux sudah dimiliki Fajar & Dina (2 orang, penuh!). (4) Dina punya Linux dan tidak Elektronika -> karena Linux tidak boleh bersama Basis Data (syarat 4) dan Elektronika sudah penuh, pasangan kedua Dina adalah Jaringan (Dina = Linux, Jaringan). (5) Keahlian tersisa: Jaringan (baru 1: Dina) dan Basis Data (baru 1: Eko). Maka Gina menguasai Jaringan dan Basis Data.",
+    "solving_steps": [
+      "Catat kuota: 4 orang × 2 keahlian = 8 slot; tiap keahlian (Linux, Jaringan, Basis Data, Elektronika) tepat 2 orang.",
+      "Dari syarat (2): Eko = {Elektronika, Basis Data}.",
+      "Dari syarat (3): Fajar tidak punya Jaringan & Basis Data, sehingga Fajar wajib mengambil 2 lainnya = {Linux, Elektronika}. Kini Elektronika penuh (Eko, Fajar).",
+      "Dari syarat (1) & (4): Dina punya Linux (Linux kini penuh: Fajar, Dina). Dina tidak boleh ambil Basis Data (syarat 4) dan Elektronika (sudah penuh), sehingga Dina = {Linux, Jaringan}.",
+      "Hitung sisa kuota: Jaringan butuh 1 lagi, Basis Data butuh 1 lagi. Maka Gina = {Jaringan, Basis Data} (Opsi B)."
+    ]
+  },
+  {
+    "code": "TIU-015",
+    "exam_type": "SKD",
+    "category": "TIU",
+    "subtopic": "Penalaran Verbal - Analitis",
+    "difficulty": "hots",
+    "question_text": "Lima rak server (R1, R2, R3, R4, R5) ditata berjajar dari kiri ke kanan bernomor urut 1 sampai 5:\n- R3 berada tepat di sebelah kiri R1.\n- R5 berada di salah satu ujung (posisi 1 atau 5).\n- R4 berada di posisi 2.\n- R2 berada tepat di sebelah kanan R4.\n\nRak server yang berada di posisi paling kiri (posisi 1) adalah...",
+    "options": {
+      "A": "R1",
+      "B": "R2",
+      "C": "R3",
+      "D": "R4",
+      "E": "R5"
+    },
+    "answer_key": "E",
+    "option_scores": null,
+    "rationale": "R4 berada di posisi 2 dan R2 tepat di kanannya (posisi 3). R5 harus berada di posisi 1 atau 5. Jika R5 ditempatkan di posisi 5, slot yang tersisa adalah posisi 1 dan 4 yang tidak bersebelahan, sehingga syarat 'R3 tepat di sebelah kiri R1' tidak dapat terpenuhi. Oleh karena itu, R5 wajib menempati posisi 1, sedangkan posisi 4 dan 5 ditempati oleh pasangan berurutan R3 dan R1.",
+    "solving_steps": [
+      "Gambar 5 slot bernomor 1 hingga 5 dari kiri ke kanan.",
+      "Tempatkan R4 di slot 2, lalu R2 tepat di sebelah kanannya pada slot 3 -> [ _ , R4 , R2 , _ , _ ].",
+      "Syarat blok berurutan (R3-R1) memerlukan dua slot kosong yang bersebelahan. Sisa slot saat ini: {1, 4, 5}.",
+      "Satu-satunya pasangan slot bersebelahan adalah {4, 5}, sehingga R3 = slot 4 dan R1 = slot 5.",
+      "Tersisa slot 1 yang otomatis ditempati oleh R5 (sesuai syarat ujung). Jadi posisi paling kiri adalah R5 (Opsi E)."
+    ]
+  },
+  {
+    "code": "TIU-016",
+    "exam_type": "SKD",
+    "category": "TIU",
+    "subtopic": "Kemampuan Numerik - Deret Angka",
+    "difficulty": "medium",
+    "question_text": "Tentukan dua bilangan selanjutnya pada deret berikut:\n2, 5, 11, 23, 47, ..., ...",
+    "options": {
+      "A": "94, 188",
+      "B": "95, 191",
+      "C": "96, 193",
+      "D": "93, 187",
+      "E": "95, 190"
+    },
+    "answer_key": "B",
+    "option_scores": null,
+    "rationale": "Setiap suku diperoleh dengan mengalikan suku sebelumnya dengan 2 lalu ditambah 1 (atau selisihnya berlipat dua: +3, +6, +12, +24, +48, +96). Suku ke-6 = 47 × 2 + 1 = 95, dan suku ke-7 = 95 × 2 + 1 = 191.",
+    "solving_steps": [
+      "Hitung selisih antarsuku: 5-2=3, 11-5=6, 23-11=12, 47-23=24.",
+      "Terlihat pola selisih selalu dikali 2 (atau aturan langsung U(n) = 2×U(n-1) + 1).",
+      "Hitung suku berikutnya: 47 × 2 + 1 = 95.",
+      "Hitung suku setelahnya: 95 × 2 + 1 = 191.",
+      "Trik cepat: cek angka satuan berulang 2 -> 5 -> 1 -> 3 -> 7 -> 5 -> 1 (Opsi B)."
+    ]
+  },
+  {
+    "code": "TIU-017",
+    "exam_type": "SKD",
+    "category": "TIU",
+    "subtopic": "Kemampuan Numerik - Deret Angka",
+    "difficulty": "medium",
+    "question_text": "Tentukan dua bilangan berikutnya pada pola deret:\n3, 100, 6, 95, 12, 90, 24, 85, ..., ...",
+    "options": {
+      "A": "36, 80",
+      "B": "48, 75",
+      "C": "48, 80",
+      "D": "42, 80",
+      "E": "48, 82"
+    },
+    "answer_key": "C",
+    "option_scores": null,
+    "rationale": "Deret terdiri dari dua larik berselang-seling. Larik ganjil (3, 6, 12, 24, ...) dikali 2 sehingga berikutnya 48. Larik genap (100, 95, 90, 85, ...) dikurangi 5 sehingga berikutnya 80.",
+    "solving_steps": [
+      "Kenali deret naik-turun berselang-seling sebagai pola 2 larik.",
+      "Pisahkan suku ganjil (posisi 1,3,5,7,9): 3, 6, 12, 24, ... -> pola ×2 -> suku ke-9 = 24 × 2 = 48.",
+      "Pisahkan suku genap (posisi 2,4,6,8,10): 100, 95, 90, 85, ... -> pola -5 -> suku ke-10 = 85 - 5 = 80.",
+      "Gabungkan hasilnya: 48, 80 (Opsi C)."
+    ]
+  },
+  {
+    "code": "TIU-018",
+    "exam_type": "SKD",
+    "category": "TIU",
+    "subtopic": "Kemampuan Numerik - Deret Angka",
+    "difficulty": "medium",
+    "question_text": "Bilangan yang tepat untuk melengkapi deret berikut adalah:\n4, 7, 13, 22, 34, ...",
+    "options": {
+      "A": "46",
+      "B": "48",
+      "C": "49",
+      "D": "51",
+      "E": "52"
+    },
+    "answer_key": "C",
+    "option_scores": null,
+    "rationale": "Selisih antarsuku berturut-turut membentuk barisan aritmetika kelipatan 3: +3, +6, +9, +12. Maka selisih berikutnya adalah +15, sehingga 34 + 15 = 49.",
+    "solving_steps": [
+      "Hitung selisih tingkat pertama: 7-4 = +3, 13-7 = +6, 22-13 = +9, 34-22 = +12.",
+      "Perhatikan pola selisih bertambah konstan +3 setiap langkah.",
+      "Selisih berikutnya = 12 + 3 = +15.",
+      "Suku ke-6 = 34 + 15 = 49 (Opsi C)."
+    ]
+  },
+  {
+    "code": "TIU-019",
+    "exam_type": "SKD",
+    "category": "TIU",
+    "subtopic": "Kemampuan Numerik - Deret Angka",
+    "difficulty": "hots",
+    "question_text": "Tentukan nilai yang tepat untuk mengisi titik-titik pada deret berikut:\n2, 3, 6, 10, 17, 28, ...",
+    "options": {
+      "A": "44",
+      "B": "45",
+      "C": "46",
+      "D": "47",
+      "E": "48"
+    },
+    "answer_key": "C",
+    "option_scores": null,
+    "rationale": "Ini merupakan deret variasi Fibonacci dengan penambahan konstanta +1: setiap suku mulai suku ke-3 adalah jumlah dua suku sebelumnya ditambah 1 (2+3+1=6; 3+6+1=10; 6+10+1=17; 10+17+1=28; 17+28+1=46).",
+    "solving_steps": [
+      "Cek pola selisih biasa: +1, +3, +4, +7, +11 (terlihat mirip penjumlahan dua selisih sebelumnya!).",
+      "Verifikasi aturan Fibonacci modifikasi: 2 + 3 + 1 = 6; 3 + 6 + 1 = 10; 6 + 10 + 1 = 17; 10 + 17 + 1 = 28.",
+      "Terapkan ke suku ke-7: 17 + 28 + 1 = 46.",
+      "Cek ulang via pola selisih: selisih berikutnya 7 + 11 = +18, maka 28 + 18 = 46 (konsisten, Opsi C)."
+    ]
+  },
+  {
+    "code": "TIU-020",
+    "exam_type": "SKD",
+    "category": "TIU",
+    "subtopic": "Kemampuan Numerik - Deret Angka",
+    "difficulty": "hots",
+    "question_text": "Lanjutkan deret bilangan berikut:\n1/4, 1/2, 3/4, 1, 5/4, ...",
+    "options": {
+      "A": "4/3",
+      "B": "3/2",
+      "C": "7/4",
+      "D": "5/2",
+      "E": "2"
+    },
+    "answer_key": "B",
+    "option_scores": null,
+    "rationale": "Ubah seluruh suku ke penyebut 4: 1/4, 2/4, 3/4, 4/4, 5/4. Setiap langkah bertambah +1/4. Maka suku ke-6 adalah 6/4 yang disederhanakan menjadi 3/2.",
+    "solving_steps": [
+      "Samakan penyebut pecahan menjadi per-4: 1/4, 2/4, 3/4, 4/4, 5/4.",
+      "Pembilang bertambah +1 tiap langkah (barisan aritmetika dengan beda +1/4).",
+      "Suku ke-6 = 6/4.",
+      "Sederhanakan 6/4 = 3/2 (Opsi B)."
+    ]
+  },
+  {
+    "code": "TIU-021",
+    "exam_type": "SKD",
+    "category": "TIU",
+    "subtopic": "Kemampuan Numerik - Pola Tabel",
+    "difficulty": "hots",
+    "question_text": "Perhatikan pola bilangan pada tabel berikut:\nBaris 1: [ Kolom A = 4 | Kolom B = 9 | Hasil = 25 ]\nBaris 2: [ Kolom A = 5 | Kolom B = 6 | Hasil = 31 ]\nBaris 3: [ Kolom A = 6 | Kolom B = 8 | Hasil = X ]\n\nNilai X yang memenuhi pola tabel tersebut adalah...",
+    "options": {
+      "A": "42",
+      "B": "44",
+      "C": "46",
+      "D": "48",
+      "E": "50"
+    },
+    "answer_key": "B",
+    "option_scores": null,
+    "rationale": "Pola pada setiap baris adalah (Kolom A)^2 + Kolom B = Hasil. Baris 1: 4^2 + 9 = 16 + 9 = 25. Baris 2: 5^2 + 6 = 25 + 6 = 31. Maka pada Baris 3: 6^2 + 8 = 36 + 8 = 44.",
+    "solving_steps": [
+      "Uji operasi aritmetika antara Kolom A dan Kolom B terhadap Hasil pada Baris 1 dan 2.",
+      "Coba kuadratkan Kolom A lalu tambah Kolom B: Baris 1 -> 4^2 + 9 = 16 + 9 = 25 (sesuai).",
+      "Verifikasi pada Baris 2: 5^2 + 6 = 25 + 6 = 31 (sesuai).",
+      "Terapkan pada Baris 3: X = 6^2 + 8 = 36 + 8 = 44 (Opsi B)."
+    ]
+  },
+  {
+    "code": "TIU-022",
+    "exam_type": "SKD",
+    "category": "TIU",
+    "subtopic": "Kemampuan Numerik - Perbandingan Kuantitatif",
+    "difficulty": "medium",
+    "question_text": "Diketahui nilai P = 0,375 × 240 dan Q = 45% × 200.\nManakah hubungan yang benar antara kuantitas P dan Q?",
+    "options": {
+      "A": "P > Q",
+      "B": "P < Q",
+      "C": "P = Q",
+      "D": "P = 2Q",
+      "E": "Informasi yang diberikan tidak cukup untuk menentukan hubungan P dan Q"
+    },
+    "answer_key": "C",
+    "option_scores": null,
+    "rationale": "0,375 = 3/8, sehingga P = (3/8) × 240 = 3 × 30 = 90. Sementara Q = (45/100) × 200 = 45 × 2 = 90. Jadi P = Q.",
+    "solving_steps": [
+      "Konversi desimal istimewa: 0,375 = 3/8.",
+      "Hitung P = (3/8) × 240 = 3 × 30 = 90.",
+      "Hitung Q = (45/100) × 200 = 45 × 2 = 90.",
+      "Bandingkan kedua hasil: 90 = 90, sehingga P = Q (Opsi C)."
+    ]
+  },
+  {
+    "code": "TIU-023",
+    "exam_type": "SKD",
+    "category": "TIU",
+    "subtopic": "Kemampuan Numerik - Perbandingan Kuantitatif",
+    "difficulty": "hots",
+    "question_text": "Diketahui x adalah bilangan real dengan syarat x > 1.\nJika P = (x^2 - 1) / (x + 1) dan Q = x, maka hubungan yang benar antara P dan Q adalah...",
+    "options": {
+      "A": "P > Q",
+      "B": "P < Q",
+      "C": "P = Q",
+      "D": "P + Q = 0",
+      "E": "Hubungan P dan Q tidak dapat ditentukan"
+    },
+    "answer_key": "B",
+    "option_scores": null,
+    "rationale": "Karena x > 1, penyebut (x + 1) tidak bernilai nol. Faktorkan pembilang: x^2 - 1 = (x - 1)(x + 1). Maka P = (x - 1)(x + 1)/(x + 1) = x - 1. Untuk semua x > 1, nilai x - 1 selalu lebih kecil daripada x, sehingga P < Q.",
+    "solving_steps": [
+      "Sederhanakan bentuk P menggunakan identitas selisih kuadrat: x^2 - 1 = (x - 1)(x + 1).",
+      "Coret faktor (x + 1) karena x > 1 menjamin x + 1 != 0, sehingga P = x - 1.",
+      "Bandingkan P = x - 1 dengan Q = x: kurangkan Q dari P -> P - Q = (x - 1) - x = -1 < 0.",
+      "Karena P - Q < 0, pasti P < Q (Opsi B). Cek cepat: misal x = 2 -> P = 3/3 = 1 < Q = 2."
+    ]
+  },
+  {
+    "code": "TIU-024",
+    "exam_type": "SKD",
+    "category": "TIU",
+    "subtopic": "Kemampuan Numerik - Perbandingan Kuantitatif",
+    "difficulty": "medium",
+    "question_text": "Diketahui P = 2^12 - 2^11 dan Q = 2^11.\nManakah pernyataan yang paling tepat mengenai hubungan P dan Q?",
+    "options": {
+      "A": "P > Q",
+      "B": "P < Q",
+      "C": "P = Q",
+      "D": "P = 2Q",
+      "E": "Hubungan P dan Q tidak dapat ditentukan"
+    },
+    "answer_key": "C",
+    "option_scores": null,
+    "rationale": "Faktorkan 2^11 dari P: P = 2^11 × (2 - 1) = 2^11 × 1 = 2^11. Karena Q = 2^11, maka P = Q.",
+    "solving_steps": [
+      "Jangan menghitung nilai eksponen secara manual (2^12 = 4096 terlalu lama).",
+      "Faktorkan pangkat terkecil 2^11: P = 2^11 × (2^1 - 1).",
+      "Sederhanakan: P = 2^11 × (2 - 1) = 2^11.",
+      "Bandingkan dengan Q = 2^11 -> diperoleh P = Q (Opsi C)."
+    ]
+  },
+  {
+    "code": "TIU-025",
+    "exam_type": "SKD",
+    "category": "TIU",
+    "subtopic": "Kemampuan Numerik - Perbandingan Kuantitatif",
+    "difficulty": "hots",
+    "question_text": "Rata-rata 4 bilangan adalah 25. Jika satu bilangan dikeluarkan, rata-rata 3 bilangan yang tersisa menjadi 22.\nJika P menyatakan nilai bilangan yang dikeluarkan dan Q = 32, manakah hubungan yang benar antara P dan Q?",
+    "options": {
+      "A": "P > Q",
+      "B": "P < Q",
+      "C": "P = Q",
+      "D": "P - Q = 1",
+      "E": "Informasi tidak cukup untuk menentukan hubungan P dan Q"
+    },
+    "answer_key": "A",
+    "option_scores": null,
+    "rationale": "Jumlah 4 bilangan = 4 × 25 = 100. Jumlah 3 bilangan tersisa = 3 × 22 = 66. Bilangan yang dikeluarkan P = 100 - 66 = 34. Karena Q = 32, maka P > Q.",
+    "solving_steps": [
+      "Hitung jumlah total awal: 4 × 25 = 100.",
+      "Hitung jumlah total setelah 1 bilangan dikeluarkan: 3 × 22 = 66.",
+      "Cari nilai bilangan yang dikeluarkan: P = 100 - 66 = 34.",
+      "Bandingkan P = 34 dengan Q = 32 -> P > Q (Opsi A)."
+    ]
+  },
+  {
+    "code": "TIU-026",
+    "exam_type": "SKD",
+    "category": "TIU",
+    "subtopic": "Kemampuan Numerik - Perbandingan Kuantitatif",
+    "difficulty": "hots",
+    "question_text": "Diketahui x dan y adalah bilangan bulat yang memenuhi -3 < x < 2 dan 1 < y < 5.\nJika P = x + y dan Q = 2, maka hubungan yang benar antara kuantitas P dan Q adalah...",
+    "options": {
+      "A": "P > Q",
+      "B": "P < Q",
+      "C": "P = Q",
+      "D": "P = 2Q",
+      "E": "Hubungan antara P dan Q tidak dapat ditentukan"
+    },
+    "answer_key": "E",
+    "option_scores": null,
+    "rationale": "Nilai x yang memenuhi adalah {-2, -1, 0, 1} dan y adalah {2, 3, 4}. Jika x = -2 dan y = 2, maka P = 0 < Q (2). Namun jika x = 1 dan y = 4, maka P = 5 > Q (2). Karena nilai P bisa lebih kecil maupun lebih besar dari Q, hubungan keduanya tidak dapat ditentukan secara tunggal.",
+    "solving_steps": [
+      "Daftarkan himpunan bilangan bulat: x in {-2, -1, 0, 1} dan y in {2, 3, 4}.",
+      "Uji nilai minimum P = (-2) + 2 = 0 -> kondisi P < Q.",
+      "Uji nilai maksimum P = 1 + 4 = 5 -> kondisi P > Q.",
+      "Karena muncul lebih dari satu kemungkinan hubungan (<, =, >), jawabannya adalah E (tidak dapat ditentukan)."
+    ]
+  },
+  {
+    "code": "TIU-027",
+    "exam_type": "SKD",
+    "category": "TIU",
+    "subtopic": "Kemampuan Numerik - Soal Cerita",
+    "difficulty": "medium",
+    "question_text": "Budi berangkat dari Samarinda menuju Balikpapan pada pukul 07.00 WITA mengendarai sepeda motor dengan kecepatan rata-rata 60 km/jam. Setengah jam kemudian, Andi menyusul melalui rute yang sama dengan kecepatan rata-rata 80 km/jam. Pada pukul berapa Andi tepat menyusul Budi?",
+    "options": {
+      "A": "08.30 WITA",
+      "B": "08.45 WITA",
+      "C": "09.00 WITA",
+      "D": "09.15 WITA",
+      "E": "09.30 WITA"
+    },
+    "answer_key": "C",
+    "option_scores": null,
+    "rationale": "Saat Andi berangkat pukul 07.30, Budi sudah menempuh jarak 0,5 jam × 60 km/jam = 30 km. Kecepatan relatif Andi terhadap Budi adalah 80 - 60 = 20 km/jam. Waktu menyusul = 30 km / 20 km/jam = 1,5 jam setelah pukul 07.30, yaitu pukul 09.00 WITA.",
+    "solving_steps": [
+      "Hitung selisih jarak awal saat Andi berangkat (07.30): ΔS = 0,5 jam × 60 km/jam = 30 km.",
+      "Hitung selisih kecepatan menyusul: Δv = v_Andi - v_Budi = 80 - 60 = 20 km/jam.",
+      "Hitung waktu susul: t = ΔS / Δv = 30 / 20 = 1,5 jam (1 jam 30 menit).",
+      "Tambahkan ke jam berangkat Andi: 07.30 + 1 jam 30 menit = 09.00 WITA (Opsi C).",
+      "Cek cepat: Pukul 09.00, Budi jalan 2 jam (120 km), Andi jalan 1,5 jam (120 km) -> sama."
+    ]
+  },
+  {
+    "code": "TIU-028",
+    "exam_type": "SKD",
+    "category": "TIU",
+    "subtopic": "Kemampuan Numerik - Soal Cerita",
+    "difficulty": "hots",
+    "question_text": "Teknisi A dapat menyelesaikan instalasi seluruh komputer satu ruangan laboratorium dalam 6 jam, sedangkan Teknisi B dapat menyelesaikan pekerjaan yang sama dalam 4 jam. Jika keduanya bekerja bersama-sama selama 2 jam dan setelah itu Teknisi A dipanggil ke ruang lain sehingga Teknisi B harus menyelesaikan sisanya seorang diri, berapa menit tambahan waktu yang dibutuhkan Teknisi B?",
+    "options": {
+      "A": "20 menit",
+      "B": "30 menit",
+      "C": "40 menit",
+      "D": "45 menit",
+      "E": "60 menit"
+    },
+    "answer_key": "C",
+    "option_scores": null,
+    "rationale": "Laju A = 1/6 pekerjaan/jam, laju B = 1/4 pekerjaan/jam. Gabungan laju = 1/6 + 1/4 = 5/12 per jam. Selama 2 jam bekerja bersama, bagian yang selesai = 2 × 5/12 = 10/12 = 5/6. Sisa pekerjaan = 1/6. Waktu tambahan B = (1/6) : (1/4) = 4/6 jam = 40 menit.",
+    "solving_steps": [
+      "Tentukan kecepatan kerja per jam: v_A = 1/6, v_B = 1/4.",
+      "Hitung porsi selesai selama 2 jam bersama: 2 × (1/6 + 1/4) = 2 × (2/12 + 3/12) = 10/12 = 5/6 bagian.",
+      "Hitung sisa pekerjaan: 1 - 5/6 = 1/6 bagian.",
+      "Hitung waktu B menyelesaikan sisa: t = (1/6) / (1/4) = 4/6 jam = (2/3) × 60 = 40 menit (Opsi C)."
+    ]
+  },
+  {
+    "code": "TIU-029",
+    "exam_type": "SKD",
+    "category": "TIU",
+    "subtopic": "Kemampuan Numerik - Soal Cerita",
+    "difficulty": "medium",
+    "question_text": "Sebuah perangkat switch jaringan dibanderol seharga Rp20.000.000. Vendor memberikan diskon umum 20% dan tambahan diskon khusus pengadaan perguruan tinggi negeri sebesar 10% dari harga setelah diskon pertama. Berapakah harga akhir switch tersebut?",
+    "options": {
+      "A": "Rp14.000.000",
+      "B": "Rp14.400.000",
+      "C": "Rp14.800.000",
+      "D": "Rp15.200.000",
+      "E": "Rp16.000.000"
+    },
+    "answer_key": "B",
+    "option_scores": null,
+    "rationale": "Diskon bertingkat 20% + 10% bukan berarti 30%. Setelah diskon 20%, harga menjadi 80% × Rp20.000.000 = Rp16.000.000. Setelah diskon kedua 10%, harga akhir = 90% × Rp16.000.000 = Rp14.400.000.",
+    "solving_steps": [
+      "Hitung faktor bayar setelah diskon pertama 20%: 100% - 20% = 80% = 0,8.",
+      "Hitung faktor bayar setelah diskon kedua 10%: 100% - 10% = 90% = 0,9.",
+      "Kalikan beruntun: Harga akhir = Rp20.000.000 × 0,8 × 0,9 = Rp20.000.000 × 0,72 = Rp14.400.000.",
+      "Trik cepat: diskon gabungan = 20% + 10% - (20%×10%) = 28%, jadi bayar 72% (Opsi B)."
+    ]
+  },
+  {
+    "code": "TIU-030",
+    "exam_type": "SKD",
+    "category": "TIU",
+    "subtopic": "Kemampuan Numerik - Soal Cerita",
+    "difficulty": "medium",
+    "question_text": "Perbandingan jumlah unit komputer di Laboratorium A dan Laboratorium B adalah 3 : 5. Setelah 8 unit komputer dipindahkan dari Laboratorium B ke Laboratorium A, jumlah unit di kedua laboratorium menjadi sama banyak. Berapakah total seluruh unit komputer di kedua laboratorium tersebut?",
+    "options": {
+      "A": "48 unit",
+      "B": "56 unit",
+      "C": "64 unit",
+      "D": "72 unit",
+      "E": "80 unit"
+    },
+    "answer_key": "C",
+    "option_scores": null,
+    "rationale": "Misalkan jumlah awal A = 3x dan B = 5x. Setelah perpindahan 8 unit: 3x + 8 = 5x - 8, sehingga 2x = 16 dan x = 8. Total unit komputer = 3x + 5x = 8x = 8 × 8 = 64 unit.",
+    "solving_steps": [
+      "Misalkan jumlah unit awal A = 3x dan B = 5x (total = 8x).",
+      "Susun persamaan setelah perpindahan 8 unit dari B ke A: 3x + 8 = 5x - 8.",
+      "Selesaikan untuk x: 16 = 2x => x = 8.",
+      "Hitung total komputer: 8x = 8 × 8 = 64 unit (Opsi C). Cek: 24 + 8 = 32 dan 40 - 8 = 32."
+    ]
+  },
+  {
+    "code": "TIU-031",
+    "exam_type": "SKD",
+    "category": "TIU",
+    "subtopic": "Kemampuan Numerik - Soal Cerita",
+    "difficulty": "hots",
+    "question_text": "Sebuah unit laboratorium memiliki 6 orang PLP dan 4 orang dosen. Akan dibentuk tim verifikasi kelayakan alat beranggotakan 3 orang dengan syarat minimal terdapat 2 orang PLP di dalam tim. Banyak cara pembentukan tim tersebut adalah...",
+    "options": {
+      "A": "60 cara",
+      "B": "72 cara",
+      "C": "80 cara",
+      "D": "90 cara",
+      "E": "120 cara"
+    },
+    "answer_key": "C",
+    "option_scores": null,
+    "rationale": "Syarat minimal 2 PLP dari tim berisi 3 orang memiliki dua kemungkinan kasus: (1) 2 PLP dan 1 dosen = C(6,2) × C(4,1) = 15 × 4 = 60; atau (2) 3 PLP dan 0 dosen = C(6,3) × C(4,0) = 20 × 1 = 20. Total = 60 + 20 = 80 cara.",
+    "solving_steps": [
+      "Identifikasi syarat 'minimal 2 PLP' untuk tim berisi 3 orang: kasus 1 (2 PLP + 1 dosen) atau kasus 2 (3 PLP + 0 dosen).",
+      "Hitung kasus 1 dengan kombinasi: C(6,2) × C(4,1) = (6×5/2) × 4 = 15 × 4 = 60.",
+      "Hitung kasus 2 dengan kombinasi: C(6,3) × C(4,0) = (6×5×4 / 6) × 1 = 20 × 1 = 20.",
+      "Jumlahkan kedua kasus: 60 + 20 = 80 cara (Opsi C)."
+    ]
+  },
+  {
+    "code": "TIU-032",
+    "exam_type": "SKD",
+    "category": "TIU",
+    "subtopic": "Kemampuan Numerik - Soal Cerita",
+    "difficulty": "medium",
+    "question_text": "Nilai rata-rata praktikum 19 mahasiswa adalah 75. Setelah seorang mahasiswa mengikuti praktikum susulan dan nilainya digabungkan, rata-rata kelas naik menjadi 76. Berapakah nilai mahasiswa susulan tersebut?",
+    "options": {
+      "A": "85",
+      "B": "90",
+      "C": "94",
+      "D": "95",
+      "E": "96"
+    },
+    "answer_key": "D",
+    "option_scores": null,
+    "rationale": "Total nilai 19 mahasiswa = 19 × 75 = 1425. Total nilai 20 mahasiswa = 20 × 76 = 1520. Nilai mahasiswa susulan = 1520 - 1425 = 95. Dengan cara cepat: rata-rata baru + (jumlah awal × kenaikan rata-rata) = 76 + 19 × 1 = 95.",
+    "solving_steps": [
+      "Cara standar: Total baru - Total lama = (20 × 76) - (19 × 75) = 1520 - 1425 = 95.",
+      "Trik cepat rata-rata gabungan: Nilai baru = Rata-rata baru + (n_lama × Δrata-rata).",
+      "Hitung: 76 + (19 × 1) = 76 + 19 = 95.",
+      "Pilih Opsi D."
+    ]
+  },
+  {
+    "code": "TIU-033",
+    "exam_type": "SKD",
+    "category": "TIU",
+    "subtopic": "Kemampuan Figural - Serial",
+    "difficulty": "medium",
+    "question_text": "Perhatikan pola barisan simbol berikut (dari kiri ke kanan):\n[1] ▲ •    [2] ▶ ••    [3] ▼ •••    [4] ◀ ••••    [5] ...\n\nPola gambar ke-[5] yang paling tepat melanjutkan serial di atas adalah...",
+    "options": {
+      "A": "▲ •••••",
+      "B": "▶ •••••",
+      "C": "▼ •••••",
+      "D": "◀ •••••",
+      "E": "▲ ••••"
+    },
+    "answer_key": "A",
+    "option_scores": null,
+    "rationale": "Terdapat dua perubahan bersamaan pada tiap langkah: (1) Segitiga berputar 90° searah jarum jam: atas (▲) -> kanan (▶) -> bawah (▼) -> kiri (◀) -> kembali ke atas (▲); (2) Jumlah titik bertambah 1 tiap langkah: 1, 2, 3, 4, menjadi 5 titik (•••••).",
+    "solving_steps": [
+      "Amati elemen pertama (segitiga): ▲ (atas) -> ▶ (kanan) -> ▼ (bawah) -> ◀ (kiri). Polanya berotasi 90° searah jarum jam.",
+      "Setelah posisi kiri (◀), rotasi 90° searah jarum jam kembali ke posisi atas (▲).",
+      "Amati elemen kedua (titik hitam): jumlahnya berturut-turut 1, 2, 3, 4 -> suku ke-5 berjumlah 5 titik (•••••).",
+      "Gabungkan kedua elemen: ▲ ••••• (Opsi A)."
+    ]
+  },
+  {
+    "code": "TIU-034",
+    "exam_type": "SKD",
+    "category": "TIU",
+    "subtopic": "Kemampuan Figural - Serial",
+    "difficulty": "hots",
+    "question_text": "Perhatikan perubahan pola kotak 2×2 berikut secara berurutan:\n[1]  ■ □     [2]  □ ■     [3]  □ □     [4]  □ □     [5]  ...\n     □ □          □ □          □ ■          ■ □\n\nPosisi kotak hitam (■) pada gambar ke-[5] adalah...",
+    "options": {
+      "A": "Pojok kiri atas (kembali seperti gambar [1])",
+      "B": "Pojok kanan atas (seperti gambar [2])",
+      "C": "Pojok kanan bawah (seperti gambar [3])",
+      "D": "Pojok kiri bawah (seperti gambar [4])",
+      "E": "Tepat di dua kotak baris atas secara bersamaan"
+    },
+    "answer_key": "A",
+    "option_scores": null,
+    "rationale": "Kotak hitam (■) berpindah mengitari keempat sudut kisi 2×2 searah jarum jam: kiri atas [1] -> kanan atas [2] -> kanan bawah [3] -> kiri bawah [4] -> kembali ke kiri atas [5].",
+    "solving_steps": [
+      "Tentukan posisi kotak hitam (■) pada tiap langkah: [1] kiri atas, [2] kanan atas, [3] kanan bawah, [4] kiri bawah.",
+      "Kenali aturan perpindahan: bergerak 1 langkah searah jarum jam di sepanjang 4 sel tepi.",
+      "Setelah kiri bawah [4], langkah searah jarum jam berikutnya adalah pojok kiri atas.",
+      "Jadi gambar [5] identik dengan gambar [1] (Opsi A)."
+    ]
+  },
+  {
+    "code": "TIU-035",
+    "exam_type": "SKD",
+    "category": "TIU",
+    "subtopic": "Kemampuan Figural - Serial",
+    "difficulty": "hots",
+    "question_text": "Perhatikan serial perubahan jumlah sisi poligon dan warna isian berikut:\n[1] Segitiga isi penuh (▲)\n[2] Persegi kosong (□)\n[3] Segi lima isi penuh (⬟)\n[4] Segi enam kosong (⬡)\n[5] ...\n\nBentuk figur ke-[5] yang sesuai adalah...",
+    "options": {
+      "A": "Segi tujuh isi penuh",
+      "B": "Segi tujuh kosong",
+      "C": "Segi delapan isi penuh",
+      "D": "Lingkaran kosong",
+      "E": "Segitiga kosong"
+    },
+    "answer_key": "A",
+    "option_scores": null,
+    "rationale": "Terdapat dua pola paralel: (1) Jumlah sisi bertambah 1 setiap langkah: 3 -> 4 -> 5 -> 6 -> 7 (segi tujuh); (2) Pola isian bergantian: penuh -> kosong -> penuh -> kosong -> penuh.",
+    "solving_steps": [
+      "Hitung jumlah sisi poligon berturut-turut: 3 (segitiga), 4 (persegi), 5 (segi lima), 6 (segi enam).",
+      "Lanjutkan barisan jumlah sisi (+1): berikutnya adalah bangun bersisi 7 (segi tujuh / heptagon).",
+      "Amati pola arsiran/isian: penuh [1], kosong [2], penuh [3], kosong [4] -> ganjil selalu isi penuh.",
+      "Untuk posisi ganjil ke-[5], hasilnya adalah Segi tujuh isi penuh (Opsi A)."
+    ]
+  },
+  {
+    "code": "TIU-036",
+    "exam_type": "SKD",
+    "category": "TIU",
+    "subtopic": "Kemampuan Figural - Analogi",
+    "difficulty": "medium",
+    "question_text": "Perhatikan analogi figur berikut:\n[ △ □ ]  berubah menjadi  [ ▲ ■ ]\nmaka\n[ ○ ◇ ]  berubah menjadi  [ ... ]\n\nPasangan figur yang tepat untuk melengkapi analogi di atas adalah...",
+    "options": {
+      "A": "[ ◇ ○ ]",
+      "B": "[ ● ◆ ]",
+      "C": "[ ● ◇ ]",
+      "D": "[ ○ ◆ ]",
+      "E": "[ ■ ▲ ]"
+    },
+    "answer_key": "B",
+    "option_scores": null,
+    "rationale": "Transformasi pada pasangan pertama mengubah kedua bangun dari bentuk berongga (outline) menjadi bentuk terisi penuh (solid) tanpa menukar posisi atau mengubah bentuk bangun. Menerapkan transformasi yang sama pada [ ○ ◇ ] menghasilkan [ ● ◆ ].",
+    "solving_steps": [
+      "Bandingkan figur awal [ △ □ ] dengan figur hasil [ ▲ ■ ]: bentuk tetap (segitiga lalu persegi) dan posisi tetap.",
+      "Perubahan yang terjadi hanyalah inversi isian dari kosong (outline) menjadi terisi penuh (solid).",
+      "Terapkan aturan yang sama pada [ ○ ◇ ]: lingkaran kosong menjadi penuh (●), belah ketupat kosong menjadi penuh (◆).",
+      "Hasilnya adalah [ ● ◆ ] (Opsi B)."
+    ]
+  },
+  {
+    "code": "TIU-037",
+    "exam_type": "SKD",
+    "category": "TIU",
+    "subtopic": "Kemampuan Figural - Analogi",
+    "difficulty": "hots",
+    "question_text": "Perhatikan transformasi pasangan figur berikut:\n[ 1 garis horizontal (—) + 2 titik (••) ]  ==>  [ 2 garis vertikal (||) + 1 titik (•) ]\n\nDengan aturan transformasi yang sama, figur\n[ 1 segitiga besar (△) + 3 lingkaran kecil (○○○) ]\nakan berubah menjadi...",
+    "options": {
+      "A": "3 segitiga besar (△△△) + 1 lingkaran kecil (○)",
+      "B": "1 segitiga besar terbalik (▽) + 3 lingkaran kecil (○○○)",
+      "C": "3 lingkaran kecil (○○○) + 1 segitiga besar (△)",
+      "D": "2 segitiga besar (△△) + 2 lingkaran kecil (○○)",
+      "E": "3 segitiga kecil + 1 lingkaran besar"
+    },
+    "answer_key": "A",
+    "option_scores": null,
+    "rationale": "Pada pasangan pertama, jumlah elemen pertama (1) dan elemen kedua (2) saling bertukar kuantitas (menjadi 2 dan 1), sementara orientasi garis berputar 90°. Pada pasangan kedua tanpa perubahan arah sisi dasar lingkaran, pertukaran kuantitas (1 segitiga, 3 lingkaran) -> (3 segitiga, 1 lingkaran) sesuai pola pertukaran jumlah komponen (Opsi A).",
+    "solving_steps": [
+      "Analisis perubahan jumlah elemen di pasangan contoh: elemen-1 berjumlah 1 dan elemen-2 berjumlah 2 berubah menjadi elemen-1 berjumlah 2 dan elemen-2 berjumlah 1 (kuantitas bertukar).",
+      "Amati elemen pada soal: elemen-1 = segitiga besar (jumlah 1), elemen-2 = lingkaran kecil (jumlah 3).",
+      "Tukarkan kuantitas kedua elemen: segitiga besar menjadi 3 buah, lingkaran kecil menjadi 1 buah.",
+      "Cocokkan dengan pilihan yang tersedia -> Opsi A."
+    ]
+  },
+  {
+    "code": "TIU-038",
+    "exam_type": "SKD",
+    "category": "TIU",
+    "subtopic": "Kemampuan Figural - Matriks",
+    "difficulty": "hots",
+    "question_text": "Perhatikan matriks pola 3×3 berikut:\nBaris 1:  ( ▲ )   ( ■ )   ( ● )\nBaris 2:  ( ■ )   ( ● )   ( ▲ )\nBaris 3:  ( ● )   ( ▲ )   ( ? )\n\nSimbol yang tepat untuk menggantikan tanda (?) adalah...",
+    "options": {
+      "A": "▲",
+      "B": "■",
+      "C": "●",
+      "D": "◆",
+      "E": "△"
+    },
+    "answer_key": "B",
+    "option_scores": null,
+    "rationale": "Matriks mengikuti aturan Latin Square: setiap baris dan setiap kolom harus memuat ketiga simbol (▲, ■, ●) tepat satu kali. Pada Baris 3 sudah terdapat ● dan ▲, maka simbol yang kurang adalah ■. Pada Kolom 3 sudah terdapat ● dan ▲, juga mengonfirmasi ■.",
+    "solving_steps": [
+      "Periksa simbol unik yang muncul pada Baris 1 dan Baris 2: hanya ada tiga simbol yakni ▲, ■, dan ●.",
+      "Cek aturan baris dan kolom: setiap baris dan kolom memuat ketiga simbol berbeda (tidak ada pengulangan).",
+      "Lihat Baris 3: sudah terisi ● dan ▲ -> yang belum ada adalah ■.",
+      "Verifikasi via Kolom 3: sudah terisi ● dan ▲ -> juga membutuhkan ■ (Opsi B)."
+    ]
+  },
+  {
+    "code": "TIU-039",
+    "exam_type": "SKD",
+    "category": "TIU",
+    "subtopic": "Kemampuan Figural - Matriks",
+    "difficulty": "hots",
+    "question_text": "Perhatikan matriks perubahan jumlah bangun dan isian 3×3 berikut:\nBaris 1:  [ 1 △ ]   [ 2 △ ]   [ 3 ▲ ]\nBaris 2:  [ 2 □ ]   [ 3 □ ]   [ 4 ■ ]\nBaris 3:  [ 3 ○ ]   [ 4 ○ ]   [ ? ]\n\nElemen yang tepat untuk mengisi sel (?) adalah...",
+    "options": {
+      "A": "5 ○",
+      "B": "5 ●",
+      "C": "4 ●",
+      "D": "6 ●",
+      "E": "5 ▲"
+    },
+    "answer_key": "B",
+    "option_scores": null,
+    "rationale": "Pada setiap baris dari kiri ke kanan: (1) jenis bangun tetap sama sepanjang baris (Baris 3 = lingkaran); (2) jumlah bangun bertambah +1 per kolom (3 -> 4 -> 5); (3) kolom ke-3 selalu berubah menjadi isian penuh (solid). Maka sel (?) berisi 5 ●.",
+    "solving_steps": [
+      "Amati aturan baris ke kolom: bentuk bangun konsisten per baris -> Baris 3 pasti lingkaran.",
+      "Amati pola jumlah bangun per baris: Baris 1 (1, 2, 3), Baris 2 (2, 3, 4), Baris 3 (3, 4, ?) -> pasti 5 buah.",
+      "Amati pola isian kolom ke-3: kolom 1 & 2 kosong (outline), sedangkan kolom 3 selalu terisi penuh (▲, ■, ...).",
+      "Gabungkan ketiga aturan untuk Baris 3 Kolom 3: 5 lingkaran penuh = 5 ● (Opsi B)."
+    ]
+  },
+  {
+    "code": "TIU-040",
+    "exam_type": "SKD",
+    "category": "TIU",
+    "subtopic": "Kemampuan Figural - Matriks",
+    "difficulty": "hots",
+    "question_text": "Perhatikan matriks kombinasi (penjumlahan elemen tanpa duplikat / operasi gabungan himpunan) berikut:\nBaris 1:  [ ↑ ]   +   [ → ]   =   [ ↑ → ]\nBaris 2:  [ ↓ ★ ] +   [ ← ]   =   [ ↓ ← ★ ]\nBaris 3:  [ ↗ □ ] +   [ ↙ □ ] =   [ ? ]\n\nJika dua elemen identik pada kolom 1 dan kolom 2 saling meniadakan (XOR / beda setangkup), simbol hasil pada sel (?) di Baris 3 adalah...",
+    "options": {
+      "A": "↗ ↙ □",
+      "B": "↗ ↙",
+      "C": "□",
+      "D": "↗ □",
+      "E": "↙ □"
+    },
+    "answer_key": "B",
+    "option_scores": null,
+    "rationale": "Dengan aturan beda setangkup (XOR): elemen yang hanya muncul di salah satu dari kolom 1 atau kolom 2 dipertahankan pada kolom 3, sedangkan elemen yang muncul di keduanya (□) saling meniadakan. Karena ↗ hanya ada di kolom 1 dan ↙ hanya ada di kolom 2, sementara □ muncul di keduanya, hasilnya adalah [ ↗ ↙ ].",
+    "solving_steps": [
+      "Pahami aturan matriks: Kolom 3 adalah hasil operasi XOR (elemen yang muncul di kedua sel asal dihapus, elemen unik dipertahankan).",
+      "Daftar elemen Kolom 1 Baris 3: {↗, □}.",
+      "Daftar elemen Kolom 2 Baris 3: {↙, □}.",
+      "Eliminasi elemen yang sama di kedua himpunan: □ muncul di keduanya sehingga hilang.",
+      "Pertahankan elemen yang tersisa: ↗ dan ↙ -> [ ↗ ↙ ] (Opsi B)."
+    ]
+  }
+]
